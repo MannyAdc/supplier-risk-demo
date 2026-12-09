@@ -122,6 +122,8 @@ The README and `docs/DECISIONS.md` say what runs where, what it costs, how it is
 - **FR-015**: The owner MUST be able to end all recurring AWS costs with written teardown steps, and to rebuild the same service later from the repository and a copy of the database dump kept outside AWS, with written restore steps (owner's question, 26 Nov 2026). The README says when the live demo is off for good.
 - **FR-016**: The AWS setup MUST be described as code in the repository, in one template that the owner deploys (owner's choice, 26 Nov 2026: "Yes, CloudFormation"). The template is checked by tests and reviewed in pull requests. Steps that the template cannot do (buying the domain, the secret parameters, uploading the data) are written as short owner steps. Values that must not be in the repository, such as the alert email address, are stack parameters the owner types at deploy time.
 
+- **FR-017**: The template MUST take the chosen EC2 AMI ID as a required input with no automatic latest-image lookup. The ECR lifecycle policy MUST protect the exact recorded release and rollback tags while retaining the general five-image cleanup threshold. Before a routine stack update, the owner MUST review the proposed changes and stop if they include the instance.
+
 ### Key Entities
 
 - **Live service**: the deployed question-and-answer service. Attributes: on or off, the commit it was built from, the time it was switched on, the spending in this period.

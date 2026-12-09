@@ -195,8 +195,8 @@ The full list: [docs/LIMITS.md](docs/LIMITS.md).
 
 ## Status
 
-- Done: the question tool with five retrieval levels, the live demo on AWS, the company pages (live since 30 Nov 2026), the AI model that picks Level 3's path (measured on 48 hidden questions, live since 2 Dec 2026), and the tuning of the basic search, with all five levels measured on the same hidden questions (its chosen search live since 5 Dec 2026, its last fixes not live yet). Also done: a fix of Level 4's main mistake, its judge of each report, measured on new hidden questions (not live yet).
-- Open: one test of the demo's first page with a new reader. The fixes not live yet reach the live demo at its next update. Every part and its state: [docs/STATUS.md](docs/STATUS.md).
+- Done: the question tool with five retrieval levels, the demo on AWS, the company pages (released on 30 Nov 2026), the AI model that picks Level 3's path (measured on 48 hidden questions, live since 2 Dec 2026), and the tuning of the basic search, with all five levels measured on the same hidden questions. Release `52ebe38` includes the final keyword search fixes and the updated judge for Level 4, which was measured on new hidden questions.
+- Open: one test of the demo's first page with a new reader. See [docs/STATUS.md](docs/STATUS.md) for each part's status.
 - Next idea, beyond this demo: an automatic check that refuses any code change without its written spec and a check of the code against it, so spec-driven work is enforced, not only asked for.
 
 ## Run the tests (Windows PowerShell)

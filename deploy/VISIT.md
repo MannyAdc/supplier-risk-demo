@@ -4,7 +4,7 @@
 
 Follow these steps from top to bottom. If Claude helps you, say "a visitor wants to try the demo", and Claude goes through them with you.
 
-1. **Check that the live version still exists.** Do step 30 of `OWNER_STEPS.md` with the commit in `/proc-risk-assess/image-tag`. AWS keeps only the 5 newest server images, and every merge on GitHub adds one. Claude can count the newer images from the runs on GitHub first, but that is a guess, not a check. If the live one is gone, release a newer one first (`OWNER_STEPS.md`, steps 28 to 31). Then open **"Billing and Cost Management"** (from memory) and look at this month's cost, or send Claude a screenshot. Over USD 12, AWS may stop the server by itself, or no longer protect it, so only the 4-hour stop is sure.
+1. **Check that the live version still exists.** Do step 30 of `OWNER_STEPS.md` with the commit in `/proc-risk-assess/image-tag`. ECR protects the recorded release and rollback tags (D137). If the selected tag is missing, leave the server stopped and use the recovery guidance in `OWNER_STEPS.md` under **Later: before any stack update, and known traps**. Then open **"Billing and Cost Management"** (from memory) and look at this month's cost, or send Claude a screenshot. Over USD 12, AWS may stop the server by itself, or no longer protect it, so only the 4-hour stop is sure.
 2. **Make a new code.** In the project folder, run the command below and copy what it prints.
 
 ```powershell

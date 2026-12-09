@@ -53,7 +53,7 @@ Re-check after Phase 1 design: still passes.
 | Elastic IP (fixed public IPv4) | 0.005 per hour, in use or idle | 730 hours, also while stopped | 3.65 | [read: VPC pricing, Elastic IP doc] |
 | Domain name (`.com`) | 11.81 per year | 1 domain | 0.98 | [read: Porkbun .com page, 27 Nov 2026]. Paid to Porkbun in money, not on the AWS bill. Australian GST not read (price-gate.md section 17, D39) |
 | DNS hosted zone | 0.50 per month, plus 0.40 per million queries | 1 zone, few queries | 0.50 | [read: Route 53 pricing] |
-| ECR image storage | 0.10 per GB-month | at most about 0.5 GB | 0.05 | [read: price list]. The amd64 image is 96 MiB compressed [tested, T015]. The arm64 one is 100.46 MB in ECR [tested by the owner, seen in a screenshot, T019, D47]. The lifecycle rule keeps 5 images, so at most 5 times that, less where layers are shared [inference] |
+| ECR image storage | 0.10 per GB-month | at most about 0.5 GB | 0.05 | Original estimate [read: price list]. The amd64 image is 96 MiB compressed [tested, T015]. The arm64 one is 100.46 MB in ECR [tested by the owner, seen in a screenshot, T019, D47]. The estimate assumed 5 retained images, with savings where layers are shared [inference]. D137 also protects two exact tags that can fall outside the newest five. |
 | S3 database dump | 0.025 per GB-month, plus 0.0055 per 1,000 PUT and 0.0044 per 10,000 GET | 76.0 MiB (0.074 GiB), a few requests | 0.002 | [read: price list]. Dump size [tested, T015] |
 | Parameter Store, standard | no charge | 2 parameters | 0.00 | [read: Systems Manager pricing] |
 | CloudFormation and IAM | no additional charge for AWS resource types and IAM | 1 stack, 3 roles, 1 OIDC provider | 0.00 | [read: CloudFormation pricing, IAM FAQ] |
@@ -129,6 +129,12 @@ About 12 to 15 hours [guess]. Order:
 4. Owner steps, few and small (R14): buy the domain, create the two SecureString parameters, deploy the template ("Create stack" with the file, typing the email, domain and zone ID, and ticking the IAM acknowledgement), and upload the dump.
 5. First switch-on, the quickstart checks, a measured cost of one period, and the README and DECISIONS update.
 6. A fresh audit before M3 is called done.
+
+## Deployment reconciliation (10 Dec 2026)
+
+For FR-017, reconcile the single template with the owner's verified deployment in D137. Reference the supplied AMI ID directly and use exact tag matches at higher priority than the general ECR cleanup rule. Retain the template's newer startup instructions for new instances. For an update on the existing stack that must leave the server alone, use its deployed template as the starting point and compare the proposed instance settings before applying anything.
+
+Cover the AMI input, the lifecycle rules and the owner checks with local tests and the template linter (T025). The owner previews any later AWS change separately.
 
 ## Complexity Tracking
 

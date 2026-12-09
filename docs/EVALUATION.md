@@ -337,7 +337,7 @@ Level 4 with the new judge against Level 3, kind by kind: on many companies, onl
 - **No harm seen on the older questions.** Of 98 older questions, both judges sent 54 down a per-report path. The rules, set before the run, count only these. On them, the new judge won 7 and lost 4. The old judge's right answers minus the new judge's came to -3 in total and at most +2 on any kind, within the allowance of 2 that the rules set before. On the other 44, shown apart, the new judge got 33 right and the old one 34 (`eval/results/m7_harm_2026-12-07.txt`). A pass shows "no harm seen", not "no harm": a judge that loses 5 percent of its answers would still pass about 5 to 7 times in 10.
 - **The cost stays inside the limit.** On the new questions, the most one question cost was USD 0.128 with either judge. On the older ones it was USD 0.104 with the new judge and USD 0.102 with the old one. The limit is USD 0.25.
 
-So the new judge is Level 4's default since 7 Dec 2026, because the rules made it the default when all three checks passed. It reaches the live demo at its next update. The old judge stays available by name, so its results can be run again (D128).
+The new judge became Level 4's default on 7 Dec 2026 because all three checks passed (D128). It was released with `52ebe38` (D137). The old judge stays available by name so its results can be run again.
 
 **What it does not show:**
 

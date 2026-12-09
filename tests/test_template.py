@@ -144,12 +144,12 @@ def test_the_instance_uses_standard_cpu_credits():
     assert inst["CreditSpecification"] == {"CPUCredits": "standard"}
 
 
-def test_the_image_is_the_latest_amazon_linux_2023_for_arm64():
-    # The form AWS documents for CloudFormation [read: AL2023 user guide, "AL2023 on EC2"].
-    ami = PARAMS["LatestAmiId"]
-    assert ami["Type"] == "AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>"
-    assert ami["Default"] == "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-arm64"
-    assert one("AWS::EC2::Instance")["Properties"]["ImageId"] == {"Ref": "LatestAmiId"}
+def test_the_instance_uses_the_ami_the_owner_selected():
+    ami = PARAMS["CurrentAmiId"]
+    assert ami["Type"] == "AWS::EC2::Image::Id"
+    assert "Default" not in ami
+    assert "LatestAmiId" not in PARAMS
+    assert one("AWS::EC2::Instance")["Properties"]["ImageId"] == {"Ref": "CurrentAmiId"}
 
 
 def test_only_ports_80_and_443_are_open():
@@ -296,15 +296,30 @@ def test_the_image_repository_keeps_each_commit_tag_fixed():
     assert "ImageScanningConfiguration" not in repo
 
 
-def test_the_image_repository_keeps_only_the_newest_five_images():
-    # The documented "keep the newest N" rule [read: ECR lifecycle policy examples, Example A].
-    # Storage is USD 0.10 per GB-month (price-gate.md section 6).
+def test_the_image_repository_protects_release_tags_before_general_cleanup():
+    # Each exact tag can match only one image, so its count rule never expires
+    # that image. AWS shields higher-priority tag matches from lower rules.
     text = one("AWS::ECR::Repository")["Properties"]["LifecyclePolicy"]["LifecyclePolicyText"]
-    assert 100 <= len(text) <= 30720   # the property's length limits [read]
+    assert 100 <= len(text) <= 30720
     rules = json.loads(text)["rules"]
-    assert len(rules) == 1
-    assert rules[0]["selection"] == {"tagStatus": "any", "countType": "imageCountMoreThan", "countNumber": 5}
-    assert rules[0]["action"] == {"type": "expire"}
+    assert len(rules) == 3
+    protected_tags = (
+        "52ebe3898bff3166cf3807b3a73d9d7537cf8e12",
+        "285d407194ce8b67d81d1638cb7544acf73f24d1",
+    )
+    for priority, (rule, tag) in enumerate(zip(rules, protected_tags), start=1):
+        assert rule["rulePriority"] == priority
+        assert rule["selection"] == {
+            "tagStatus": "tagged", "tagPatternList": [tag],
+            "countType": "imageCountMoreThan", "countNumber": 1,
+        }
+        assert rule["action"] == {"type": "expire"}
+    cleanup = rules[-1]
+    assert cleanup["rulePriority"] == 3
+    assert cleanup["selection"] == {
+        "tagStatus": "any", "countType": "imageCountMoreThan", "countNumber": 5,
+    }
+    assert cleanup["action"] == {"type": "expire"}
 
 
 def test_the_dump_bucket_is_private_and_encrypted():

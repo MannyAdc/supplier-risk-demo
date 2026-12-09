@@ -259,6 +259,14 @@ def test_owner_steps_choose_the_image_tag_after_the_first_push_and_for_each_rele
     assert "newest image" not in read("RESTORE.md")   # it is the chosen image now
 
 
+def test_owner_checks_the_pinned_ami_and_both_images_before_changes():
+    later = read("OWNER_STEPS.md").split("## Later", 1)[1]
+    assert "CurrentAmiId" in later
+    assert "If Instance appears" in later
+    assert "52ebe38" in later and "285d407" in later
+    assert "neither tag nor its digest" in later
+
+
 def test_the_chosen_image_tag_is_a_recorded_decision():
     decisions = (ROOT / "docs" / "DECISIONS.md").read_text(encoding="utf-8")
     d41 = decisions[decisions.index("## D41."):]
