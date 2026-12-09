@@ -2438,3 +2438,13 @@ The M6 set's row comes from the practice run of 6 Dec 2026 (D123, the logs `eval
 **The change.** AGENTS.md now asks the agent to check every changed line against its source before each push or edit of the pull request text, and what is missing (a BUILD_LOG row for each fixed finding, the other files that state the same fact), to post that self-check, and to put it in the reviewer's brief, and the review loop item now names the self-check as part of what the reviewer reads. The pull request template names it in the Audits note.
 
 **Limits.** No script can check that the self-check really happened. The rule makes skipping it visible to the owner and the reviewer.
+
+## D136. Server images are built from supplier-risk-demo (9 Dec 2026)
+
+**The owner's decision**, 9 Dec 2026: "Move to new repo", chosen from Claude's two options for publishing step 16 (`docs/BEFORE_PUBLISHING.md`). The other option kept building the images in the archived private repository until the AWS account ends.
+
+**Why.** The push role in `deploy/template.yaml` trusted only the GitHub token of `proc-risk-assess-demo`'s main branch, so only the archive could upload images. GitHub gives supplier-risk-demo a token subject with the owner and repository IDs, the same form as before [tested: read-only `gh api` call for the repository's OIDC subject settings, 9 Dec 2026].
+
+**The change.** The trust rule names supplier-risk-demo, and the owner's steps for the move are in `deploy/OWNER_STEPS.md`, "Move the image builds to supplier-risk-demo": a stack update with the new repository ID, the secret and the variable moved to the new repository, and the archive's push job switched off by removing its variable. No AWS resource is created. The stack keeps its name.
+
+**Limits.** The stack update reads the newest Amazon Linux image, so the server is probably replaced [inference]: the database is restored from the dump, and the month's spending total starts from zero (`deploy/OWNER_STEPS.md`, "Later"). Between the stack update and the new secret and variable, no repository can upload an image. The first release from the new repository has no earlier commit to compare with in its own history, so Claude compares the image's files with the archive's released commit.

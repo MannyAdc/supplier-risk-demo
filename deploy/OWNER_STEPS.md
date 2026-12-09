@@ -19,7 +19,7 @@ The region is always **Asia Pacific (Sydney), ap-southeast-2**.
 6. Run the same command from step 3 again for the database password. Copy the new output.
 7. Create a second parameter the same way: name `/proc-risk-assess/db-password`, type SecureString, value: the output from step 6.
 8. Never change the database password parameter on its own later: Postgres reads it only on its first start (see RESTORE.md, "Change the database password").
-9. On the laptop, in the project folder, read the GitHub IDs: `gh api 'repos/{owner}/proc-risk-assess-demo' --jq '.owner.login, .owner.id, .id'`. Keep the quotes: without them PowerShell fails on `{owner}` [tested]. The three lines are GitHubOwner, GitHubOwnerId and GitHubRepoId.
+9. On the laptop, in the project folder, read the GitHub IDs: `gh api 'repos/{owner}/supplier-risk-demo' --jq '.owner.login, .owner.id, .id'`. Keep the quotes: without them PowerShell fails on `{owner}` [tested]. The three lines are GitHubOwner, GitHubOwnerId and GitHubRepoId.
 10. Download `deploy/template.yaml` from the `main` branch on GitHub (or use the file in an up-to-date checkout of `main`).
 11. Open **"CloudFormation"**, then **"Create stack"**, then **"With new resources (standard)"** (from memory).
 12. Choose **"Upload a template file"** (from memory), select `template.yaml`, and press **"Next"** (from memory).
@@ -75,6 +75,23 @@ On 29 Nov 2026 the start ran before the network was usable, and nothing started 
 46. If the page did not come up after step 42, run `sudo systemctl restart procrisk.service` now. The reload alone does not start it again.
 47. Check it: `systemctl show procrisk.service -p LoadState -p Restart -p RestartUSec -p StartLimitBurst -p StartLimitIntervalUSec -p NRestarts`. Expected: `LoadState=loaded`, `Restart=on-failure`, `RestartUSec=10s`, `StartLimitBurst=12`, `StartLimitIntervalUSec=4h` [inference: names from memory, format not seen]. Send Claude the output.
 48. Test it: stop the server (step 40), start it (step 37), and check that the page answers within about 5 minutes [inference]. In Session Manager, send Claude the output of `systemctl show procrisk.service -p NRestarts` (0 means the first try worked). Then stop it again.
+
+## Move the image builds to supplier-risk-demo
+
+Do this once (D136). The push role trusted only the private repository `proc-risk-assess-demo`, now the archive. These steps make it trust supplier-risk-demo instead. The stack keeps its name `proc-risk-assess-demo`, and no new AWS resource is made. Changing a role's trust updates the role in place [read: CloudFormation `AWS::IAM::Role`, AssumeRolePolicyDocument, "No interruption", 9 Dec 2026].
+
+49. On the laptop, in the supplier-risk-demo folder, read the GitHub IDs: `gh api 'repos/{owner}/supplier-risk-demo' --jq '.owner.login, .owner.id, .id'`. The first two lines are the same as before. The third is the new GitHubRepoId.
+50. Download `deploy/template.yaml` from the `main` branch of supplier-risk-demo on GitHub.
+51. In **"CloudFormation"** (from memory), select the stack `proc-risk-assess-demo`, press **"Update"** (from memory), choose to replace the template with **"Upload a template file"** (from memory), select `template.yaml`, and press **"Next"** (from memory).
+52. Parameters: change only GitHubRepoId, to the third line of step 49. Keep every other value as it is.
+53. On the **"Configure stack options"** page (from memory), tick the same IAM box as in step 16 and press **"Next"** (from memory).
+54. Before you submit, read the list of changes. Expected: PushRole changes with Replacement False. The Instance may show Replacement True, because the update reads the newest Amazon Linux image ("Later" below). If anything else changes, stop and send Claude the list.
+55. Press **"Submit"** (from memory) and wait for UPDATE_COMPLETE (about 5 minutes [inference]). If it shows a failure or ROLLBACK, stop and send Claude the first red line in the **"Events"** (from memory) tab.
+56. If the Instance was replaced, the new one is running and restores the database from the dump. Let its first boot finish and stop it, as in steps 20 to 22. Its first start may fail because the Elastic IP moved late: "Later" below says to restart it once.
+57. On GitHub, in supplier-risk-demo, add the secret `AWS_PUSH_ROLE_ARN` and the variable `ECR_REPOSITORY` as in steps 23 to 25, with the PushRoleArn output and the ImageRepositoryName output. The update keeps both values [inference: the role is changed, not replaced].
+58. In the archive `proc-risk-assess-demo`, on the same GitHub page, delete the variable `ECR_REPOSITORY` and the secret `AWS_PUSH_ROLE_ARN`. Without the variable its push job is skipped. With it, each merge there would fail, because the role no longer trusts it.
+59. In supplier-risk-demo, run the **"checks"** workflow (from memory) on `main` and wait until push-image is green, as in steps 26 and 27.
+60. Release that image with steps 28 to 31, in the supplier-risk-demo folder. Its history is new, so for this first release the `git diff` of step 29 has no old commit to start from: Claude compares the files that go into the image with the archive's released commit and tells you the result first.
 
 ## Later: before any stack update, and known traps
 

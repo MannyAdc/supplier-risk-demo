@@ -25,7 +25,7 @@ Parameters:
     AllowedPattern: "^[A-Za-z0-9-]+$"
   GitHubOwnerId:
     Type: String
-    Description: The numeric ID of that account (gh api repos/OWNER/proc-risk-assess-demo, owner.id).
+    Description: The numeric ID of that account (gh api repos/OWNER/supplier-risk-demo, owner.id).
     AllowedPattern: "^[0-9]+$"
   GitHubRepoId:
     Type: String
@@ -61,6 +61,7 @@ Resources:
       ClientIdList:
         - sts.amazonaws.com
 
+  # Since publishing, images are built from supplier-risk-demo, not the archived repository (D136).
   # The trust is the real gate: a pull request could edit the workflow, but its token's
   # subject is not main. Repositories created after 15 Jul 2026 get the subject with owner
   # and repository IDs (GitHub OIDC reference).
@@ -81,7 +82,7 @@ Resources:
             Condition:
               StringEquals:
                 token.actions.githubusercontent.com:aud: sts.amazonaws.com
-                token.actions.githubusercontent.com:sub: !Sub "repo:${GitHubOwner}@${GitHubOwnerId}/proc-risk-assess-demo@${GitHubRepoId}:ref:refs/heads/main"
+                token.actions.githubusercontent.com:sub: !Sub "repo:${GitHubOwner}@${GitHubOwnerId}/supplier-risk-demo@${GitHubRepoId}:ref:refs/heads/main"
       Policies:
         - PolicyName: push-image
           PolicyDocument:

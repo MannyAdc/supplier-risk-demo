@@ -37,5 +37,5 @@ This list holds everything that earlier checks left for that day. The owner does
 
 ## Afterwards
 
-16. The AWS role that uploads server images accepts only the old repository. Keep building the images there, or change the AWS setup for the new one. Claude explains both first.
+16. The AWS role that uploads server images accepted only the old repository. The owner chose to build them from the new one ("Move to new repo", 9 Dec 2026, D136): `deploy/OWNER_STEPS.md`, "Move the image builds to supplier-risk-demo".
 17. Keep a second copy of the database file `filings.dump` somewhere safe. The known copies are on the laptop and in AWS, and the AWS account ends on 15 Apr 2027.
