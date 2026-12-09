@@ -2438,3 +2438,13 @@ The M6 set's row comes from the practice run of 6 Dec 2026 (D123, the logs `eval
 **The change.** AGENTS.md now asks the agent to check every changed line against its source before each push or edit of the pull request text, and what is missing (a BUILD_LOG row for each fixed finding, the other files that state the same fact), to post that self-check, and to put it in the reviewer's brief, and the review loop item now names the self-check as part of what the reviewer reads. The pull request template names it in the Audits note.
 
 **Limits.** No script can check that the self-check really happened. The rule makes skipping it visible to the owner and the reviewer.
+
+## D136. Move server image builds to supplier-risk-demo (9 Dec 2026)
+
+**The owner's decision**, 9 Dec 2026: "Move to new repo", chosen from Claude's two options for publishing step 16 (`docs/BEFORE_PUBLISHING.md`). The other option kept building the images in the original private repository until the AWS account ends.
+
+**Why.** The old trust rule permits only the GitHub token of `proc-risk-assess-demo`'s main branch to use the push role. GitHub gives supplier-risk-demo a token subject with the owner and repository IDs, the same form as before [tested: read-only `gh api` call for the repository's OIDC subject settings, 9 Dec 2026].
+
+**The change.** The trust rule names supplier-risk-demo, and the owner's steps for the move are in `deploy/OWNER_STEPS.md`, "Move the image builds to supplier-risk-demo": a stack update with the new repository ID, the secret and variable configured in the new repository, and the original repository's push job switched off by removing its variable. The stack keeps its name. On 9 Dec 2026 the owner confirmed the existing stop rule for this move: pause if CloudFormation shows any replacement, including a conditional instance replacement.
+
+**Limits.** The update can propose replacing the instance if the Amazon Linux image has changed [read: CloudFormation `AWS::EC2::Instance`, ImageId, 9 Dec 2026]. An in-place update can restart the instance if its user data changes [read: UserData, same page]. The owner confirms it is stopped after the update or rollback. Between the stack update and the new secret and variable, neither repository can upload an image. For the first release from supplier-risk-demo, compare the image's files with the original repository's released commit.

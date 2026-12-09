@@ -173,7 +173,7 @@ def test_the_fixed_address_and_the_dns_record_point_at_the_instance():
 # edit the workflow, but its token's subject is not main.
 
 GITHUB = "token.actions.githubusercontent.com"
-SUB = "repo:${GitHubOwner}@${GitHubOwnerId}/proc-risk-assess-demo@${GitHubRepoId}:ref:refs/heads/main"
+SUB = "repo:${GitHubOwner}@${GitHubOwnerId}/supplier-risk-demo@${GitHubRepoId}:ref:refs/heads/main"
 
 
 def test_the_push_role_trusts_only_this_repository_s_main_branch():

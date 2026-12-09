@@ -200,7 +200,9 @@ def test_the_owner_steps_add_the_same_retry_to_the_running_instance():
     show = "systemctl show procrisk.service -p LoadState -p Restart -p RestartUSec -p StartLimitBurst -p StartLimitIntervalUSec -p NRestarts"
     assert show in steps and "LoadState=loaded" in steps
     numbered = {int(l.split(".", 1)[0]): l for l in steps.splitlines() if re.match(r"^\d+\. ", l)}
-    last = max(numbered)
+    # The last step of the retry section itself: a later section (D136) has its own steps.
+    retry = steps.split("## Once: add the start retry", 1)[1].split("\n## ", 1)[0]
+    last = max(int(l.split(".", 1)[0]) for l in retry.splitlines() if re.match(r"^\d+\. ", l))
     assert "NRestarts" in numbered[last]
     # Finding 7: right after the reload, a step restarts the start if the page is down.
     reload_step = next(n for n, l in numbered.items() if "sudo systemctl daemon-reload" in l)
