@@ -170,8 +170,7 @@ def test_the_fixed_address_and_the_dns_record_point_at_the_instance():
 
 
 # GitHub's OIDC push role (T009's push job). The trust is the real gate: a pull request could
-# edit the workflow, but its token's subject is not main. Since publishing, the images are built
-# from supplier-risk-demo, so the role trusts that repository and no longer the archive.
+# edit the workflow, but its token's subject is not main.
 
 GITHUB = "token.actions.githubusercontent.com"
 SUB = "repo:${GitHubOwner}@${GitHubOwnerId}/supplier-risk-demo@${GitHubRepoId}:ref:refs/heads/main"

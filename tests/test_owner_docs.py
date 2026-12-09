@@ -181,9 +181,9 @@ def test_owner_steps_skip_the_parameters_when_they_already_exist():
 
 def test_owner_steps_read_the_github_ids_with_a_command_that_works_in_powershell():
     # Unquoted, PowerShell reads {owner} as a script block and gh fails [tested, PR #65 review].
-    text = read("OWNER_STEPS.md")
-    assert "gh api 'repos/{owner}/supplier-risk-demo' --jq '.owner.login, .owner.id, .id'" in text
-    assert "gh api repos/{owner}" not in text
+    command = "gh api 'repos/{owner}/supplier-risk-demo' --jq '.owner.login, .owner.id, .id'"
+    for number in (9, 49):
+        assert command in step_text("OWNER_STEPS.md", number)
 
 
 def test_owner_steps_tick_the_iam_box_on_the_configure_stack_options_page():
@@ -491,12 +491,15 @@ def test_the_last_budget_raise_is_recorded():
 
 def test_owner_steps_move_the_image_builds_to_supplier_risk_demo():
     # Publishing step 16, the owner's choice "Move to new repo" (9 Dec 2026). The stack update
-    # reads the newest Amazon Linux image, so the Instance may be replaced, and the archive's own
-    # push job must stop, or it fails on every merge once the role no longer trusts it.
+    # can propose instance replacement. The owner must stop at the preview in that case.
     text = read("OWNER_STEPS.md")
     head = "## Move the image builds to supplier-risk-demo"
     assert head in text
     move = text.split(head, 1)[1].split("\n## ", 1)[0]
     for s in ("GitHubRepoId", "Replacement", "PushRole", "AWS_PUSH_ROLE_ARN", "ECR_REPOSITORY",
-              "proc-risk-assess-demo", "steps 28 to 31", "gh api 'repos/{owner}/supplier-risk-demo'"):
+              "proc-risk-assess-demo", "steps 28 to 31", "gh api 'repos/{owner}/supplier-risk-demo'",
+              "Use existing value", "git log --first-parent --oneline origin/main"):
         assert s in move, s
+    stop_rule = step_text("OWNER_STEPS.md", 55).removeprefix("55. ").split(". ", 1)[0]
+    assert stop_rule.startswith("Stop unless ")
+    assert "and Replacement False for each row" in stop_rule

@@ -61,7 +61,6 @@ Resources:
       ClientIdList:
         - sts.amazonaws.com
 
-  # Since publishing, images are built from supplier-risk-demo, not the archived repository (D136).
   # The trust is the real gate: a pull request could edit the workflow, but its token's
   # subject is not main. Repositories created after 15 Jul 2026 get the subject with owner
   # and repository IDs (GitHub OIDC reference).
