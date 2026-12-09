@@ -188,7 +188,8 @@ def test_the_warning_then_a_one_line_summary_sit_under_the_title():
     lines = [l for l in README.splitlines() if l.strip()]
     assert lines[0] == "# supplier-risk-demo"
     assert lines[1] == "> [!WARNING]" and lines[2].startswith("> **A demonstration of AI tool development only.**")
-    assert lines[3].startswith("**") and lines[3].endswith("**") and len(lines[3]) < 160
+    summary = lines[3].replace("<ins>", "").replace("</ins>", "")
+    assert summary.startswith("**") and summary.endswith("**") and len(summary) < 160
 
 
 def test_the_disclaimer_section_points_to_the_warning_box():
