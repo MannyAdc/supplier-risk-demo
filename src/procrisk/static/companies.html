@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compare the companies</title>
+<style>
+/* The overview (M4 task 6, FR-003 to FR-005). Layout follows the approved mockup. The two bars
+   of a cell are the older and the newer fiscal year on one scale per column. No colour judges a
+   value (FR-012). No style= attributes (contracts/pages.md). */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --fg: #17202a; --muted: #5b6876; --line: #d5dce3; --accent: #2c5a85;
+  --year-a: #a3b3c3; --year-b: #2c5a85;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640; --accent: #7fb0dd;
+  --year-a: #4f6273; --year-b: #7fb0dd; color-scheme: dark } }
+/* Text sizes are in rem: a share of the root size, 16 px on a laptop and 18 px on a phone (owner,
+   30 Nov 2026: easier reading). The smallest is 0.8rem, 14.4 px on a phone. */
+html { font-size: 16px; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; padding-block: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: center; }
+nav .brand { font-weight: 650; margin-right: auto; }
+nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a[aria-current="page"] { color: var(--fg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1 { font-size: clamp(1.6rem, 4.4vw, 2.4rem); font-weight: 700; line-height: 1.2; margin: 0; }
+p { margin: 0; }
+.lede { max-width: 70ch; font-size: 1.1rem; color: var(--muted); }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.stack { display: grid; gap: 18px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.toolbar label { color: var(--muted); font-size: 0.875rem; display: flex; gap: 8px; align-items: center; }
+select { font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); }
+.legend { display: flex; gap: 14px; font-size: 0.85rem; color: var(--muted); align-items: center; flex-wrap: wrap; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
+.sw.a, .ya { background: var(--year-a); fill: var(--year-a); }
+.sw.b, .yb { background: var(--year-b); fill: var(--year-b); }
+.zero { stroke: var(--muted); stroke-width: 1; }
+.clip { fill: var(--surface); }
+.table-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 0.9rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+th { font-size: 0.8rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
+th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
+th[aria-sort="ascending"] button::after { content: "\25B2"; color: var(--accent); }
+th[aria-sort="descending"] button::after { content: "\25BC"; color: var(--accent); }
+.co-link { font-weight: 600; color: var(--fg); text-decoration: none; }
+.co-link:hover { text-decoration: underline; }
+.co-tk { font-family: var(--font-num); color: var(--muted); font-size: 0.8rem; }
+.cell { display: grid; gap: 3px; min-width: 104px; }
+.cell .v { font-family: var(--font-num); font-variant-numeric: tabular-nums; font-size: 0.85rem; white-space: nowrap; }
+.cell svg { display: block; }
+.na { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+.note { font-size: 0.875rem; color: var(--muted); max-width: 90ch; }
+.disclaimer { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; font-size: 0.875rem; margin-bottom: 28px; max-width: 90ch; }
+.error { color: var(--fg); border-left: 3px solid var(--line); padding-left: 12px; }
+.freshness { font-size: 0.875rem; color: var(--muted); margin: -16px 0 28px; max-width: 90ch; }
+/* Phones: a larger root size and the menu as three equal tabs under the site name. The table
+   keeps its width and scrolls sideways. */
+@media (max-width: 760px) {
+  html { font-size: 18px; }
+  nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 6px; }
+  nav .brand { grid-column: 1 / -1; margin: 0 0 4px; }
+  nav a { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 4px; font-size: 0.85rem; line-height: 1.25; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Supplier Risk from Public Filings</span>
+    <a href="/">The problem</a>
+    <a href="/companies" aria-current="page">Compare companies</a>
+    <a href="/question">Ask a question</a>
+  </nav>
+  <aside class="disclaimer" role="note" aria-label="Disclaimer"><strong>A demonstration of AI tool development only.</strong> This demo shows how an AI tool that reads company filings is built. It is not an investment analysis and not a real service. Its content was written by AI models and can be wrong. It has had no outside professional review. It is not investment advice, not a credit rating and not a recommendation to buy, sell or hold any security. Do not use it for an investment, credit or procurement decision. Read the companies' own filings, and ask a qualified adviser.</aside>
+  <p class="freshness">Data as of: filings and figures pulled from the SEC on 24 and 25 Nov 2026, sector codes on 30 Nov 2026, profiles made on 29 Nov 2026 and checked on 29 and 30 Nov 2026. It does not update by itself.</p>
+  <main class="stack">
+    <div class="stack">
+      <span class="eyebrow">Overview</span>
+      <h1>Compare the companies</h1>
+      <p class="lede">Each ratio comes from the company's own reported figures for its two latest fiscal years. Sort by any column, or pick a sector. A company that does not report an input shows "not reported". Nothing is estimated. Open a company to see the inputs and the formula of every figure.</p>
+    </div>
+    <div class="toolbar">
+      <label for="sector">Sector <select id="sector"><option value="">All sectors</option></select></label>
+      <span class="legend"><span><span class="sw a"></span>older fiscal year</span><span><span class="sw b"></span>newer fiscal year</span><span id="count"></span></span>
+    </div>
+    <p id="status" class="note" role="status" aria-live="polite">Loading the profiles.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr id="head"></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Bars share one scale per column, with a zero line where a column has values below zero. When one value is more than twice the next largest in its column, the scale stops at the next largest, and the bar of the large value ends with a notch. Sorting uses each company's newer fiscal year. Companies without a value go last, whichever way the column is sorted. Fiscal years differ between companies, so each row gives its own two years under the ticker.</p>
+    <p class="note">Ratios follow the GOV.UK standing guidance where the XBRL facts allow. A negative margin is shown as it is, although the guidance counts an operating loss as zero. Interest cover with an operating loss is 0.0x, as the guidance says. Left out of net debt: bank overdrafts and deferred consideration. Purchases of intangible assets are in capital spending only where the filing reports them together with equipment. Where a filing's figures cannot settle net debt, the page says "not reported" instead of guessing.</p>
+  </main>
+</div>
+<script>
+"use strict";
+// Every value from the snapshot is shown with textContent, never parsed as HTML.
+const SVG = "http://www.w3.org/2000/svg";
+const RATIOS = [
+  { key: "acid", label: "Acid ratio", fmt: (v) => v.toFixed(2) },
+  { key: "operating_margin", label: "Operating margin", fmt: (v) => (v * 100).toFixed(1) + "%" },
+  { key: "net_debt_to_ebitda", label: "Net debt / EBITDA", fmt: (v) => v.toFixed(1) + "x" },
+  { key: "interest_cover", label: "Interest cover", fmt: (v) => v.toFixed(1) + "x" },
+  { key: "fcf_to_net_debt", label: "Free cash flow / net debt", fmt: (v) => (v * 100).toFixed(0) + "%" },
+];
+const STATUS = { not_reported: "not reported", not_meaningful: "not meaningful", not_applicable: "not applicable" };
+const COLUMNS = [{ key: "name", label: "Company" }, { key: "sector", label: "Sector" }, ...RATIOS];
+
+const head = document.getElementById("head");
+const rows = document.getElementById("rows");
+const statusLine = document.getElementById("status");
+const sectorSelect = document.getElementById("sector");
+const count = document.getElementById("count");
+let companies = [];
+let sortKey = "name";
+let sortDir = 1;
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  if (cls) node.className = cls;
+  return node;
+}
+
+function svgEl(tag, attrs) {
+  const node = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+  return node;
+}
+
+// One company's two values of a ratio, older year first: [{year, r}, {year, r}].
+function pair(c, key) {
+  return c.filings.map((f) => ({ year: f.fiscal_year, r: c.ratios.find((x) => x.ratio === key && x.fiscal_year === f.fiscal_year) || null }));
+}
+
+function value(r) {
+  return r && r.status === "ok" && typeof r.value === "number" ? r.value : null;
+}
+
+function newer(c, key) {
+  const p = pair(c, key);
+  return value(p[p.length - 1].r);
+}
+
+// The end of the scale on one side of zero: the largest value, or the second largest when the
+// largest is more than twice it, so one large value does not squash the column (PR #97 review).
+function limit(vs) {
+  const s = vs.slice().sort((a, b) => b - a);
+  if (s.length > 1 && s[0] > 2 * s[1]) return s[1];
+  return s.length ? s[0] : 0;
+}
+
+// The scale of one column: the end above zero and the end below zero.
+function scale(key) {
+  const vs = companies.flatMap((c) => pair(c, key).map((p) => value(p.r))).filter((v) => v !== null);
+  return { pos: limit(vs.filter((v) => v > 0)), neg: limit(vs.filter((v) => v < 0).map((v) => -v)) };
+}
+
+function bars(p, sc, w) {
+  const svg = svgEl("svg", { width: w, height: 16, viewBox: "0 0 " + w + " 16", "aria-hidden": "true" });
+  const span = sc.pos + sc.neg;
+  const zero = span > 0 ? 1 + (sc.neg / span) * (w - 2) : 1;
+  p.forEach((item, i) => {
+    const v = value(item.r);
+    if (v === null || span === 0) return;
+    const end = v < 0 ? sc.neg : sc.pos;
+    const clipped = Math.abs(v) > end;
+    const len = Math.max(1, (Math.min(Math.abs(v), end) / span) * (w - 2));
+    const x = v < 0 ? zero - len : zero;
+    svg.appendChild(svgEl("rect", { class: i ? "yb" : "ya", x: x.toFixed(1), y: 2 + i * 7, width: len.toFixed(1), height: 5, rx: 1 }));
+    if (clipped) {
+      const nx = v < 0 ? x + 4 : x + len - 6;
+      svg.appendChild(svgEl("rect", { class: "clip", x: nx.toFixed(1), y: 2 + i * 7, width: 2, height: 5 }));
+    }
+  });
+  if (sc.neg > 0) svg.appendChild(svgEl("line", { class: "zero", x1: zero.toFixed(1), x2: zero.toFixed(1), y1: 0, y2: 16 }));
+  return svg;
+}
+
+// A ratio as text: its value, or why it has none.
+function shown(r, rat) {
+  const v = value(r);
+  if (v !== null) return rat.fmt(v);
+  return r ? STATUS[r.status] || r.status : "not reported";
+}
+
+function cell(c, rat, sc) {
+  const p = pair(c, rat.key);
+  const box = el("div", null, "cell");
+  const last = p[p.length - 1];
+  if (value(p[0].r) === null && value(last.r) === null) {
+    box.appendChild(el("span", shown(last.r, rat), "na"));
+  } else {
+    // Both years as text, also when one has no value (PR #97 review, finding 1).
+    const text = el("span", shown(p[0].r, rat) + " → " + shown(last.r, rat), "v");
+    text.title = "FY" + p[0].year + " to FY" + last.year;
+    box.appendChild(text);
+  }
+  box.appendChild(bars(p, sc, 104));
+  return box;
+}
+
+function compare(a, b) {
+  if (sortKey === "name" || sortKey === "sector") {
+    return (a[sortKey].localeCompare(b[sortKey]) || a.name.localeCompare(b.name)) * sortDir;
+  }
+  const va = newer(a, sortKey);
+  const vb = newer(b, sortKey);
+  if (va === null && vb === null) return a.name.localeCompare(b.name);
+  if (va === null) return 1;
+  if (vb === null) return -1;
+  return (va - vb) * sortDir;
+}
+
+function drawHead() {
+  head.replaceChildren();
+  for (const col of COLUMNS) {
+    const th = el("th");
+    th.scope = "col";
+    if (col.key === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending");
+    const b = el("button", col.label);
+    b.type = "button";
+    b.addEventListener("click", () => {
+      const text = col.key === "name" || col.key === "sector";
+      sortDir = sortKey === col.key ? -sortDir : (text ? 1 : -1);
+      sortKey = col.key;
+      draw();
+    });
+    th.appendChild(b);
+    head.appendChild(th);
+  }
+}
+
+function link(c) {
+  return "/company?ticker=" + encodeURIComponent(c.ticker);
+}
+
+function draw() {
+  drawHead();
+  const sector = sectorSelect.value;
+  const shown = companies.filter((c) => !sector || c.sector === sector).slice().sort(compare);
+  const scales = Object.fromEntries(RATIOS.map((r) => [r.key, scale(r.key)]));
+  rows.replaceChildren();
+  for (const c of shown) {
+    const tr = el("tr");
+    const first = el("td");
+    const a = el("a", c.name, "co-link");
+    a.href = link(c);
+    first.appendChild(a);
+    first.appendChild(el("div", c.ticker + " · " + c.filings.map((f) => "FY" + f.fiscal_year).join(", "), "co-tk"));
+    tr.appendChild(first);
+    tr.appendChild(el("td", c.sector));
+    for (const rat of RATIOS) {
+      const td = el("td");
+      td.appendChild(cell(c, rat, scales[rat.key]));
+      tr.appendChild(td);
+    }
+    // The company name is the keyboard and screen reader link. A click on the row is a mouse shortcut.
+    tr.addEventListener("click", (e) => { if (!e.target.closest("a")) location.href = link(c); });
+    rows.appendChild(tr);
+  }
+  count.textContent = "Showing " + shown.length + " of " + companies.length + " companies";
+}
+
+async function load() {
+  let data;
+  try {
+    const response = await fetch("/profiles.json");
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    data = await response.json();
+    // A snapshot of another shape (an old cached copy after a release) is not drawn (finding 9).
+    if (data.schema !== 1) throw new Error("schema " + data.schema);
+  } catch (err) {
+    statusLine.textContent = "The profiles could not be loaded. The demo may be switched off. Reload the page to try again.";
+    statusLine.className = "error";
+    return;
+  }
+  companies = data.companies;
+  for (const c of companies) c.filings.sort((a, b) => a.fiscal_year - b.fiscal_year);
+  for (const s of [...new Set(companies.map((c) => c.sector))].sort()) {
+    const option = el("option", s);
+    option.value = s;
+    sectorSelect.appendChild(option);
+  }
+  sectorSelect.addEventListener("change", draw);
+  statusLine.textContent = "";
+  draw();
+}
+
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Step 4: 0 calls, about USD 0.00 (3.77 characters a token and 160 output tokens, from saved logs)
+today: 106 of 122 right. Needed text sent: 99 of 102. Not sent: 7 of 20
+new: 118 of 122 right. Needed text sent: 111 of 112. Not sent: 7 of 10
+new166: 121 of 122 right. Needed text sent: 117 of 118. Not sent: 4 of 4
+new116: 4 questions where only it sends the needed text, 1 more right than `new`
+new166: 6 questions where only it sends the needed text, 3 more right than `new`
+today against new: new won 11 and lost 1 (both runs), p = 0.0063
+new against new166: new166 won 3 and lost 0 (both runs), p = 0.25
+new166 passes the rule for more text
+Spent in all: USD 1.4923 of 1.60

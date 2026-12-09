@@ -1,0 +1,23 @@
+{
+  "note": "Notes shown next to the figures they concern (M4 plan task 6). Each comes from the check of 3 companies against their printed statements, research R1 and docs/checks/balance-sheet-check.md. Facts only, no judgement (FR-012). Chevron's restricted cash is already a note on its ratios (src/procrisk/standing.py).",
+  "notes": [
+    {
+      "ticker": "BA",
+      "fiscal_year": 2025,
+      "ratios": ["operating_margin", "net_debt_to_ebitda", "interest_cover"],
+      "text": "Operating profit (USD 4,281 million) includes a gain on dispositions of 9,672 million, of which 9,566 million is the Digital Aviation Solutions sale. Without this gain, operating profit would be a loss of 5,391 million. The same operating profit also carries reach-forward losses of 5,283 million on the 777X and 767 programs."
+    },
+    {
+      "ticker": "LMT",
+      "fiscal_year": 2025,
+      "ratios": ["interest_cover"],
+      "text": "Interest paid (USD 1,000 million) is a rounded figure in the filing: \"interest payments of approximately $1.0 billion\"."
+    },
+    {
+      "ticker": "CVX",
+      "fiscal_year": 2025,
+      "ratios": ["fcf_to_net_debt"],
+      "text": "Capital spending (USD 17,347 million) is Chevron's own measure, which also counts investments and dry holes. Additions to property, plant and equipment alone are 16,830 million."
+    }
+  ]
+}

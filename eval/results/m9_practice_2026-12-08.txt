@@ -1,0 +1,14 @@
+scripts/compare_m7_runs.py m9 --set m6
+
+M9 on the m6 set (48 questions, 24 list questions). Exact is the headline, mean F1 over the list questions is shown next to it. Every level but L4-m9 is its saved run of 6 and 7 Dec 2026, an earlier day.
+  L0: exact 5 of 48, list questions exact 2 of 24, number questions exact 2 of 12, mean F1 0.142, company errors 88
+  L1: exact 17 of 48, list questions exact 1 of 24, number questions exact 9 of 12, mean F1 0.326, company errors 75
+  L2: exact 16 of 48, list questions exact 0 of 24, number questions exact 9 of 12, mean F1 0.369, company errors 76
+  L2-8: exact 12 of 48, list questions exact 0 of 24, number questions exact 7 of 12, mean F1 0.369, company errors 76
+  L3: exact 27 of 48, list questions exact 9 of 24, number questions exact 9 of 12, mean F1 0.668, company errors 46
+  L4-m6: exact 30 of 48, list questions exact 9 of 24, number questions exact 9 of 12, mean F1 0.762, company errors 25
+  L4-m7: exact 37 of 48, list questions exact 16 of 24, number questions exact 9 of 12, mean F1 0.922, company errors 12
+  L4-m9: exact 40 of 48, list questions exact 19 of 24, number questions exact 9 of 12, mean F1 0.967, company errors 5
+Practice rule: passed. (a) exact list answers 19 against 16, (b) company errors 5 against 12, (c) right on the other questions 21 against 21 (L4-m9 against L4-m7).
+Neither set is unseen, and a tie on (a) passes, so a pass is a guard before the final run, not proof of a gain.
+SC-C: the most one L4-m9 question cost USD 0.1028 (limit 0.25): passed

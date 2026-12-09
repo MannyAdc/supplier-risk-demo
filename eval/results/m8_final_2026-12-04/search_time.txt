@@ -1,0 +1,2 @@
+today's search: 11336 pieces, 222 MB in Postgres with both vector sizes and the indexes
+one company: median 23 ms, max 189 ms, 60 searches

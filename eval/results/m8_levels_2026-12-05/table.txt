@@ -1,0 +1,25 @@
+Group C: 40 questions, 27 facts and numbers, 9 explanations marked for every level
+| Level | Facts and numbers right | Explanations right | Refused | Checked no | Cost of an answer | Time, median | Time, slowest | Model calls |
+|---|---|---|---|---|---|---|---|---|
+| Level 0 | 0 of 27 | 0 of 9 | 40 | 0 | USD 0.0003 | 1.5 seconds | 4.0 seconds | 1.0 |
+| Level 1 | 22 of 27 | 8 of 9 | 4 | 0 | USD 0.0026 | 3.6 seconds | 16.2 seconds | 1.0 |
+| Level 2, 8 passages | 24 of 27 | 8 of 9 | 3 | 0 | USD 0.0027 | not measured | not measured | 1.0 |
+| Level 2 | 26 of 27 | 8 of 9 | 1 | 0 | USD 0.0041 | 3.8 seconds | 13.3 seconds | 1.0 |
+| Level 3 | 26 of 27 | 8 of 9 | 1 | 0 | USD 0.0047 | 4.7 seconds | 15.2 seconds | 2.0 |
+| Level 4 | 26 of 27 | 9 of 9 | 1 | 0 | USD 0.0050 | 5.2 seconds | 19.4 seconds | 2.0 |
+Group N: 12 questions, 8 facts and numbers, 3 explanations marked for every level
+| Level | Facts and numbers right | Explanations right | Refused | Checked no | Cost of an answer | Time, median | Time, slowest | Model calls |
+|---|---|---|---|---|---|---|---|---|
+| Level 0 | 0 of 8 | 0 of 3 | 12 | 0 | USD 0.0003 | 1.5 seconds | 1.8 seconds | 1.0 |
+| Level 1 | 8 of 8 | 2 of 3 | 0 | 0 | USD 0.0027 | 2.8 seconds | 5.2 seconds | 1.0 |
+| Level 2, 8 passages | 8 of 8 | 2 of 3 | 0 | 0 | USD 0.0027 | not measured | not measured | 1.0 |
+| Level 2 | 8 of 8 | 3 of 3 | 0 | 0 | USD 0.0043 | 3.2 seconds | 6.5 seconds | 1.0 |
+| Level 3 | 8 of 8 | 3 of 3 | 0 | 0 | USD 0.0049 | 4.1 seconds | 5.7 seconds | 2.0 |
+| Level 4 | 8 of 8 | 3 of 3 | 0 | 0 | USD 0.0051 | 4.2 seconds | 5.9 seconds | 2.0 |
+Level 1 against Level 0: won 30, lost 0, p = 1.9e-09 of 36: better
+Level 2 with 8 passages against Level 1: won 4, lost 2, p = 0.69 of 36: no clear difference
+Noise: Level 2 answered twice, and 0 of 36 answers changed between right and wrong
+Level 3 sent 40 of 40 questions down the Level 2 path. There its answers differ from Level 2 for 0 of 36 compared (noise). On the other paths it won 0 and lost 0 of 0 compared
+Level 4 sent 40 of 40 questions down the Level 2 path. There its answers differ from Level 2 for 1 of 36 compared (noise). On the other paths it won 0 and lost 0 of 0 compared
+Explanations count: the graders disagree on 7 and could not read 0 of 56 different answers
+The amount of text of Level 2 was chosen on these questions, so the rows of Levels 2 to 4 are not a fresh test of it

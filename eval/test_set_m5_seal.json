@@ -1,0 +1,11 @@
+{
+  "file": "eval/sealed_m5/questions_m5.jsonl",
+  "sha256": "14a3ab19a36cef55df5f5edf66ebc5a2ac21af0a5b0ecee54f18114df3e77d75",
+  "total": 48,
+  "counts_by_kind": {"many": 16, "two_years": 16, "level2": 16},
+  "wording_check": "wording check: 0 of 48 questions close to an example (pass), as reported by the separate session (the building session may not run it)",
+  "written_by": "a separate Claude Code session (not the building session), from local data only, with two fresh reviewers: 14 findings, 13 fixed, the other affects no path or key (as reported by that session)",
+  "sealed": "2026-12-01",
+  "unsealed": true,
+  "unsealed_on": "2026-12-01"
+}

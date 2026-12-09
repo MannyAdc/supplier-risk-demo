@@ -1,0 +1,37 @@
+scripts/compare_levels.py --set m7 --drop M7-L-01
+
+Left out after the owner's checks: M7-L-01
+new hidden set, kind level2: 3 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 3 | 3 | USD 0.0003 | USD 0.0004 | 1.4 seconds |
+| Level 1 | 2 of 3 | 1 | USD 0.0030 | USD 0.0034 | 3.2 seconds |
+| Level 2 | 2 of 3 | 0 | USD 0.0046 | USD 0.0050 | 3.7 seconds |
+| Level 2, 8 passages | 2 of 3 | 0 | USD 0.0030 | USD 0.0031 | 3.2 seconds |
+| Level 3 | 2 of 3 | 1 | USD 0.0052 | USD 0.0056 | 4.2 seconds |
+| Level 4, M6 judge | 2 of 3 | 0 | USD 0.0055 | USD 0.0058 | 4.7 seconds |
+| Level 4, M7 judge | 2 of 3 | 0 | USD 0.0055 | USD 0.0059 | 5.0 seconds |
+new hidden set, kind many: 8 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 1 of 8 | 6 | USD 0.0004 | USD 0.0004 | 1.5 seconds |
+| Level 1 | 1 of 8 | 2 | USD 0.0023 | USD 0.0030 | 2.8 seconds |
+| Level 2 | 0 of 8 | 3 | USD 0.0028 | USD 0.0034 | 3.7 seconds |
+| Level 2, 8 passages | 0 of 8 | 2 | USD 0.0028 | USD 0.0034 | 4.0 seconds |
+| Level 3 | 4 of 8 | 0 | USD 0.0285 | USD 0.0507 | 16.0 seconds |
+| Level 4, M6 judge | 6 of 8 | 0 | USD 0.0356 | USD 0.0455 | 15.5 seconds |
+| Level 4, M7 judge | 7 of 8 | 0 | USD 0.0359 | USD 0.0448 | 16.0 seconds |
+new hidden set, kind many_two_years: 12 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 12 | 11 | USD 0.0004 | USD 0.0004 | 1.5 seconds |
+| Level 1 | 0 of 12 | 4 | USD 0.0025 | USD 0.0031 | 4.0 seconds |
+| Level 2 | 0 of 12 | 4 | USD 0.0028 | USD 0.0032 | 4.6 seconds |
+| Level 2, 8 passages | 0 of 12 | 2 | USD 0.0028 | USD 0.0032 | 4.1 seconds |
+| Level 3 | 1 of 12 | 2 | USD 0.0036 | USD 0.0649 | 7.0 seconds |
+| Level 4, M6 judge | 3 of 12 | 0 | USD 0.0662 | USD 0.1278 | 35.4 seconds |
+| Level 4, M7 judge | 6 of 12 | 0 | USD 0.0667 | USD 0.1275 | 32.3 seconds |
+new hidden set, shown next to the scorer, decides nothing: right_or_stated takes Level 0 1, Level 1 3, Level 2 2, Level 2, 8 passages 2, Level 3 7, Level 4, M6 judge 11, Level 4, M7 judge 15
+many (8): right only with Level 4 (M7 judge) 3, only with Level 3 0, exact McNemar p = 0.25: no clear difference.
+many_two_years (12): right only with Level 4 (M7 judge) 5, only with Level 3 0, exact McNemar p = 0.0625: no clear difference. Level 3 has no path for these questions, so a win here is expected.
+Level 1 gets 8 passages. Level 2 gets more text on questions about one company, and Level 2 with 8 passages shows the same search with 8 passages.

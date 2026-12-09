@@ -1,0 +1,184 @@
+{
+ "many_absent_company": {
+  "accessions": [
+   "0000320193-26-000026"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, ['AAPL', 'BA'], fiscal [2026], no filing for BA",
+  "tickers": [
+   "AAPL",
+   "BA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "many_no_filing": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "many-companies wording, but no filing matches newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "many_one_year": {
+  "accessions": [
+   "0000320193-25-000079",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-25-000101",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0000950170-25-100235",
+   "0001045810-25-000023",
+   "0000078003-26-000026",
+   "0000080424-25-000076",
+   "0001628280-26-003952",
+   "0000104169-25-000021",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, fiscal [2025]",
+  "tickers": [],
+  "years": [
+   2025
+  ]
+ },
+ "many_reversed_rows": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "many_two_years": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "many-companies wording with more than one year [2024, 2025]",
+  "tickers": [],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "many_wording_one_company": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": []
+ },
+ "outside_many": {
+  "accessions": [],
+  "call_cap": 0,
+  "path": "outside",
+  "reason": "fiscal 2019 is outside the filings held for any company",
+  "tickers": [],
+  "years": [
+   2019
+  ]
+ },
+ "outside_mention_two_companies": {
+  "accessions": [],
+  "call_cap": 0,
+  "path": "outside",
+  "reason": "fiscal 2019 is outside the filings held for AAPL, BA",
+  "tickers": [
+   "AAPL",
+   "BA"
+  ],
+  "years": [
+   2019,
+   2025
+  ]
+ },
+ "outside_two_years": {
+  "accessions": [],
+  "call_cap": 0,
+  "path": "outside",
+  "reason": "fiscal 2019 is outside the filings held for BA",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2019,
+   2025
+  ]
+ },
+ "plain_year_not_held": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2019
+  ]
+ },
+ "two_years_ok": {
+  "accessions": [
+   "0000012927-25-000015",
+   "0001628280-26-004357"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (BA), years [2024, 2025]",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "two_years_three_filings": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "two-year wording, but 3 BA filings for fiscal [2024, 2025], not 2",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ }
+}

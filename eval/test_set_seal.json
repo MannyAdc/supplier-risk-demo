@@ -1,0 +1,11 @@
+{
+  "file": "eval/sealed/questions_test.jsonl",
+  "sha256": "0987a6ca411bab92f54142891432958ee517ba406ba4a09255c88b895213aab0",
+  "total": 50,
+  "counts_by_type": {"A": 8, "B": 8, "C": 6, "D": 6, "P": 8, "R": 14},
+  "r_mention_answers": {"both": 3, "only_newer": 3, "only_older": 3, "neither": 3},
+  "r_reading_questions": 2,
+  "written_by": "a separate Claude Code session (not the building session), with two fresh reviewer rounds: 19 findings, 11 fixed, 8 not changed",
+  "sealed": "2026-11-25",
+  "unsealed": true
+}

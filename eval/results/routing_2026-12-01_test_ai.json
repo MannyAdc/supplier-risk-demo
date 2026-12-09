@@ -1,0 +1,1528 @@
+{
+ "date": "2026-12-01",
+ "set": "test",
+ "router": "ai",
+ "model": "deepseek.v3.2",
+ "spent_usd": 0.030711,
+ "summary": {
+  "n": 50,
+  "correct": 50,
+  "by_kind": {
+   "A": {
+    "correct": 8,
+    "n": 8
+   },
+   "B": {
+    "correct": 8,
+    "n": 8
+   },
+   "C": {
+    "correct": 6,
+    "n": 6
+   },
+   "D": {
+    "correct": 6,
+    "n": 6
+   },
+   "P": {
+    "correct": 8,
+    "n": 8
+   },
+   "R": {
+    "correct": 14,
+    "n": 14
+   }
+  },
+  "confusion": {
+   "level2": {
+    "level2": 32
+   },
+   "many": {
+    "many": 6
+   },
+   "two_years": {
+    "two_years": 12
+   }
+  },
+  "fallbacks": 0,
+  "fallbacks_right_path": 0,
+  "refusals_apart": 0,
+  "disputed": []
+ },
+ "rows": [
+  {
+   "qid": "T-A-holders-AAPL",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 858,
+   "output_tokens": 26,
+   "cost_usd": 0.000598,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-holders-TSLA",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "TSLA"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 858,
+   "output_tokens": 26,
+   "cost_usd": 0.000598,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-holders-LMT",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "LMT"
+   ],
+   "fiscal_years": [
+    2024
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 860,
+   "output_tokens": 26,
+   "cost_usd": 0.000599,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-holders-PFE",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PFE"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 858,
+   "output_tokens": 26,
+   "cost_usd": 0.000598,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-holders-COST",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "COST"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 859,
+   "output_tokens": 26,
+   "cost_usd": 0.000599,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-audsince-PG",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PG"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 878,
+   "output_tokens": 25,
+   "cost_usd": 0.000609,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-audsince-CAT",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "CAT"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 876,
+   "output_tokens": 25,
+   "cost_usd": 0.000608,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-A-audsince-MSFT",
+   "kind": "A",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "MSFT"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 874,
+   "output_tokens": 26,
+   "cost_usd": 0.000608,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-ocf-NVDA",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "NVDA"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 868,
+   "output_tokens": 26,
+   "cost_usd": 0.000604,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-rd-INTC",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "INTC"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 866,
+   "output_tokens": 26,
+   "cost_usd": 0.000603,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-capex-MSFT",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "MSFT"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 883,
+   "output_tokens": 26,
+   "cost_usd": 0.000614,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-tax-JPM",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JPM"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 881,
+   "output_tokens": 26,
+   "cost_usd": 0.000613,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-sbc-AAPL",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 875,
+   "output_tokens": 26,
+   "cost_usd": 0.000609,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-assets-CVX",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "CVX"
+   ],
+   "fiscal_years": [
+    2024
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 868,
+   "output_tokens": 26,
+   "cost_usd": 0.000604,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-goodwill-JNJ",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JNJ"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 872,
+   "output_tokens": 26,
+   "cost_usd": 0.000607,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-B-equity-AMZN",
+   "kind": "B",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AMZN"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 869,
+   "output_tokens": 26,
+   "cost_usd": 0.000605,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-holders-JPM",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JPM"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 891,
+   "output_tokens": 30,
+   "cost_usd": 0.000627,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-holders-JNJ",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JNJ"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 891,
+   "output_tokens": 30,
+   "cost_usd": 0.000627,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-ocf-BA",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "BA"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 874,
+   "output_tokens": 29,
+   "cost_usd": 0.000614,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-rd-MSFT",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "MSFT"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 868,
+   "output_tokens": 30,
+   "cost_usd": 0.000612,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-assets-COST",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "COST"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 871,
+   "output_tokens": 30,
+   "cost_usd": 0.000614,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-C-capex-GOOGL",
+   "kind": "C",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "GOOGL"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 876,
+   "output_tokens": 31,
+   "cost_usd": 0.000619,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-venezuela",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 851,
+   "output_tokens": 20,
+   "cost_usd": 0.000582,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-dma",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 863,
+   "output_tokens": 20,
+   "cost_usd": 0.00059,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-pfas",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 861,
+   "output_tokens": 20,
+   "cost_usd": 0.000588,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-medicare",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 851,
+   "output_tokens": 20,
+   "cost_usd": 0.000582,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-lithium",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 861,
+   "output_tokens": 20,
+   "cost_usd": 0.000588,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-D-shutdown",
+   "kind": "D",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "many",
+   "router": "ai",
+   "input_tokens": 853,
+   "output_tokens": 20,
+   "cost_usd": 0.000583,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-nav-NVDA",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "NVDA"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 877,
+   "output_tokens": 26,
+   "cost_usd": 0.00061,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-nav-PG",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PG"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 881,
+   "output_tokens": 25,
+   "cost_usd": 0.000611,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-nav-CAT",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "CAT"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 879,
+   "output_tokens": 25,
+   "cost_usd": 0.000609,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-nav-F",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "F"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 877,
+   "output_tokens": 25,
+   "cost_usd": 0.000608,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-fcf-WMT",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "WMT"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 924,
+   "output_tokens": 26,
+   "cost_usd": 0.00064,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-fcf-COST",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "COST"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 925,
+   "output_tokens": 26,
+   "cost_usd": 0.000641,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-fcf-JNJ",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JNJ"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 926,
+   "output_tokens": 26,
+   "cost_usd": 0.000641,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-P-fcf-XOM",
+   "kind": "P",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "XOM"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 924,
+   "output_tokens": 26,
+   "cost_usd": 0.00064,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-MSFT",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000950170-25-100235",
+    "0001193125-26-323660"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000950170-25-100235",
+    "0001193125-26-323660"
+   ],
+   "tickers": [
+    "MSFT"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 896,
+   "output_tokens": 31,
+   "cost_usd": 0.000632,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-NVDA",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001045810-25-000023",
+    "0001045810-26-000021"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0001045810-25-000023",
+    "0001045810-26-000021"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 895,
+   "output_tokens": 31,
+   "cost_usd": 0.000631,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-JNJ",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000200406-25-000038",
+    "0000200406-26-000016"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000200406-25-000038",
+    "0000200406-26-000016"
+   ],
+   "tickers": [
+    "JNJ"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 896,
+   "output_tokens": 31,
+   "cost_usd": 0.000632,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-AAPL",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000320193-25-000079",
+    "0000320193-26-000026"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000320193-25-000079",
+    "0000320193-26-000026"
+   ],
+   "tickers": [
+    "AAPL"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 903,
+   "output_tokens": 31,
+   "cost_usd": 0.000636,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-GOOGL",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001652044-25-000014",
+    "0001652044-26-000018"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0001652044-25-000014",
+    "0001652044-26-000018"
+   ],
+   "tickers": [
+    "GOOGL"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 893,
+   "output_tokens": 32,
+   "cost_usd": 0.000632,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-INTC",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000050863-25-000009",
+    "0000050863-26-000011"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000050863-25-000009",
+    "0000050863-26-000011"
+   ],
+   "tickers": [
+    "INTC"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 894,
+   "output_tokens": 36,
+   "cost_usd": 0.00064,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-CVX",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000093410-25-000009",
+    "0000093410-26-000078"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000093410-25-000009",
+    "0000093410-26-000078"
+   ],
+   "tickers": [
+    "CVX"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 894,
+   "output_tokens": 31,
+   "cost_usd": 0.00063,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-AMD",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000002488-25-000012",
+    "0000002488-26-000018"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000002488-25-000012",
+    "0000002488-26-000018"
+   ],
+   "tickers": [
+    "AMD"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 895,
+   "output_tokens": 30,
+   "cost_usd": 0.000629,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-F",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000037996-25-000013",
+    "0000037996-26-000015"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000037996-25-000013",
+    "0000037996-26-000015"
+   ],
+   "tickers": [
+    "F"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 902,
+   "output_tokens": 30,
+   "cost_usd": 0.000634,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-PG",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000080424-25-000076",
+    "0000080424-26-000103"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000080424-25-000076",
+    "0000080424-26-000103"
+   ],
+   "tickers": [
+    "PG"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 898,
+   "output_tokens": 30,
+   "cost_usd": 0.000631,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-TSLA",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001628280-25-003063",
+    "0001628280-26-003952"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0001628280-25-003063",
+    "0001628280-26-003952"
+   ],
+   "tickers": [
+    "TSLA"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 896,
+   "output_tokens": 31,
+   "cost_usd": 0.000632,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-mention-CAT",
+   "kind": "R",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000018230-25-000008",
+    "0000018230-26-000008"
+   ],
+   "path": "two_years",
+   "accessions": [
+    "0000018230-25-000008",
+    "0000018230-26-000008"
+   ],
+   "tickers": [
+    "CAT"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "two_years",
+   "router": "ai",
+   "input_tokens": 897,
+   "output_tokens": 30,
+   "cost_usd": 0.00063,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-read-BA",
+   "kind": "R",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "BA"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 882,
+   "output_tokens": 25,
+   "cost_usd": 0.000611,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "T-R-read-PFE",
+   "kind": "R",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PFE"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "level2",
+   "router": "ai",
+   "input_tokens": 876,
+   "output_tokens": 26,
+   "cost_usd": 0.000609,
+   "disputed": false,
+   "correct": true
+  }
+ ],
+ "regression": {
+  "level2_moved": [],
+  "per_filing_lost": [],
+  "other_differences": [],
+  "passed": true
+ }
+}

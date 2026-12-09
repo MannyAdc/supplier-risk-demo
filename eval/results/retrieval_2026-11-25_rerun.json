@@ -1,0 +1,9453 @@
+{
+ "date": "2026-11-25",
+ "questions": "eval\\questions_draft.jsonl",
+ "n_questions": 148,
+ "ks": [
+  5,
+  10,
+  20
+ ],
+ "full": {
+  "level1_256": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.552,
+      "full": 0.552,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.824,
+      "full": 0.824,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.857,
+      "full": 0.786,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.146,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.608,
+      "full": 0.516,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.656,
+      "full": 0.625,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.699,
+      "full": 0.667,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.675,
+      "full": 0.63,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.724,
+      "full": 0.724,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.971,
+      "full": 0.971,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.929,
+      "full": 0.893,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.223,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.785,
+      "full": 0.71,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.719,
+      "full": 0.625,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.826,
+      "full": 0.798,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.806,
+      "full": 0.76,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.828,
+      "full": 0.828,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.236,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.919,
+      "full": 0.871,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.875,
+      "full": 0.812,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.888,
+      "full": 0.869,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.893,
+      "full": 0.863,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.1
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level1_1024": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.621,
+      "full": 0.621,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.794,
+      "full": 0.794,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.768,
+      "full": 0.679,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.205,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.71,
+      "full": 0.613,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.688,
+      "full": 0.625,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.688,
+      "full": 0.646,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.693,
+      "full": 0.637,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.828,
+      "full": 0.828,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.971,
+      "full": 0.971,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.929,
+      "full": 0.857,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.205,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.903,
+      "full": 0.806,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.719,
+      "full": 0.625,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.855,
+      "full": 0.818,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.85,
+      "full": 0.795,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.862,
+      "full": 0.862,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.982,
+      "full": 0.964,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.223,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.952,
+      "full": 0.903,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.812,
+      "full": 0.75,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.892,
+      "full": 0.869,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.896,
+      "full": 0.863,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_256": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.759,
+      "full": 0.759,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.971,
+      "full": 0.971,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.929,
+      "full": 0.893,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.194,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.957,
+      "full": 0.903,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.594,
+      "full": 0.438,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.834,
+      "full": 0.808,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.834,
+      "full": 0.788,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.1
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.862,
+      "full": 0.862,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.964,
+      "full": 0.964,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.25,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.973,
+      "full": 0.935,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.844,
+      "full": 0.75,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.889,
+      "full": 0.869,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.902,
+      "full": 0.87,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.75
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.3
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.966,
+      "full": 0.966,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.982,
+      "full": 0.964,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.394,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.973,
+      "full": 0.935,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.938,
+      "full": 0.875,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.936,
+      "full": 0.899,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.944,
+      "full": 0.904,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.75
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_1024": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.793,
+      "full": 0.793,
+      "n": 29
+     },
+     "B": {
+      "mean": 0.971,
+      "full": 0.971,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.946,
+      "full": 0.929,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.194,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.957,
+      "full": 0.903,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.625,
+      "full": 0.5,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.849,
+      "full": 0.828,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.847,
+      "full": 0.808,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.5
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.1
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.931,
+      "full": 0.931,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.964,
+      "full": 0.964,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.267,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 0.973,
+      "full": 0.935,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.875,
+      "full": 0.812,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.91,
+      "full": 0.889,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.92,
+      "full": 0.89,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.75
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.1
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.966,
+      "full": 0.966,
+      "n": 29
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 34
+     },
+     "C": {
+      "mean": 0.982,
+      "full": 0.964,
+      "n": 28
+     },
+     "D": {
+      "mean": 0.346,
+      "full": 0.0,
+      "n": 8
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 31
+     },
+     "R": {
+      "mean": 0.938,
+      "full": 0.875,
+      "n": 16
+     },
+     "ABCD": {
+      "mean": 0.932,
+      "full": 0.899,
+      "n": 99
+     },
+     "all": {
+      "mean": 0.947,
+      "full": 0.918,
+      "n": 146
+     }
+    },
+    "per_question": [
+     {
+      "qid": "A-emp-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "A-emp-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-NVDA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMD",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-INTC",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-AMZN",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-GOOGL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-WMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-JNJ",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-JPM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-XOM",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CVX",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-BA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-emp-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "A-aud-F",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMD",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-GOOGL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-TSLA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-WMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-COST",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PG",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-PFE",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-XOM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-BA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-ni-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-LMT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-CAT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "B-rev-F",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AAPL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-NVDA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMD",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-AMZN",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-TSLA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-WMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PG",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JNJ",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "C-ni-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-PFE",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-XOM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-CVX",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-emp-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "C-ni-LMT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "D-tsmc",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "D-ira",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "D-pillar-two",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-rare-earth",
+      "qtype": "D",
+      "score": 0.75
+     },
+     {
+      "qid": "D-ukraine",
+      "qtype": "D",
+      "score": 0.3
+     },
+     {
+      "qid": "D-israel",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "D-nuclear",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "D-quantum",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "P-acid-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AAPL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-MSFT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMD",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-INTC",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-AMZN",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-GOOGL",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-TSLA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-PFE",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CVX",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-BA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-LMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-acid-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "P-margin-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-intel-14a",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-INTC-the-u-s-government-acqui",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JNJ-the-separation-of-its-or",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-NVDA-openai",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-PG-the-middle-east",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-optimus",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AMD-a-guarantee-or-guarantee",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-AAPL-artificial-intelligence",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-GOOGL-indebtedness",
+      "qtype": "R",
+      "score": 0.5
+     },
+     {
+      "qid": "R-mention-WMT-climate-change",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-F-tariffs",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-TSLA-gigafactory-new-york-buf",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-XOM-pioneer-pioneer-natural-",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-mention-JPM-first-republic",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-mention-WMT-glp-1-medications",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "R-read-INTC",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "R-read-TSLA",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "subset": {}
+}

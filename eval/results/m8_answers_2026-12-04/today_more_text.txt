@@ -1,0 +1,10 @@
+Questions of the paid answer test (used for tuning): 122 questions
+  today's search with 100% of today's text finds 102, the new one with 100% finds 112 (won 14, lost 4, p = 0.031)
+  today's search with 116% of today's text finds 105, the new one with 116% finds 116 (won 13, lost 2, p = 0.0074)
+  today's search with 166% of today's text finds 110, the new one with 166% finds 118 (won 10, lost 2, p = 0.039)
+  today's search with 166% of today's text finds 110, the new one with 100% finds 112 (won 7, lost 5, p = 0.77)
+Step 1 questions (not used for tuning): 88 questions
+  today's search with 100% of today's text finds 69, the new one with 100% finds 76 (won 8, lost 1, p = 0.039)
+  today's search with 116% of today's text finds 70, the new one with 116% finds 76 (won 7, lost 1, p = 0.07)
+  today's search with 166% of today's text finds 72, the new one with 166% finds 79 (won 7, lost 0, p = 0.016)
+  today's search with 166% of today's text finds 72, the new one with 100% finds 76 (won 5, lost 1, p = 0.22)

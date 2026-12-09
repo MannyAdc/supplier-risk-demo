@@ -1,0 +1,1439 @@
+{
+ "date": "2026-12-01",
+ "set": "m5",
+ "router": "keyword",
+ "model": null,
+ "spent_usd": 0.0,
+ "summary": {
+  "n": 48,
+  "correct": 18,
+  "by_kind": {
+   "many": {
+    "correct": 3,
+    "n": 16
+   },
+   "two_years": {
+    "correct": 0,
+    "n": 16
+   },
+   "level2": {
+    "correct": 15,
+    "n": 16
+   }
+  },
+  "confusion": {
+   "many": {
+    "many": 4,
+    "level2": 12
+   },
+   "two_years": {
+    "level2": 16
+   },
+   "level2": {
+    "many": 1,
+    "level2": 15
+   }
+  },
+  "fallbacks": 0,
+  "fallbacks_right_path": 0,
+  "refusals_apart": 0,
+  "disputed": []
+ },
+ "rows": [
+  {
+   "qid": "N-M-01",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-M-02",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-25-000079",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-25-000101",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0000950170-25-100235",
+    "0001045810-25-000023",
+    "0000078003-26-000026",
+    "0000080424-25-000076",
+    "0001628280-26-003952",
+    "0000104169-25-000021",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-03",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-04",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-25-000079",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-25-000101",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0000950170-25-100235",
+    "0001045810-25-000023",
+    "0000078003-26-000026",
+    "0000080424-25-000076",
+    "0001628280-26-003952",
+    "0000104169-25-000021",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-05",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000037996-26-000015",
+    "0001628280-26-003952"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-06",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-07",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-M-08",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-09",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000050863-26-000011",
+    "0001628280-26-004195"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "BA",
+    "CAT",
+    "INTC",
+    "LMT"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-10",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-11",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000002488-25-000012",
+    "0001018724-25-000004",
+    "0000012927-25-000015",
+    "0000018230-25-000008",
+    "0000093410-25-000009",
+    "0000037996-25-000013",
+    "0001652044-25-000014",
+    "0000050863-25-000009",
+    "0000200406-25-000038",
+    "0000019617-25-000270",
+    "0000936468-25-000009",
+    "0000078003-25-000054",
+    "0001628280-25-003063",
+    "0000034088-25-000010"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [
+    2024
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-12",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000909832-26-000093",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000080424-26-000103",
+    "0000104169-26-000055"
+   ],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000909832-26-000093",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000080424-26-000103",
+    "0000104169-26-000055"
+   ],
+   "tickers": [],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-M-13",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0001018724-26-000004",
+    "0001652044-26-000018",
+    "0001193125-26-323660"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "MSFT"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-14",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0001628280-26-008131",
+    "0000078003-26-000026",
+    "0000104169-26-000055"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL",
+    "JPM",
+    "PFE",
+    "WMT"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-15",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000093410-26-000078",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-M-16",
+   "kind": "many",
+   "expected_path": "many",
+   "expected_route_path": "many",
+   "expected_accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-01",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000034088-25-000010",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "XOM"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-02",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000936468-25-000009",
+    "0001628280-26-004195"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "LMT"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-03",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000950170-25-100235",
+    "0001193125-26-323660"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "MSFT"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-04",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000078003-25-000054",
+    "0000078003-26-000026"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-05",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000034088-25-000010",
+    "0000034088-26-000045"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-06",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000078003-25-000054",
+    "0000078003-26-000026"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PFE"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-07",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000320193-25-000079",
+    "0000320193-26-000026"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-08",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001652044-25-000014",
+    "0001652044-26-000018"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "GOOGL"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-09",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001652044-25-000014",
+    "0001652044-26-000018"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "GOOGL"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-10",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000037996-25-000013",
+    "0000037996-26-000015"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "F"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-11",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000200406-25-000038",
+    "0000200406-26-000016"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "JNJ"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-12",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001628280-25-003063",
+    "0001628280-26-003952"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "TSLA"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-13",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001018724-25-000004",
+    "0001018724-26-000004"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AMZN"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-14",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000104169-25-000021",
+    "0000104169-26-000055"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "WMT"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-15",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0000050863-25-000009",
+    "0000050863-26-000011"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "INTC"
+   ],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-T-16",
+   "kind": "two_years",
+   "expected_path": "two_years",
+   "expected_route_path": "two_years",
+   "expected_accessions": [
+    "0001045810-25-000023",
+    "0001045810-26-000021"
+   ],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-L-01",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "many",
+   "accessions": [
+    "0000320193-26-000026",
+    "0000002488-26-000018",
+    "0001018724-26-000004",
+    "0001628280-26-004357",
+    "0000018230-26-000008",
+    "0000909832-26-000093",
+    "0000093410-26-000078",
+    "0000037996-26-000015",
+    "0001652044-26-000018",
+    "0000050863-26-000011",
+    "0000200406-26-000016",
+    "0001628280-26-008131",
+    "0001628280-26-004195",
+    "0001193125-26-323660",
+    "0001045810-26-000021",
+    "0000078003-26-000026",
+    "0000080424-26-000103",
+    "0001628280-26-003952",
+    "0000104169-26-000055",
+    "0000034088-26-000045"
+   ],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": false
+  },
+  {
+   "qid": "N-L-02",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "INTC"
+   ],
+   "fiscal_years": [
+    2024
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-03",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "AAPL"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-04",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "TSLA"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-05",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "BA"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-06",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "GOOGL"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-07",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "PG"
+   ],
+   "fiscal_years": [
+    2025,
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-08",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "COST"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-09",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "LMT"
+   ],
+   "fiscal_years": [
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-10",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "F"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-11",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "CAT"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-12",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-13",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "WMT"
+   ],
+   "fiscal_years": [
+    2026
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-14",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [
+    2024,
+    2025
+   ],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-15",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  },
+  {
+   "qid": "N-L-16",
+   "kind": "level2",
+   "expected_path": "level2",
+   "expected_route_path": "level2",
+   "expected_accessions": [],
+   "path": "level2",
+   "accessions": [],
+   "tickers": [
+    "BA"
+   ],
+   "fiscal_years": [],
+   "fallback": "",
+   "model_path": "",
+   "router": "keyword",
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "disputed": false,
+   "correct": true
+  }
+ ]
+}

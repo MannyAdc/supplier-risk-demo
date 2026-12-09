@@ -1,0 +1,2758 @@
+{
+ "A-aud-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-CVX": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-F": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-aud-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-aud-XOM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "XOM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-emp-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-emp-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-emp-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "A-emp-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "A-emp-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-CVX": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-ni-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-ni-XOM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "XOM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-rev-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-rev-F": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-rev-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-rev-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "B-rev-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "B-rev-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "C-emp-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-emp-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-emp-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-emp-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-emp-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-emp-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-CVX": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "C-ni-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "C-ni-XOM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "XOM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "D-ira": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-israel": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-nuclear": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-pillar-two": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-quantum": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-rare-earth": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-tsmc": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "D-ukraine": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "P-acid-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-acid-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-acid-CVX": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-F": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-acid-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-acid-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-acid-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-acid-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-AMD": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-F": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "P-margin-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "P-margin-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "R-mention-AAPL-artificial-intelligence": {
+  "accessions": [
+   "0000320193-25-000079",
+   "0000320193-26-000026"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (AAPL), years [2025, 2026]",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "R-mention-AMD-a-guarantee-or-guarantee": {
+  "accessions": [
+   "0000002488-25-000012",
+   "0000002488-26-000018"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (AMD), years [2024, 2025]",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-F-tariffs": {
+  "accessions": [
+   "0000037996-25-000013",
+   "0000037996-26-000015"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (F), years [2024, 2025]",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-GOOGL-indebtedness": {
+  "accessions": [
+   "0001652044-25-000014",
+   "0001652044-26-000018"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (GOOGL), years [2024, 2025]",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-INTC-intel-14a": {
+  "accessions": [
+   "0000050863-25-000009",
+   "0000050863-26-000011"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (INTC), years [2024, 2025]",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-INTC-the-u-s-government-acqui": {
+  "accessions": [
+   "0000050863-25-000009",
+   "0000050863-26-000011"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (INTC), years [2024, 2025]",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-JNJ-the-separation-of-its-or": {
+  "accessions": [
+   "0000200406-25-000038",
+   "0000200406-26-000016"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (JNJ), years [2024, 2025]",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-JPM-first-republic": {
+  "accessions": [
+   "0000019617-25-000270",
+   "0001628280-26-008131"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (JPM), years [2024, 2025]",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-NVDA-openai": {
+  "accessions": [
+   "0001045810-25-000023",
+   "0001045810-26-000021"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (NVDA), years [2025, 2026]",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "R-mention-PG-the-middle-east": {
+  "accessions": [
+   "0000080424-25-000076",
+   "0000080424-26-000103"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (PG), years [2025, 2026]",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "R-mention-TSLA-gigafactory-new-york-buf": {
+  "accessions": [
+   "0001628280-25-003063",
+   "0001628280-26-003952"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (TSLA), years [2024, 2025]",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-TSLA-optimus": {
+  "accessions": [
+   "0001628280-25-003063",
+   "0001628280-26-003952"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (TSLA), years [2024, 2025]",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-mention-WMT-climate-change": {
+  "accessions": [
+   "0000104169-25-000021",
+   "0000104169-26-000055"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (WMT), years [2025, 2026]",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "R-mention-WMT-glp-1-medications": {
+  "accessions": [
+   "0000104169-25-000021",
+   "0000104169-26-000055"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (WMT), years [2025, 2026]",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "R-mention-XOM-pioneer-pioneer-natural-": {
+  "accessions": [
+   "0000034088-25-000010",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (XOM), years [2024, 2025]",
+  "tickers": [
+   "XOM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "R-read-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "R-read-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "R-read-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-A-audsince-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-A-audsince-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-A-audsince-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-A-holders-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-A-holders-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-A-holders-LMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "LMT"
+  ],
+  "years": [
+   2024
+  ]
+ },
+ "T-A-holders-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-A-holders-TSLA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-B-assets-CVX": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2024
+  ]
+ },
+ "T-B-capex-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-B-equity-AMZN": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AMZN"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-B-goodwill-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-B-ocf-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-B-rd-INTC": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-B-sbc-AAPL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-B-tax-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-C-assets-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-C-capex-GOOGL": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-C-holders-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-C-holders-JPM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JPM"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-C-ocf-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-C-rd-MSFT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-D-dma": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-D-lithium": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-D-medicare": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-D-pfas": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-D-shutdown": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-D-venezuela": {
+  "accessions": [
+   "0000320193-26-000026",
+   "0000002488-26-000018",
+   "0001018724-26-000004",
+   "0001628280-26-004357",
+   "0000018230-26-000008",
+   "0000909832-26-000093",
+   "0000093410-26-000078",
+   "0000037996-26-000015",
+   "0001652044-26-000018",
+   "0000050863-26-000011",
+   "0000200406-26-000016",
+   "0001628280-26-008131",
+   "0001628280-26-004195",
+   "0001193125-26-323660",
+   "0001045810-26-000021",
+   "0000078003-26-000026",
+   "0000080424-26-000103",
+   "0001628280-26-003952",
+   "0000104169-26-000055",
+   "0000034088-26-000045"
+  ],
+  "call_cap": 30,
+  "path": "many",
+  "reason": "many-companies wording, all companies, newest filing of each company",
+  "tickers": [],
+  "years": []
+ },
+ "T-P-fcf-COST": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "COST"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-P-fcf-JNJ": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-P-fcf-WMT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "WMT"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-P-fcf-XOM": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "XOM"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-P-nav-CAT": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-P-nav-F": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-P-nav-NVDA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-P-nav-PG": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2026
+  ]
+ },
+ "T-R-mention-AAPL": {
+  "accessions": [
+   "0000320193-25-000079",
+   "0000320193-26-000026"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (AAPL), years [2025, 2026]",
+  "tickers": [
+   "AAPL"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-R-mention-AMD": {
+  "accessions": [
+   "0000002488-25-000012",
+   "0000002488-26-000018"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (AMD), years [2024, 2025]",
+  "tickers": [
+   "AMD"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-CAT": {
+  "accessions": [
+   "0000018230-25-000008",
+   "0000018230-26-000008"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (CAT), years [2024, 2025]",
+  "tickers": [
+   "CAT"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-CVX": {
+  "accessions": [
+   "0000093410-25-000009",
+   "0000093410-26-000078"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (CVX), years [2024, 2025]",
+  "tickers": [
+   "CVX"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-F": {
+  "accessions": [
+   "0000037996-25-000013",
+   "0000037996-26-000015"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (F), years [2024, 2025]",
+  "tickers": [
+   "F"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-GOOGL": {
+  "accessions": [
+   "0001652044-25-000014",
+   "0001652044-26-000018"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (GOOGL), years [2024, 2025]",
+  "tickers": [
+   "GOOGL"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-INTC": {
+  "accessions": [
+   "0000050863-25-000009",
+   "0000050863-26-000011"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (INTC), years [2024, 2025]",
+  "tickers": [
+   "INTC"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-JNJ": {
+  "accessions": [
+   "0000200406-25-000038",
+   "0000200406-26-000016"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (JNJ), years [2024, 2025]",
+  "tickers": [
+   "JNJ"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-mention-MSFT": {
+  "accessions": [
+   "0000950170-25-100235",
+   "0001193125-26-323660"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (MSFT), years [2025, 2026]",
+  "tickers": [
+   "MSFT"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-R-mention-NVDA": {
+  "accessions": [
+   "0001045810-25-000023",
+   "0001045810-26-000021"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (NVDA), years [2025, 2026]",
+  "tickers": [
+   "NVDA"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-R-mention-PG": {
+  "accessions": [
+   "0000080424-25-000076",
+   "0000080424-26-000103"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (PG), years [2025, 2026]",
+  "tickers": [
+   "PG"
+  ],
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ "T-R-mention-TSLA": {
+  "accessions": [
+   "0001628280-25-003063",
+   "0001628280-26-003952"
+  ],
+  "call_cap": 4,
+  "path": "two_years",
+  "reason": "two-year mention wording, one company (TSLA), years [2024, 2025]",
+  "tickers": [
+   "TSLA"
+  ],
+  "years": [
+   2024,
+   2025
+  ]
+ },
+ "T-R-read-BA": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "BA"
+  ],
+  "years": [
+   2025
+  ]
+ },
+ "T-R-read-PFE": {
+  "accessions": [],
+  "call_cap": 1,
+  "path": "level2",
+  "reason": "no multi-filing wording",
+  "tickers": [
+   "PFE"
+  ],
+  "years": [
+   2025
+  ]
+ }
+}

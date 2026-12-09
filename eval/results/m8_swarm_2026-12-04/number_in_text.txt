@@ -1,0 +1,5 @@
+today: 14 right, 17 with the numbers stated only in the text (T-A-holders-LMT, T-A-holders-TSLA, T-A-holders-COST)
+today166: 16 right, 17 with the numbers stated only in the text (T-A-holders-COST)
+new: 16 right, 18 with the numbers stated only in the text (T-A-holders-LMT, T-A-holders-COST)
+new166: 16 right, 19 with the numbers stated only in the text (T-A-holders-LMT, T-A-holders-TSLA, T-A-holders-COST)
+swarm: 18 right, 18 with the numbers stated only in the text (none)

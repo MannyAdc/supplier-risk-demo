@@ -1,0 +1,112 @@
+# The demo on the AWS instance (M3 task T012). boot.sh (T013) sets API_IMAGE, PERIOD_START,
+# DOMAIN, ACCESS_CODE and POSTGRES_PASSWORD, then runs `docker compose -f compose.aws.yml up -d`.
+# No secret value is in this file. Only Caddy publishes ports (80 and 443). Facts and sources:
+# docs/DECISIONS.md, D36.
+#
+# restart: on-failure restarts a crashed container, but "doesn't restart the container if the
+# daemon restarts" [read: Docker, "Start containers automatically"]. So after a stop and start,
+# nothing runs with the old PERIOD_START until boot.sh recreates the containers.
+name: procrisk
+
+services:
+  db:
+    # pg18 index digest, read from Docker Hub on 27 Nov 2026 (it includes linux/arm64).
+    image: pgvector/pgvector:pg18@sha256:38681dc6eaf55308e2a4c6de392d131652dcfac70e1263e35cd9b5ea3fe39782
+    environment:
+      POSTGRES_USER: filings
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?boot.sh sets POSTGRES_PASSWORD}
+      POSTGRES_DB: filings
+    # The password is stored in the database on its first start only: the variables "will
+    # only have an effect if you start the container with a data directory that is empty"
+    # [read: postgres on Docker Hub]. Changing it later needs a fresh volume and a restore (D36).
+    volumes:
+      - pgdata:/var/lib/postgresql
+    shm_size: 256mb
+    healthcheck:
+      # Over TCP: on an empty volume the image's temporary first server listens on the socket
+      # only (listen_addresses=''), so a socket check could pass before the real start.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U filings -d filings"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [back]
+    restart: on-failure
+    security_opt: ["no-new-privileges:true"]
+
+  # No health check here: /health answers 503 "starting" until the data is restored, and a
+  # check must never turn a long restore into a restart loop (PR #47 review).
+  api:
+    image: ${API_IMAGE:?boot.sh sets API_IMAGE}
+    environment:
+      DEPLOYED: "true"
+      PERIOD_START: ${PERIOD_START:?boot.sh sets PERIOD_START}
+      ACCESS_CODE: ${ACCESS_CODE:?boot.sh sets ACCESS_CODE}
+      POSTGRES_HOST: db
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: filings
+      POSTGRES_DB: filings
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?boot.sh sets POSTGRES_PASSWORD}
+      AWS_REGION: ap-southeast-2
+      # The same values as .env.example and the template's model parameters (rule 4).
+      ANSWER_MODEL: deepseek.v3.2
+      EMBED_MODEL: amazon.titan-embed-text-v2:0
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [front, back]
+    restart: on-failure
+    # Security review 2, finding 10: a read-only root file system, a size-limited /tmp in memory,
+    # no capabilities and no privilege gain. Probed on the laptop: the API starts and answers
+    # /health, and reaches bedrock-runtime.ap-southeast-2.amazonaws.com:443 over "front" with
+    # either network joined first [tested].
+    read_only: true
+    tmpfs: ["/tmp:size=64m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  caddy:
+    # 2.11.9 index digest, read from Docker Hub on 27 Nov 2026 (it includes linux/arm64).
+    # Licence Apache-2.0.
+    image: caddy:2.11.9@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b
+    environment:
+      DOMAIN: ${DOMAIN:?boot.sh sets DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # A single file: an edit that replaces the file is seen only after the container is
+      # recreated [read: caddy on Docker Hub]. boot.sh recreates it at every boot.
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      # Certificates live in /data: "it's very important to persist the data directory"
+      # [read: caddy on Docker Hub]. Without it, each start asks Let's Encrypt again.
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_started
+    networks: [front]
+    restart: on-failure
+    # Caddy faces the internet. It keeps only the right to bind ports 80 and 443, and its root
+    # file system is read-only, with /tmp in memory (security review 2, finding 10). Probed on
+    # the laptop: it binds 443, saves certificates in /data and serves HTTPS [tested].
+    read_only: true
+    tmpfs: ["/tmp:size=16m"]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: ["no-new-privileges:true"]
+
+# Caddy and the API share "front", the API and the database share "back". So Caddy cannot
+# reach the database. "back" is internal, so the database has no route out to the internet or
+# the metadata service (security review 2, finding 3): an internal network "lets you create
+# an externally isolated network" [read: Compose networks reference, 27 Nov 2026]. Whether DNS
+# lookups are blocked too depends on the Docker version (fixed in 26.0, CVE-2024-29018), so
+# T019 records `docker version` on the instance.
+networks:
+  front:
+  back:
+    internal: true
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

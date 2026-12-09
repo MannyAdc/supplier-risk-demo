@@ -1,0 +1,24 @@
+.env
+.env.*
+*.env
+# config/ is an allow-list: only the two files the API reads enter the build context. The
+# folder also holds local-only files, such as the git-ignored names list (AGENTS.md rule 2).
+config/*
+!config/companies.json
+!config/prices.json
+.venv/
+data/
+**/*.dump
+**/*.dump.*
+eval/runs/
+.git/
+.claude/
+.aws/
+aws-keys/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pem
+*.key
+credentials
+credentials.*

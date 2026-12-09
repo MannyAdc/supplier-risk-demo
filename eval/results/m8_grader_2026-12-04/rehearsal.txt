@@ -1,0 +1,9 @@
+T: answers right today 11, today24 12, new24 13 of 13
+T: explanations right today 4, today24 4, new24 4 of 6
+Explanations count: 19 different answers marked by both graders, 0 replies could not be read, the graders disagree on 1 answers
+today24 against today: won 1, lost 0 (both runs), p = 1, 0 not repeated yet
+new24 against today: won 2, lost 0 (both runs), p = 0.5, 0 not repeated yet
+new24 against today24: won 1, lost 0 (both runs), p = 1, 0 not repeated yet
+Rule 1, earned: none
+The search for the product: today
+Spent in all: USD 0.2510 of 1.20

@@ -1,0 +1,87 @@
+{
+ "N-M-01": [
+  [
+   "key_right",
+   "CVX, F, JNJ, TSLA, XOM",
+   "NJ. Leaving JNJ out needs the narrower reading \"lithium as a battery metal or business\", and the wording does not say that. The key matches the literal reading and agrees with Team A. Team B's answer (CVX, F, TSLA, XOM) narrows the question beyond its wording."
+  ],
+  [
+   "key_right",
+   "CVX, F, JNJ, TSLA, XOM",
+   "ithium appearing in the filing. Nothing in the wording limits the question to lithium the battery metal, so Team B's reason for dropping JNJ goes beyond what the question asks. No other company's filing contains the word, so no company is missing from the key."
+  ],
+  [
+   "key_right",
+   "CVX, F, JNJ, TSLA, XOM",
+   "ing, not about a business tie to the metal. So JNJ belongs in the set. Team B left JNJ out by reading the question as being about lithium as a topic. The question names no such limit, so that reading is weaker. I found no hit the key missed and no wrong count."
+  ]
+ ],
+ "N-M-16": [
+  [
+   "both_defensible",
+   "AMD, CAT, COST, CVX, JNJ, JPM, WMT, XOM",
+   "wn note admits the gap. So the literal key is right, but the broader set of eight companies is also defensible. The literal reading is the stronger one. A visitor would most likely expect the word itself, and AMD's context (Asian fabs) points more to typhoons."
+  ],
+  [
+   "both_defensible",
+   "AMD, CAT, COST, CVX, JNJ, JPM, WMT, XOM",
+   " AMD's passage is about where its own and partner facilities are located, probably typhoon-prone regions, not Atlantic hurricanes. Neither company names hurricanes specifically. So the literal key is defensible, and so is the broader set that adds AMD and JPM."
+  ],
+  [
+   "both_defensible",
+   "AMD, CAT, COST, CVX, JNJ, JPM, WMT, XOM",
+   "an acute physical climate risk (JPM). The question does not say \"the word hurricane\". So both the literal key and the broader set are defensible. The key is not clearly wrong, because \"tropical cyclone\" is a wider category and does not name hurricanes as such."
+  ]
+ ],
+ "N-T-09": [
+  [
+   "key_right",
+   "only fiscal 2024",
+   "ars also say AI is used to \"impersonate members of senior management\". That describes an attack method and never calls it a deepfake, so it does not support \"both\". A careful analyst asking whether the company discussed deepfakes would answer only fiscal 2024."
+  ],
+  [
+   "key_right",
+   "only fiscal 2024",
+   "never names deepfakes, and it appears in both years, so it cannot separate them. Calling the FY2025 bill-topic list a discussion of deepfakes would stretch the wording too far. So \"both\" is not an honest second reading, and the key \"only fiscal 2024\" is right."
+  ],
+  [
+   "key_right",
+   "only fiscal 2024",
+   "asking whether Google discussed deepfakes would expect an explicit treatment of them. Only FY2024 has one. A very broad reading could stretch FY2025's \"synthetic media\" item or the impersonation line into \"both\". That is weaker than the key, so the key stands."
+  ]
+ ],
+ "N-M-12": [
+  [
+   "both_defensible",
+   "AAPL, MSFT, NVDA",
+   "ussed generative AI\" could fairly count this as a discussion of generative AI, even without the exact phrase. WMT, COST and PG only mention AI in general terms, so I leave them out. The key is defensible on the exact term. Adding AAPL is defensible on meaning."
+  ],
+  [
+   "key_right",
+   "MSFT, NVDA",
+   "d of passing references to AI-produced content. A meaning-based reading would therefore drift to include most or all six companies, so it is not a clear alternative. MSFT's single mention is a real use of the term, so MSFT belongs in the key. The key is right."
+  ],
+  [
+   "both_defensible",
+   "MSFT, NVDA, AAPL",
+   "nclude AAPL. WMT, PG and COST mention AI only in general terms, or as a tool attackers use (WMT line 282, PG line 176 deep fakes). They are weaker cases and not needed. Both readings hold, so the verdict is both_defensible, with AAPL added in the other answer."
+  ]
+ ],
+ "N-T-13": [
+  [
+   "key_right",
+   "neither",
+   "either\". Reading the generic \"gatekeepers\" sentence as a reference would stretch the question's wording. Even that loose reading could only give \"both\", because the sentence is the same in both years. The strict reading is the natural one, so the key is right."
+  ],
+  [
+   "key_right",
+   "neither",
+   "ame in both years. It speaks of existing and new laws in general and names no statute, so it is not a reference to the Act. Even if it were counted, the answer would be \"both\", not a one-year option. The plain reading supports \"neither\", which matches the key."
+  ],
+  [
+   "key_right",
+   "neither",
+   "ed Patent Court (lines 1234/1217), not the DMA. A loose reading would make the answer 'both', since the wording is the same in both years. That reading is weak, because 'reference the Digital Markets Act' asks about the named act. The key 'neither' is correct."
+  ]
+ ]
+}

@@ -1,0 +1,76 @@
+== T021 and T022: Levels 0 to 3 on the 50 test questions (main at 39cdc37 for Level 0, 6930467 for the Level 1 re-run, Level 2 and Level 3)
+== python scripts/score_answers.py eval/runs/20261125_2218_level0_deepseek.v3.2_test.jsonl --test-set
+type     n  correct  refused  format  quotes  found  in chunk
+A        8     0.00        8       0       0   0.00      0.00
+B        8     0.00        8       0       0   0.00      0.00
+C        6     0.00        6       0       0   0.00      0.00
+D        6     0.00        6       0       0   0.00      0.00
+P        8     0.00        8       0       0   0.00      0.00
+R       14     0.00       11       0       0   0.00      0.00
+Tokens in/out: 17394 3037
+D: company recall 0.00, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 0 supported, 0 unsupported, 0 named nothing, 6 skipped (refused or malformed), of 6 questions
+R: quote from its own filing for every named company or filing: 0 supported, 1 unsupported, 2 named nothing, 9 skipped (refused or malformed), of 12 questions
+== python scripts/score_answers.py eval/runs/20261125_2245_level1_deepseek.v3.2_test.jsonl --test-set
+type     n  correct  refused  format  quotes  found  in chunk
+A        8     0.12        5       0       3   1.00      1.00
+B        8     1.00        0       0      11   0.91      0.91
+C        6     0.33        1       0      10   1.00      1.00
+D        6     0.00        2       0      10   1.00      0.70
+P        8     0.88        0       0      19   0.89      0.79
+R       14     0.43        1       0      28   0.89      0.46
+Tokens in/out: 200971 8248
+D: company recall 0.23, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 0 unsupported, 0 named nothing, 2 skipped (refused or malformed), of 6 questions
+R: quote from its own filing for every named company or filing: 1 supported, 0 unsupported, 10 named nothing, 1 skipped (refused or malformed), of 12 questions
+== python scripts/score_answers.py eval/runs/20261125_2259_level2_deepseek.v3.2_test.jsonl --test-set
+type     n  correct  refused  format  quotes  found  in chunk
+A        8     0.50        1       0       7   1.00      0.86
+B        8     1.00        0       0      11   1.00      0.91
+C        6     0.67        1       0       9   1.00      1.00
+D        6     0.00        0       0      13   0.85      0.77
+P        8     0.88        0       0      20   0.95      0.85
+R       14     0.43        0       0      27   0.93      0.78
+Tokens in/out: 207927 9515
+D: company recall 0.29, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 1 unsupported, 1 named nothing, 0 skipped (refused or malformed), of 6 questions
+R: quote from its own filing for every named company or filing: 2 supported, 0 unsupported, 10 named nothing, 0 skipped (refused or malformed), of 12 questions
+== python scripts/score_answers.py eval/runs/20261125_2316_level3_deepseek.v3.2_test.jsonl --test-set
+type     n  correct  refused  format  quotes  found  in chunk
+A        8     0.50        1       0       7   1.00      1.00
+B        8     1.00        0       0      12   1.00      0.92
+C        6     0.67        1       0      10   1.00      1.00
+D        6     1.00        0       0      28   1.00      1.00
+P        8     0.88        0       0      20   0.85      0.75
+R       14     0.93        0       0      14   1.00      1.00
+Tokens in/out: 744860 11495
+D: company recall 1.00, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 6 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 6 questions
+R: quote from its own filing for every named company or filing: 8 supported, 0 unsupported, 4 named nothing, 0 skipped (refused or malformed), of 12 questions
+== python scripts/compare_runs.py eval/runs/20261125_2316_level3_deepseek.v3.2_test.jsonl eval/runs/20261125_2259_level2_deepseek.v3.2_test.jsonl --test-set
+Paths: {'level2': 32, 'many': 6, 'two_years': 12}
+Correct per type (Level 3): A 4 of 8, B 8 of 8, C 4 of 6, D 6 of 6, P 7 of 8, R 13 of 14
+SC-001: both 2 of 3, only newer year 3 of 3
+Questions whose result changed against Level 2:
+  T-D-venezuela: Level 2 wrong, Level 3 right
+  T-D-dma: Level 2 wrong, Level 3 right
+  T-D-pfas: Level 2 wrong, Level 3 right
+  T-D-medicare: Level 2 wrong, Level 3 right
+  T-D-lithium: Level 2 wrong, Level 3 right
+  T-D-shutdown: Level 2 wrong, Level 3 right
+  T-R-mention-MSFT: Level 2 wrong, Level 3 right
+  T-R-mention-NVDA: Level 2 wrong, Level 3 right
+  T-R-mention-GOOGL: Level 2 wrong, Level 3 right
+  T-R-mention-INTC: Level 2 wrong, Level 3 right
+  T-R-mention-CVX: Level 2 wrong, Level 3 right
+  T-R-mention-AMD: Level 2 wrong, Level 3 right
+  T-R-mention-F: Level 2 wrong, Level 3 right
+Judge steps with a cleaned chunk id: 2. Rejected judge replies: 0.
+Cost per type in USD, from tokens (Level 2 / Level 3, Level 3 model calls):
+  A: 0.0218 / 0.0218 (8 calls)
+  B: 0.0268 / 0.0269 (8 calls)
+  C: 0.0192 / 0.0193 (6 calls)
+  D: 0.0171 / 0.3236 (160 calls)
+  P: 0.0285 / 0.0285 (8 calls)
+  R: 0.0375 / 0.0775 (47 calls)
+Total: Level 2 USD 0.1509, Level 3 USD 0.4976 (237 calls)

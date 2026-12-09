@@ -1,0 +1,57 @@
+# Local Postgres with pgvector. Demo setup on one laptop.
+# Image and tags: https://github.com/pgvector/pgvector (read 24 Nov 2026).
+# Values come from .env (git-ignored). See .env.example.
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-filings}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-filings}
+    ports:
+      # Bound to this computer only. Host port 5433, because another Postgres
+      # on this laptop already uses 5432. Change POSTGRES_PORT in .env if needed.
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    shm_size: 256mb
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-filings} -d ${POSTGRES_DB:-filings}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Optional API container. Starts only with: docker compose --profile api up -d
+  # It reads AWS credentials from your own AWS folder, mounted read-only. The
+  # credentials are never copied into the image.
+  api:
+    profiles: ["api"]
+    build:
+      context: .
+      secrets: [extra_ca]
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_PORT: "5432"
+      # The trust store built into the image (replaces a host path from .env).
+      AWS_CA_BUNDLE: /app/ca-bundle.pem
+      REQUESTS_CA_BUNDLE: /app/ca-bundle.pem
+      AWS_CONFIG_FILE: /home/app/.aws/config
+      AWS_SHARED_CREDENTIALS_FILE: /home/app/.aws/credentials
+    volumes:
+      - ${USERPROFILE:-~}/.aws:/home/app/.aws:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+# Build secret for the API image: a full CA bundle when antivirus re-signs HTTPS.
+# Set EXTRA_CA_FILE to its path when building; otherwise an empty file is used.
+secrets:
+  extra_ca:
+    file: ${EXTRA_CA_FILE:-./docker/no-extra-ca.txt}
+
+volumes:
+  pgdata:

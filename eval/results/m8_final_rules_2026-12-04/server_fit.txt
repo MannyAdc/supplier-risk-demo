@@ -1,0 +1,8 @@
+today loaded, 11336 rows so far 10 s 124.4MiB / 1GiB
+tables loaded, 40045 rows so far 40 s 184.6MiB / 1GiB
+p500 loaded, 84661 rows so far 99 s 233.2MiB / 1GiB
+table ('509 MB', '517 MB', 84661) memory now 251.3MiB / 1GiB
+one company, vector search over 3 versions: median 87 ms, max 1137 ms
+one company, texts and keyword search: median 448 ms, max 3147 ms
+no company named, vector search over everything: median 509 ms, max 1053 ms
+memory at the end 546.3MiB / 1GiB

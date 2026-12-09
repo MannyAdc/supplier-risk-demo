@@ -1,0 +1,24 @@
+== 20261125_0923_level1
+type     n  correct  refused  format  quotes  found  in chunk
+A       29     0.90        3       0      40   0.82      0.72
+B       34     0.97        1       0      50   0.94      0.66
+C       28     0.93        0       0      53   0.98      0.94
+D        8     0.00        0       1      12   1.00      0.75
+P       31     0.81        0       0      78   0.86      0.71
+R       18     0.67        0       0      33   0.88      0.85
+Tokens in/out: 616825 24867
+D: company recall 0.24, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 3 supported, 3 unsupported, 1 named nothing, 1 skipped (refused or malformed), of 8 questions
+R: quote from its own filing for every named company or filing: 9 supported, 0 unsupported, 6 named nothing, 0 skipped (refused or malformed), of 15 questions
+== 20261125_0932_level2
+type     n  correct  refused  format  quotes  found  in chunk
+A       29     0.97        1       0      47   0.81      0.77
+B       34     1.00        0       0      52   0.98      0.90
+C       28     1.00        0       0      55   1.00      0.84
+D        8     0.00        0       0      18   1.00      1.00
+P       31     0.87        0       0      76   0.72      0.66
+R       18     0.61        0       1      28   1.00      0.86
+Tokens in/out: 626137 24191
+D: company recall 0.35, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 2 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 8 questions
+R: quote from its own filing for every named company or filing: 11 supported, 0 unsupported, 3 named nothing, 1 skipped (refused or malformed), of 15 questions

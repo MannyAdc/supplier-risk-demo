@@ -1,0 +1,83 @@
+{
+ "grades": {
+  "N-L-13": {
+   "choice": "yes",
+   "input_tokens": 204,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-01": {
+   "choice": "both",
+   "input_tokens": 227,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-02": {
+   "choice": "neither",
+   "input_tokens": 220,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-03": {
+   "choice": "only fiscal 2025",
+   "input_tokens": 218,
+   "output_tokens": 11,
+   "source": "grader"
+  },
+  "N-T-04": {
+   "choice": "neither",
+   "input_tokens": 226,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-05": {
+   "choice": "neither",
+   "input_tokens": 217,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-06": {
+   "choice": "only fiscal 2025",
+   "input_tokens": 228,
+   "output_tokens": 11,
+   "source": "grader"
+  },
+  "N-T-07": {
+   "choice": "only fiscal 2026",
+   "input_tokens": 229,
+   "output_tokens": 11,
+   "source": "grader"
+  },
+  "N-T-08": {
+   "choice": "neither",
+   "input_tokens": 207,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-11": {
+   "choice": "both",
+   "input_tokens": 232,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-12": {
+   "choice": "only fiscal 2024",
+   "input_tokens": 233,
+   "output_tokens": 11,
+   "source": "grader"
+  },
+  "N-T-14": {
+   "choice": "both",
+   "input_tokens": 231,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-16": {
+   "choice": "neither",
+   "input_tokens": 231,
+   "output_tokens": 8,
+   "source": "grader"
+  }
+ },
+ "model": "deepseek.v3.2"
+}

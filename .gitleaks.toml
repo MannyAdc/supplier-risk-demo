@@ -1,0 +1,31 @@
+# The secret filter. It runs before every commit and on GitHub (tests/test_secret_filter.py).
+# It holds rules only, never a secret. Values are hidden in its output (--redact).
+
+[extend]
+useDefault = true   # gitleaks' own rules, as in voc-demo
+
+[[rules]]
+id = "aws-account-number"
+description = "An AWS account number. It was in 107 GitHub logs (5 Dec 2026)."
+regex = '''(?i)arn:aws[a-z-]*:[a-z0-9-]*:[a-z0-9-]*:(\d{12}):|\b(\d{12})\.(?:dkr\.ecr|signin\.aws)\.|(?:account|registry)[ _-]?(?:id|number)?[\\"' :=`*]{1,8}(\d{4}-?\d{4}-?\d{4})\b'''
+keywords = ["arn:aws", "dkr.ecr", "signin.aws", "account", "registry"]
+
+  [[rules.allowlists]]
+  description = "Invented numbers from AWS's own examples"
+  regexTarget = "match"
+  regexes = ['''123456789012''', '''111122223333''', '''000000000000''']
+
+# False alarms, checked one by one on 5 Dec 2026. Only these exact cases are allowed.
+[[allowlists]]
+description = "File fingerprints (SHA-256), next to file names that hold the word key"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''^eval/m8_final_test_freeze\.json$''']
+regexes = ['''^[0-9a-f]{64}$''']
+
+[[allowlists]]
+description = "A made-up key in the test that checks the masking"
+targetRules = ["aws-access-token"]
+condition = "AND"
+paths = ['''^tests/test_smoke_mask\.py$''']
+regexes = ['''^AKIAABCDEF''']

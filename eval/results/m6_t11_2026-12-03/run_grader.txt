@@ -1,0 +1,14 @@
+Copied from the console output of the three grader runs on 3 Dec 2026, about 06:57 (the dry runs first, then --confirm-cost). The grades files hold the token counts.
+
+> scripts/grade_choices.py --m6-set <log> --dry-run
+eval\runs\20261203_0629_level4_deepseek.v3.2_m6.jsonl: 0 grader calls, at most USD 0.0000 (deepseek.v3.2).
+eval\runs\20261203_0642_level3_deepseek.v3.2_ai_m6.jsonl: 0 grader calls, at most USD 0.0000 (deepseek.v3.2).
+eval\runs\20261203_0652_level2_deepseek.v3.2_m6.jsonl: 7 grader calls, at most USD 0.0023 (deepseek.v3.2).
+
+> scripts/grade_choices.py --m6-set <log> --confirm-cost
+eval\runs\20261203_0629_level4_deepseek.v3.2_m6.jsonl: 0 grader calls, at most USD 0.0000 (deepseek.v3.2).
+Graded 12 answers. Spent USD 0.0000. Wrote eval\runs\20261203_0629_level4_deepseek.v3.2_m6.grades.json
+eval\runs\20261203_0642_level3_deepseek.v3.2_ai_m6.jsonl: 0 grader calls, at most USD 0.0000 (deepseek.v3.2).
+Graded 12 answers. Spent USD 0.0000. Wrote eval\runs\20261203_0642_level3_deepseek.v3.2_ai_m6.grades.json
+eval\runs\20261203_0652_level2_deepseek.v3.2_m6.jsonl: 7 grader calls, at most USD 0.0023 (deepseek.v3.2).
+Graded 7 answers. Spent USD 0.0012. Wrote eval\runs\20261203_0652_level2_deepseek.v3.2_m6.grades.json

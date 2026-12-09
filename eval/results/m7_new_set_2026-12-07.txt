@@ -1,0 +1,35 @@
+scripts/compare_m7_runs.py new-set --drop M7-L-01
+
+Left out after the owner's checks: M7-L-01
+SC-A (20 list questions): M7 judge 13, M6 judge 9; right only with M7 4, only with M6 0, exact McNemar p = 0.125: passed. Said: no clear difference
+  many: M7 judge 7 of 8, M6 judge 6 of 8
+  many_two_years: M7 judge 6 of 12, M6 judge 3 of 12
+  Luck alone meets SC-A's rule 26 to 33 percent of the time, so a pass decides the default only (rules, section 3).
+Number questions, apart (3): L0 0, L1 2, L2 2, L2-8 2, L3 2, L4-m6 2, L4-m7 2
+Shown next to the scorer, decides nothing: right_or_stated takes L0 1, L1 3, L2 2, L2-8 2, L3 7, L4-m6 11, L4-m7 15
+SC-C on the new set: the most one question cost, USD: L4-m6 0.1278, L4-m7 0.1275, L3 0.0649 (limit 0.25): passed
+Per question (qid, kind, then right or wrong at each level, then the Level 4 paths):
+  M7-B-01 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 right, L4-m6 right, L4-m7 right; many_two_years, many_two_years
+  M7-B-02 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-B-03 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-B-04 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 right; many_two_years, many_two_years
+  M7-B-05 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 right; many_two_years, many_two_years
+  M7-B-06 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-B-07 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-B-08 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 right; many_two_years, many_two_years
+  M7-B-09 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-B-10 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 right, L4-m7 right; many_two_years, many_two_years
+  M7-B-11 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 right, L4-m7 right; many_two_years, many_two_years
+  M7-B-12 many_two_years: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many_two_years, many_two_years
+  M7-M-01 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 right, L4-m6 right, L4-m7 right; many, many
+  M7-M-02 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 right, L4-m6 right, L4-m7 right; many, many
+  M7-M-03 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 right; many, many
+  M7-M-04 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 right, L4-m7 right; many, many
+  M7-M-05 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 right, L4-m6 right, L4-m7 right; many, many
+  M7-M-06 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 right, L4-m7 right; many, many
+  M7-M-07 many: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; many, many
+  M7-M-08 many: L0 right, L1 right, L2 wrong, L2-8 wrong, L3 right, L4-m6 right, L4-m7 right; many, many
+  M7-L-02 level2: L0 wrong, L1 wrong, L2 wrong, L2-8 wrong, L3 wrong, L4-m6 wrong, L4-m7 wrong; level2, level2
+  M7-L-03 level2: L0 wrong, L1 right, L2 right, L2-8 right, L3 right, L4-m6 right, L4-m7 right; level2, level2
+  M7-L-04 level2: L0 wrong, L1 right, L2 right, L2-8 right, L3 right, L4-m6 right, L4-m7 right; level2, level2
+One run per side. A gain of one or two questions may be noise (rules, section 3).

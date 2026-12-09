@@ -1,0 +1,4 @@
+Step 1 of specs/007-search-tuning/confirm.md: today's search against the fixed setting, same text per question.
+A: the 6 companies not used for tuning: 50 -> 52 of 58, wins 3, losses 1, p = 0.62
+D: M2 test questions about tuning companies: 19 -> 24 of 30, wins 5, losses 0, p = 0.062
+The hidden questions may be opened (with the owner's yes)

@@ -1,0 +1,17 @@
+{
+  "note": "USD prices for the Sydney region (ap-southeast-2), on-demand, Standard tier. Update only after reading the official page, and record the date.",
+  "models": {
+    "deepseek.v3.2": {
+      "input_per_million": 0.6386,
+      "output_per_million": 1.9055,
+      "source": "aws.amazon.com/bedrock/pricing, DeepSeek tab, Standard tier, Asia Pacific (Sydney)",
+      "read": "2026-11-25"
+    },
+    "amazon.titan-embed-text-v2:0": {
+      "input_per_million": 0.026004,
+      "output_per_million": 0.0,
+      "source": "aws.amazon.com/bedrock/pricing, Amazon Titan Text Embeddings V2, Asia Pacific (Sydney)",
+      "read": "2026-11-24"
+    }
+  }
+}

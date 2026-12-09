@@ -1,0 +1,8 @@
+The final test on the hidden questions (confirm.md, step 2).
+C: text found today 37, today24 39, new24 40 of 40. By kind: explain 13, 13, 13 of 13; number 11, 12, 13 of 13; terms 13, 14, 14 of 14
+  today24 against today: won 2, lost 0, p = 0.5
+  new24 against today24: won 1, lost 0, p = 1
+N: text found today 11, today24 11, new24 12 of 12. By kind: explain 3, 3, 4 of 4; number 4, 4, 4 of 4; terms 4, 4, 4 of 4
+  today24 against today: won 0, lost 0, p = 1
+  new24 against today24: won 1, lost 0, p = 1
+Rule 1, earned: today24. The answers decide next.

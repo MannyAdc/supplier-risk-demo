@@ -1,0 +1,17 @@
+{
+  "allowance": 2,
+  "noise_changed": 1,
+  "noise_questions": 36,
+  "rate": 0.027777777777777776,
+  "pass_share": 0.97965,
+  "groups": {
+    "m5 level2": 2,
+    "m5 many": 16,
+    "m5 two_years": 16,
+    "test D": 6,
+    "test R": 12
+  },
+  "trials": 20000,
+  "seed": 20261206,
+  "sealed_when_written": true
+}

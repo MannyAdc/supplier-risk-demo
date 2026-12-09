@@ -1,0 +1,10 @@
+# Development and CI tools only. Not installed in the API image (requirements.lock). Locked with hashes in requirements-dev.lock.
+# cfn-lint: CloudFormation template linter, used by tests/test_template.py (M3 T010).
+# Read 26 Nov 2026 on pypi.org/project/cfn-lint: version 1.61.0, licence MIT-0, Python 3.11 to 3.15.
+cfn-lint==1.61.0
+# uv: makes requirements.lock (see its header for the command). Read 26 Nov 2026 on pypi.org/project/uv:
+# version 0.13.10, licence MIT OR Apache-2.0, by Astral.
+uv==0.13.10
+# pip-audit: checks the locked packages for known security holes in CI. Read 26 Nov 2026 on
+# pypi.org/project/pip-audit: version 2.10.1, licence Apache 2.0, by the Python Packaging Authority.
+pip-audit==2.10.1

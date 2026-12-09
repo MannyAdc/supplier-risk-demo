@@ -1,0 +1,11 @@
+One re-ranking call: USD 0.00154. Today's text read by the answer model: USD 0.00222.
+search alone, 50% of today's text: 65 of 88, USD 0.00111
+search alone, 75% of today's text: 74 of 88, USD 0.00167
+search alone, 100% of today's text: 76 of 88, USD 0.00222
+search alone, 116% of today's text: 76 of 88, USD 0.00258
+search alone, 133% of today's text: 76 of 88, USD 0.00296
+search alone, 166% of today's text: 79 of 88, USD 0.00369
+search alone, 200% of today's text: 81 of 88, USD 0.00445
+re-ranking, 50% of today's text: 73, USD 0.00265. Search alone at that cost (119% of the text): 75. Re-ranking won 3, lost 5
+re-ranking, 75% of today's text: 78, USD 0.00321. Search alone at that cost (144% of the text): 77. Re-ranking won 1, lost 0
+re-ranking, 100% of today's text: 78, USD 0.00377. Search alone at that cost (169% of the text): 79. Re-ranking won 0, lost 1

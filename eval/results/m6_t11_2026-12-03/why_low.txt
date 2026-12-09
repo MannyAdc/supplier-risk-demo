@@ -1,0 +1,41 @@
+﻿== A. Set questions: how close were the lists? (exact match is needed to score right)
+  L4 level2           3 set questions: exact 0, off by one company 3, empty or refused 0, mean company recall 0.61, mean precision 1.00
+  L4 many            12 set questions: exact 7, off by one company 5, empty or refused 0, mean company recall 0.96, mean precision 0.95
+  L4 many_two_years  12 set questions: exact 3, off by one company 4, empty or refused 2, mean company recall 0.62, mean precision 0.79
+  L3 level2           3 set questions: exact 0, off by one company 3, empty or refused 0, mean company recall 0.61, mean precision 1.00
+  L3 many            12 set questions: exact 9, off by one company 1, empty or refused 0, mean company recall 0.89, mean precision 1.00
+  L3 many_two_years  12 set questions: exact 1, off by one company 2, empty or refused 2, mean company recall 0.30, mean precision 0.54
+  L2 level2           3 set questions: exact 0, off by one company 3, empty or refused 0, mean company recall 0.61, mean precision 1.00
+  L2 many            12 set questions: exact 0, off by one company 6, empty or refused 3, mean company recall 0.34, mean precision 0.75
+  L2 many_two_years  12 set questions: exact 0, off by one company 2, empty or refused 4, mean company recall 0.20, mean precision 0.50
+
+== B. Evidence filings (the key says the topic is there): what the per-filing judge said
+  L4: 118 evidence filings on its per-filing paths: yes 94, verdict no 21, model said yes, quote check failed 3
+  L3: 98 evidence filings on its per-filing paths: yes 50, verdict no 28, not searched 19, model said yes, quote check failed 1
+
+== C. 'many' kind (one year): filings of companies outside the key judged yes (false yes)
+  L4: 2 of 85 non-key filings judged yes
+  L3: 0 of 85 non-key filings judged yes
+
+== D. All filings judged: notes from the quote check
+  L4: {'': 424, 'the model said yes, but its quote failed the quote check': 3}
+  L3: {'': 261, 'the model said yes, but its quote failed the quote check': 1}
+
+== E. Refusals per kind
+  L4: 1 refused: {'level2': 1}
+  L3: 2 refused: {'many_two_years': 1, 'level2': 1}
+  L2: 12 refused: {'many': 3, 'two_years': 5, 'many_two_years': 3, 'level2': 1}
+
+== F. Size of the many_two_years task: filings per question and the yes filings in the key
+  M6-B-01 older_only: 40 filings judged, key companies 3, evidence filings 3, L4 wrong
+  M6-B-02 older_only: 12 filings judged, key companies 4, evidence filings 4, L4 wrong
+  M6-B-03 newer_only: 28 filings judged, key companies 10, evidence filings 10, L4 wrong
+  M6-B-04 newer_only: 40 filings judged, key companies 2, evidence filings 2, L4 wrong
+  M6-B-05 both: 40 filings judged, key companies 6, evidence filings 12, L4 wrong
+  M6-B-06 both: 12 filings judged, key companies 3, evidence filings 6, L4 wrong
+  M6-B-07 either: 40 filings judged, key companies 3, evidence filings 3, L4 right
+  M6-B-08 either: 10 filings judged, key companies 3, evidence filings 3, L4 right
+  M6-B-09 newer_only: 16 filings judged, key companies 4, evidence filings 4, L4 wrong
+  M6-B-10 older_only: 10 filings judged, key companies 1, evidence filings 1, L4 wrong
+  M6-B-11 both: 12 filings judged, key companies 3, evidence filings 6, L4 wrong
+  M6-B-12 either: 10 filings judged, key companies 2, evidence filings 2, L4 right

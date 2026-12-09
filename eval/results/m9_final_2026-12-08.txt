@@ -1,0 +1,14 @@
+scripts/compare_m7_runs.py m9 --set m7 --drop M7-L-01
+
+Left out: M7-L-01
+M9 on the m7 set (23 questions, 20 list questions). Exact is the headline, mean F1 over the list questions is shown next to it. Every level but L4-m9 is its saved run of 6 and 7 Dec 2026, an earlier day.
+  L0: exact 1 of 23, list questions exact 1 of 20, number questions exact 0 of 3, mean F1 0.086, company errors 67
+  L1: exact 3 of 23, list questions exact 1 of 20, number questions exact 2 of 3, mean F1 0.252, company errors 61
+  L2: exact 2 of 23, list questions exact 0 of 20, number questions exact 2 of 3, mean F1 0.224, company errors 61
+  L2-8: exact 2 of 23, list questions exact 0 of 20, number questions exact 2 of 3, mean F1 0.240, company errors 61
+  L3: exact 7 of 23, list questions exact 5 of 20, number questions exact 2 of 3, mean F1 0.473, company errors 40
+  L4-m6: exact 11 of 23, list questions exact 9 of 20, number questions exact 2 of 3, mean F1 0.747, company errors 23
+  L4-m7: exact 15 of 23, list questions exact 13 of 20, number questions exact 2 of 3, mean F1 0.906, company errors 12
+  L4-m9: exact 12 of 23, list questions exact 10 of 20, number questions exact 2 of 3, mean F1 0.842, company errors 19
+Paired on the 20 list questions: right only with m9 0, only with m7 3, exact McNemar p = 0.25. Said: worse. One run per side, and few questions.
+SC-C: the most one L4-m9 question cost USD 0.1290 (limit 0.25): passed

@@ -1,0 +1,6 @@
+The standard list (Postgres's own) against today's list in the other searches (stoplist_reports.md).
+89 questions, 247 pairs of a question and a report in A and B. C has 69 questions and 225 pairs: 21 questions get up to 24,000 characters and 48 the best 8 pieces.
+A, first search of each report: of 247, old 170, standard 137, without the 11 169; standard wins 1, loses 34, exact McNemar p = 2.1e-09, clear harm
+B, Level 3 with its second search: of 247, old 179, standard 142, without the 11 179; standard wins 1, loses 38, exact McNemar p = 1.5e-10, clear harm
+C, Level 2's own search: of 225, old 52, standard 42, without the 11 52; standard wins 4, loses 14, exact McNemar p = 0.031, clear harm
+Rule: today's list stays: the standard list showed clear harm in at least one search

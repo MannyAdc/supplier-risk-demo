@@ -1,0 +1,17 @@
+{
+  "note": "Models the re-ranking test may call (specs/007-search-tuning/rerank.md), in the order they are tried. USD prices for the Sydney region (ap-southeast-2), on-demand, Standard tier. Kept apart from prices.json, which is frozen with Level 3. Change only after reading the official price, and record the date.",
+  "models": {
+    "openai.gpt-oss-120b-1:0": {
+      "input_per_million": 0.1545,
+      "output_per_million": 0.618,
+      "source": "AWS public price list, Amazon Bedrock, ap-southeast-2",
+      "read": "2026-12-04"
+    },
+    "qwen.qwen3-235b-a22b-2507-v1:0": {
+      "input_per_million": 0.2266,
+      "output_per_million": 0.9064,
+      "source": "AWS public price list, Amazon Bedrock, ap-southeast-2",
+      "read": "2026-12-04"
+    }
+  }
+}

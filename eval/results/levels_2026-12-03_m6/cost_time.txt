@@ -1,0 +1,3 @@
+Level 2: 48 questions, average USD 0.0029, median 3.9 seconds, slowest 18 seconds
+Level 3: 48 questions, average USD 0.0188, median 7.4 seconds, slowest 40 seconds
+Level 4: 48 questions, average USD 0.0268, median 7.4 seconds, slowest 57 seconds

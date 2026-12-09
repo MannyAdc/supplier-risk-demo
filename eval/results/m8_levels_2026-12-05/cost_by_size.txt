@@ -1,0 +1,6 @@
+| AI cost | 20 companies | 500 companies | 5,000 companies |
+| --- | --- | --- | --- |
+| Adding the companies, once, with two yearly reports each | USD 0.61 | USD 15 | USD 150 |
+| A question about one company and one report (Level 2) | USD 0.004 | USD 0.004 | USD 0.004 |
+| A "which companies" question (Level 3) | USD 0.06 | USD 1.70 | USD 17 |
+| The time of that question | 40 seconds | 18 minutes | 3.1 hours |

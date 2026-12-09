@@ -1,0 +1,124 @@
+scripts/compare_levels.py --set older
+
+M6 set, kind level2: 12 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 2 of 12 | 10 | USD 0.0003 | USD 0.0004 | 1.8 seconds |
+| Level 1 | 9 of 12 | 1 | USD 0.0029 | USD 0.0038 | 4.5 seconds |
+| Level 2 | 9 of 12 | 1 | USD 0.0044 | USD 0.0054 | 5.3 seconds |
+| Level 2, 8 passages | 7 of 12 | 1 | USD 0.0031 | USD 0.0047 | 4.8 seconds |
+| Level 3 | 9 of 12 | 0 | USD 0.0050 | USD 0.0060 | 5.8 seconds |
+| Level 4, M6 judge | 9 of 12 | 0 | USD 0.0053 | USD 0.0063 | 7.6 seconds |
+M6 set, kind many: 12 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 1 of 12 | 7 | USD 0.0003 | USD 0.0004 | 1.5 seconds |
+| Level 1 | 0 of 12 | 3 | USD 0.0023 | USD 0.0035 | 3.1 seconds |
+| Level 2 | 0 of 12 | 3 | USD 0.0027 | USD 0.0039 | 3.5 seconds |
+| Level 2, 8 passages | 0 of 12 | 3 | USD 0.0027 | USD 0.0038 | 3.6 seconds |
+| Level 3 | 8 of 12 | 0 | USD 0.0226 | USD 0.0639 | 21.1 seconds |
+| Level 4, M6 judge | 6 of 12 | 0 | USD 0.0301 | USD 0.0607 | 17.5 seconds |
+M6 set, kind many_two_years: 12 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 1 of 12 | 9 | USD 0.0004 | USD 0.0005 | 1.9 seconds |
+| Level 1 | 1 of 12 | 3 | USD 0.0026 | USD 0.0032 | 4.4 seconds |
+| Level 2 | 0 of 12 | 2 | USD 0.0029 | USD 0.0033 | 4.4 seconds |
+| Level 2, 8 passages | 0 of 12 | 2 | USD 0.0029 | USD 0.0033 | 4.3 seconds |
+| Level 3 | 1 of 12 | 1 | USD 0.0231 | USD 0.0632 | 16.1 seconds |
+| Level 4, M6 judge | 3 of 12 | 0 | USD 0.0647 | USD 0.0989 | 37.7 seconds |
+M6 set, kind two_years: 12 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 1 of 12 | 5 | USD 0.0003 | USD 0.0004 | 1.5 seconds |
+| Level 1 | 7 of 12 | 4 | USD 0.0024 | USD 0.0035 | 3.7 seconds |
+| Level 2 | 7 of 12 | 5 | USD 0.0042 | USD 0.0052 | 3.0 seconds |
+| Level 2, 8 passages | 5 of 12 | 6 | USD 0.0028 | USD 0.0033 | 2.4 seconds |
+| Level 3 | 9 of 12 | 0 | USD 0.0075 | USD 0.0106 | 4.6 seconds |
+| Level 4, M6 judge | 12 of 12 | 0 | USD 0.0074 | USD 0.0127 | 4.8 seconds |
+M6 set, shown next to the scorer, decides nothing: right_or_stated takes Level 0 5, Level 1 18, Level 2 16, Level 2, 8 passages 13, Level 3 27, Level 4, M6 judge 30
+M5 set, kind level2: 16 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 16 | 16 | USD 0.0003 | USD 0.0004 | 1.6 seconds |
+| Level 1 | 8 of 16 | 6 | USD 0.0027 | USD 0.0037 | 2.9 seconds |
+| Level 2 | 8 of 16 | 5 | USD 0.0042 | USD 0.0052 | 3.4 seconds |
+| Level 2, 8 passages | 8 of 16 | 5 | USD 0.0026 | USD 0.0036 | 3.1 seconds |
+| Level 3 | 8 of 16 | 4 | USD 0.0050 | USD 0.0629 | 3.8 seconds |
+| Level 4, M6 judge | 9 of 16 | 3 | USD 0.0055 | USD 0.1024 | 4.7 seconds |
+M5 set, kind many: 16 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 16 | 10 | USD 0.0003 | USD 0.0004 | 1.8 seconds |
+| Level 1 | 0 of 16 | 5 | USD 0.0022 | USD 0.0027 | 3.8 seconds |
+| Level 2 | 0 of 16 | 1 | USD 0.0027 | USD 0.0035 | 3.8 seconds |
+| Level 2, 8 passages | 0 of 16 | 1 | USD 0.0027 | USD 0.0033 | 3.5 seconds |
+| Level 3 | 8 of 16 | 0 | USD 0.0457 | USD 0.0661 | 29.1 seconds |
+| Level 4, M6 judge | 15 of 16 | 0 | USD 0.0436 | USD 0.0540 | 22.0 seconds |
+M5 set, kind two_years: 16 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 16 | 8 | USD 0.0003 | USD 0.0004 | 1.4 seconds |
+| Level 1 | 8 of 16 | 3 | USD 0.0023 | USD 0.0031 | 3.6 seconds |
+| Level 2 | 9 of 16 | 3 | USD 0.0040 | USD 0.0052 | 4.2 seconds |
+| Level 2, 8 passages | 9 of 16 | 4 | USD 0.0026 | USD 0.0035 | 3.9 seconds |
+| Level 3 | 11 of 16 | 0 | USD 0.0070 | USD 0.0096 | 4.3 seconds |
+| Level 4, M6 judge | 13 of 16 | 0 | USD 0.0061 | USD 0.0084 | 4.6 seconds |
+M5 set, shown next to the scorer, decides nothing: right_or_stated takes Level 0 0, Level 1 16, Level 2 17, Level 2, 8 passages 17, Level 3 27, Level 4, M6 judge 37
+50 old test questions, kind A: 8 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 8 | 8 | USD 0.0004 | USD 0.0004 | 1.5 seconds |
+| Level 1 | 2 of 8 | 5 | USD 0.0028 | USD 0.0034 | 2.6 seconds |
+| Level 2 | 4 of 8 | 0 | USD 0.0046 | USD 0.0051 | 2.8 seconds |
+| Level 2, 8 passages | 4 of 8 | 1 | USD 0.0029 | USD 0.0033 | 2.8 seconds |
+| Level 3 | 3 of 8 | 0 | USD 0.0052 | USD 0.0057 | 3.2 seconds |
+| Level 4, M6 judge | 4 of 8 | 0 | USD 0.0054 | USD 0.0060 | 3.9 seconds |
+50 old test questions, kind B: 8 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 8 | 8 | USD 0.0004 | USD 0.0004 | 1.7 seconds |
+| Level 1 | 8 of 8 | 0 | USD 0.0034 | USD 0.0040 | 3.3 seconds |
+| Level 2 | 8 of 8 | 0 | USD 0.0049 | USD 0.0052 | 4.6 seconds |
+| Level 2, 8 passages | 8 of 8 | 0 | USD 0.0034 | USD 0.0038 | 3.3 seconds |
+| Level 3 | 8 of 8 | 0 | USD 0.0056 | USD 0.0058 | 5.0 seconds |
+| Level 4, M6 judge | 8 of 8 | 0 | USD 0.0058 | USD 0.0060 | 5.3 seconds |
+50 old test questions, kind C: 6 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 6 | 6 | USD 0.0004 | USD 0.0004 | 2.0 seconds |
+| Level 1 | 2 of 6 | 2 | USD 0.0032 | USD 0.0036 | 4.0 seconds |
+| Level 2 | 4 of 6 | 1 | USD 0.0050 | USD 0.0053 | 4.9 seconds |
+| Level 2, 8 passages | 4 of 6 | 1 | USD 0.0032 | USD 0.0038 | 4.8 seconds |
+| Level 3 | 4 of 6 | 0 | USD 0.0057 | USD 0.0059 | 5.5 seconds |
+| Level 4, M6 judge | 4 of 6 | 0 | USD 0.0059 | USD 0.0061 | 9.5 seconds |
+50 old test questions, kind D: 6 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 6 | 6 | USD 0.0003 | USD 0.0004 | 1.8 seconds |
+| Level 1 | 0 of 6 | 2 | USD 0.0024 | USD 0.0031 | 9.1 seconds |
+| Level 2 | 0 of 6 | 1 | USD 0.0027 | USD 0.0038 | 7.1 seconds |
+| Level 2, 8 passages | 0 of 6 | 0 | USD 0.0029 | USD 0.0041 | 6.9 seconds |
+| Level 3 | 6 of 6 | 0 | USD 0.0561 | USD 0.0645 | 51.5 seconds |
+| Level 4, M6 judge | 5 of 6 | 0 | USD 0.0467 | USD 0.0494 | 32.7 seconds |
+50 old test questions, kind P: 8 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 0 of 8 | 8 | USD 0.0004 | USD 0.0004 | 1.6 seconds |
+| Level 1 | 7 of 8 | 0 | USD 0.0038 | USD 0.0041 | 4.0 seconds |
+| Level 2 | 7 of 8 | 0 | USD 0.0051 | USD 0.0057 | 4.2 seconds |
+| Level 2, 8 passages | 7 of 8 | 0 | USD 0.0036 | USD 0.0040 | 3.8 seconds |
+| Level 3 | 7 of 8 | 0 | USD 0.0057 | USD 0.0063 | 4.7 seconds |
+| Level 4, M6 judge | 7 of 8 | 0 | USD 0.0060 | USD 0.0066 | 5.4 seconds |
+50 old test questions, kind R: 14 questions
+| Level | Right | Refused | Cost of an answer, median | Cost, highest | Time, median |
+|---|---|---|---|---|---|
+| Level 0 | 1 of 14 | 4 | USD 0.0003 | USD 0.0004 | 0.9 seconds |
+| Level 1 | 6 of 14 | 3 | USD 0.0022 | USD 0.0028 | 3.8 seconds |
+| Level 2 | 6 of 14 | 2 | USD 0.0040 | USD 0.0052 | 3.7 seconds |
+| Level 2, 8 passages | 6 of 14 | 0 | USD 0.0025 | USD 0.0040 | 3.6 seconds |
+| Level 3 | 12 of 14 | 1 | USD 0.0065 | USD 0.0087 | 4.8 seconds |
+| Level 4, M6 judge | 11 of 14 | 0 | USD 0.0081 | USD 0.0091 | 4.8 seconds |
+50 old test questions, shown next to the scorer, decides nothing: right_or_stated takes Level 0 1, Level 1 26, Level 2 33, Level 2, 8 passages 32, Level 3 45, Level 4, M6 judge 43
+The search and Level 4 were shaped on many of these questions, so these counts are no fresh test (D111).
+Level 1 gets 8 passages. Level 2 gets more text on questions about one company, and Level 2 with 8 passages shows the same search with 8 passages.

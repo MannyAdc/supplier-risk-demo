@@ -1,0 +1,14 @@
+scripts/score_answers.py eval/runs/20261201_2220_level2_deepseek.v3.2_m5.jsonl --m5-set --grades eval/runs/20261201_2220_level2_deepseek.v3.2_m5.grades.json
+
+type         n  correct  refused  format  quotes  found  in chunk
+level2      16     0.50        5       0      17   1.00      1.00
+many        16     0.00        2       0      24   1.00      0.96
+two_years   16     0.50        3       0      26   0.92      0.77
+Tokens in/out: 182154 7479
+level2: company recall 0.17, wrong companies per question 0.25 (4 questions)
+many: company recall 0.32, wrong companies per question 0.06 (16 questions)
+many: quote from its own filing for every named company or filing: 7 supported, 7 unsupported, 0 named nothing, 2 skipped (refused or malformed), of 16 questions
+many: ... and the quote also contains the asked term: 6 term quoted, 8 term missing, 0 named nothing, 2 skipped, of 16 questions
+two_years: quote from its own filing for every named company or filing: 7 supported, 0 unsupported, 6 named nothing, 3 skipped (refused or malformed), of 16 questions
+two_years: ... and the quote also contains the asked term: 6 term quoted, 1 term missing, 6 named nothing, 3 skipped, of 16 questions
+Choice answers read: grader 14

@@ -1,0 +1,578 @@
+{
+ "agree": [
+  {
+   "id": "N-M-01",
+   "kind": "set",
+   "confidence": "medium",
+   "key": [
+    "CVX",
+    "F",
+    "JNJ",
+    "TSLA",
+    "XOM"
+   ],
+   "blind": [
+    "CVX",
+    "F",
+    "JNJ",
+    "TSLA",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-02",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AMD",
+    "COST",
+    "F",
+    "INTC",
+    "PFE",
+    "WMT"
+   ],
+   "blind": [
+    "AMD",
+    "COST",
+    "F",
+    "INTC",
+    "PFE",
+    "WMT"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-03",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "CAT",
+    "CVX",
+    "JNJ",
+    "LMT",
+    "PFE",
+    "WMT",
+    "XOM"
+   ],
+   "blind": [
+    "CAT",
+    "CVX",
+    "JNJ",
+    "LMT",
+    "PFE",
+    "WMT",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-04",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "CAT",
+    "INTC",
+    "JPM"
+   ],
+   "blind": [
+    "CAT",
+    "INTC",
+    "JPM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-05",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "TSLA"
+   ],
+   "blind": [
+    "TSLA"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-06",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AAPL",
+    "F",
+    "GOOGL",
+    "INTC",
+    "NVDA",
+    "WMT"
+   ],
+   "blind": [
+    "AAPL",
+    "F",
+    "GOOGL",
+    "INTC",
+    "NVDA",
+    "WMT"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-07",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AMD",
+    "MSFT",
+    "NVDA"
+   ],
+   "blind": [
+    "AMD",
+    "MSFT",
+    "NVDA"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-08",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "COST",
+    "JNJ",
+    "WMT"
+   ],
+   "blind": [
+    "COST",
+    "JNJ",
+    "WMT"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-09",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "INTC",
+    "LMT"
+   ],
+   "blind": [
+    "INTC",
+    "LMT"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-10",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "CVX",
+    "JNJ",
+    "PG",
+    "XOM"
+   ],
+   "blind": [
+    "CVX",
+    "JNJ",
+    "PG",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-11",
+   "kind": "set",
+   "confidence": "medium",
+   "key": [
+    "AMD",
+    "CVX",
+    "F",
+    "GOOGL",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "PFE"
+   ],
+   "blind": [
+    "AMD",
+    "CVX",
+    "F",
+    "GOOGL",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "PFE"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-12",
+   "kind": "set",
+   "confidence": "medium",
+   "key": [
+    "MSFT",
+    "NVDA"
+   ],
+   "blind": [
+    "MSFT",
+    "NVDA"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-13",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AAPL",
+    "GOOGL",
+    "MSFT"
+   ],
+   "blind": [
+    "AAPL",
+    "GOOGL",
+    "MSFT"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-14",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AAPL",
+    "JPM",
+    "PFE"
+   ],
+   "blind": [
+    "AAPL",
+    "JPM",
+    "PFE"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-M-15",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "CVX"
+   ],
+   "blind": [
+    "CVX"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-T-01",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "both",
+   "blind": "both"
+  },
+  {
+   "id": "N-T-02",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "both",
+   "blind": "both"
+  },
+  {
+   "id": "N-T-03",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2025",
+   "blind": "only fiscal 2025"
+  },
+  {
+   "id": "N-T-04",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "neither",
+   "blind": "neither"
+  },
+  {
+   "id": "N-T-05",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "neither",
+   "blind": "neither"
+  },
+  {
+   "id": "N-T-06",
+   "kind": "choice",
+   "confidence": "medium",
+   "key": "only fiscal 2025",
+   "blind": "only fiscal 2025"
+  },
+  {
+   "id": "N-T-07",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2026",
+   "blind": "only fiscal 2026"
+  },
+  {
+   "id": "N-T-08",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2025",
+   "blind": "only fiscal 2025"
+  },
+  {
+   "id": "N-T-09",
+   "kind": "choice",
+   "confidence": "medium",
+   "key": "only fiscal 2024",
+   "blind": "only fiscal 2024"
+  },
+  {
+   "id": "N-T-10",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2024",
+   "blind": "only fiscal 2024"
+  },
+  {
+   "id": "N-T-11",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "both",
+   "blind": "both"
+  },
+  {
+   "id": "N-T-12",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2024",
+   "blind": "only fiscal 2024"
+  },
+  {
+   "id": "N-T-13",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "neither",
+   "blind": "neither"
+  },
+  {
+   "id": "N-T-14",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "both",
+   "blind": "both"
+  },
+  {
+   "id": "N-T-15",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2025",
+   "blind": "only fiscal 2025"
+  },
+  {
+   "id": "N-T-16",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "only fiscal 2026",
+   "blind": "only fiscal 2026"
+  },
+  {
+   "id": "N-L-01",
+   "kind": "set",
+   "confidence": "medium",
+   "key": [
+    "BA",
+    "INTC",
+    "JPM",
+    "LMT",
+    "XOM"
+   ],
+   "blind": [
+    "BA",
+    "INTC",
+    "JPM",
+    "LMT",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-L-02",
+   "kind": "number",
+   "confidence": "high",
+   "key": 108900.0,
+   "blind": 108900
+  },
+  {
+   "id": "N-L-03",
+   "kind": "change",
+   "confidence": "high",
+   "key": -3674000000.0,
+   "blind": -3674000000
+  },
+  {
+   "id": "N-L-04",
+   "kind": "number",
+   "confidence": "high",
+   "key": 2.1644,
+   "blind": 2.16
+  },
+  {
+   "id": "N-L-05",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "no",
+   "blind": "no"
+  },
+  {
+   "id": "N-L-07",
+   "kind": "change",
+   "confidence": "high",
+   "key": -5000.0,
+   "blind": -5000
+  },
+  {
+   "id": "N-L-08",
+   "kind": "number",
+   "confidence": "high",
+   "key": 6435000000.0,
+   "blind": 6435000000
+  },
+  {
+   "id": "N-L-09",
+   "kind": "number",
+   "confidence": "high",
+   "key": 8557000000.0,
+   "blind": 8557000000
+  },
+  {
+   "id": "N-L-10",
+   "kind": "text",
+   "confidence": "high",
+   "key": "PricewaterhouseCoopers LLP",
+   "blind": "PricewaterhouseCoopers LLP (Detroit, Michigan; Ford's auditor since 1946)"
+  },
+  {
+   "id": "N-L-11",
+   "kind": "number",
+   "confidence": "high",
+   "key": 19227.0,
+   "blind": 19227
+  },
+  {
+   "id": "N-L-12",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "GOOGL"
+   ],
+   "blind": [
+    "GOOGL"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-L-13",
+   "kind": "choice",
+   "confidence": "high",
+   "key": "yes",
+   "blind": "yes"
+  },
+  {
+   "id": "N-L-14",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "CVX",
+    "XOM"
+   ],
+   "blind": [
+    "CVX",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-L-15",
+   "kind": "set",
+   "confidence": "high",
+   "key": [
+    "AAPL",
+    "F",
+    "INTC",
+    "NVDA"
+   ],
+   "blind": [
+    "AAPL",
+    "F",
+    "INTC",
+    "NVDA"
+   ],
+   "only_key": [],
+   "only_blind": []
+  },
+  {
+   "id": "N-L-16",
+   "kind": "number",
+   "confidence": "high",
+   "key": 96.7563,
+   "blind": 96.8
+  }
+ ],
+ "disagree": [
+  {
+   "id": "N-M-16",
+   "kind": "set",
+   "confidence": "medium",
+   "key": [
+    "CAT",
+    "COST",
+    "CVX",
+    "JNJ",
+    "WMT",
+    "XOM"
+   ],
+   "blind": [
+    "AMD",
+    "CAT",
+    "COST",
+    "CVX",
+    "JNJ",
+    "JPM",
+    "WMT",
+    "XOM"
+   ],
+   "only_key": [],
+   "only_blind": [
+    "AMD",
+    "JPM"
+   ]
+  },
+  {
+   "id": "N-L-06",
+   "kind": "number",
+   "confidence": "high",
+   "key": 61087000000.0,
+   "blind": 61087
+  }
+ ],
+ "missing": []
+}

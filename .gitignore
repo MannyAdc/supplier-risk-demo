@@ -1,0 +1,49 @@
+﻿# Environments and local settings
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.env
+!.env.example
+.pytest_cache/
+
+# Secrets: never commit
+.aws/
+aws-keys/
+credentials
+credentials.*
+*.pem
+*.key
+
+# Local data and databases (rebuilt by scripts)
+data/raw/
+data/processed/
+pgdata/
+*.log
+# The database dump for AWS (T015): the owner keeps a copy and uploads it, never to git.
+*.dump
+*.dump.*
+
+# Personal Claude Code settings (never committed)
+.claude/settings.local.json
+# Working copies of review agents
+.claude/worktrees/
+
+# Local list of personal names and paths for scripts/check_secrets.py (never committed)
+config/names_denylist.txt
+
+# M2 test set: written by a separate session, unsealed in PR #30 (D29). Only the question file is
+# committed (T023, D32). The separate session's build script and work folder stay local.
+eval/sealed/*
+!eval/sealed/questions_test.jsonl
+
+# M5 sealed natural-wording set: written by a separate session (specs/004-ai-router research R7).
+# Sealed until the owner unseals it (AGENTS.md).
+
+# M6 sealed set: written by a separate session (specs/005-level3-search research R6).
+# Sealed until the owner unseals it (AGENTS.md).
+# M7 sealed set: written by a separate session (specs/006-judge-fix/writer-brief.md).
+# Sealed until the owner unseals it (AGENTS.md).
+# M8 hidden questions: written by a separate session (specs/007-search-tuning/writer-brief.md).
+# Sealed until the owner unseals them (AGENTS.md).

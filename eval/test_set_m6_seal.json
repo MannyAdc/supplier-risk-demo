@@ -1,0 +1,16 @@
+{
+  "file": "eval/sealed_m6/questions_m6.jsonl",
+  "sha256": "96454809fc69f97741605984ad4cacc80435dbdf912d3e8c79068ee68030eb42",
+  "total": 48,
+  "counts_by_kind": {"many": 12, "two_years": 12, "many_two_years": 12, "level2": 12},
+  "needs_meaning": 16,
+  "wording_check": "pass: the final run showed 15 passed, and its printed line was not captured, because the run did not show output. An earlier run printed 3 of 48 close (fail), and those 3 were rewritten. As reported by the separate session (the building session may not run it)",
+  "key_check": "48 of 48 keys agreed at once between the writer and both blind teams, the judges replaced 0 questions, the 1 key they settled was on a question later replaced, and both teams' needs_meaning confirmed on 48 of 48 with 0 flags changed, as reported by the separate session",
+  "replaced_for_leak": "7 questions were replaced before the seal because turn-end notes of the writer session named content from them to the building session (D73). All 7 replacements went through both blind teams and the wording check, as reported by the separate session",
+  "reported_apart": "M6-L-12",
+  "reported_apart_why": "1 of the 41 kept questions shares a topic with the leaked ones, as reported by the separate session. The owner chose to keep it and report the results with and without it (D73)",
+  "written_by": "a separate Claude Code session (not the building session), from local data only, following specs/005-level3-search/writer-brief.md, with one fresh reviewer: 1 finding, 1 fixed (as reported by that session)",
+  "sealed": "2026-12-02",
+  "unsealed": true,
+  "unsealed_on": "2026-12-03"
+}

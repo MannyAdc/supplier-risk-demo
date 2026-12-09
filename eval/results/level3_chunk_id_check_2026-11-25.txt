@@ -1,0 +1,18 @@
+== Check run after the chunk-id fix (PR #24): 20261125_1805_level3, main at 4815765
+== --only '^(D-ira|D-pillar-two|D-ukraine|R-mention-GOOGL-indebtedness)$' --max-calls 94
+type     n  correct  refused  format  quotes  found  in chunk
+D        3     0.67        0       0      25   1.00      1.00
+R        1     1.00        0       0       2   1.00      1.00
+Tokens in/out: 257842 3515
+D: company recall 1.00, wrong companies per question 0.33 (3 questions)
+D: quote from its own filing for every named company or filing: 3 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 3 questions
+R: quote from its own filing for every named company or filing: 1 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 1 questions
+== Per question, with judge steps whose chunk id was cleaned or rejected
+== (made by a read-only Python script over the run log and eval/questions_draft.jsonl, not by score_answers.py)
+D-ira                          calls=30 missed=[] wrong=[]
+D-pillar-two                   calls=30 missed=[] wrong=['LMT']
+    cleaned 0000050863-26-000011: '0000050863-26-000011:00175 | INTC | fiscal year 2025 | Item 1A' -> 0000050863-26-000011:00175
+D-ukraine                      calls=20 missed=[] wrong=[]
+    cleaned 0000078003-26-000026: '0000078003-26-000026:00096 | PFE | fiscal year 2025 | Item 1A' -> 0000078003-26-000026:00096
+R-mention-GOOGL-indebtedness   calls= 3 key=both answer=both
+total: 83 model calls, USD 0.1714

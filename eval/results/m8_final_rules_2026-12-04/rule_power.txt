@@ -1,0 +1,46 @@
+88 unused {'A today': 69, 'B today166': 72, 'C new': 76, 'D new166': 79}
+   C new against A today: won 8, lost 1
+   D new166 against A today: won 10, lost 0
+   D new166 against B today166: won 7, lost 0
+   B today166 against A today: won 3, lost 0
+20 open M8 questions (tuned on) {'A today': 17, 'B today166': 18, 'C new': 19, 'D new166': 19}
+   C new against A today: won 2, lost 0
+   D new166 against A today: won 2, lost 0
+   D new166 against B today166: won 1, lost 0
+   B today166 against A today: won 1, lost 0
+as on the 88 unused: C new against A today
+   net win >= 4 (approved): really as good as seen 42%, really equal 4%, really as much worse 0%
+   net win >= 2: really as good as seen 80%, really equal 22%, really as much worse 0%
+   net win >= 1: really as good as seen 93%, really equal 40%, really as much worse 2%
+   not worse (net >= 0): really as good as seen 98%, really equal 60%, really as much worse 8%
+   loses at most 1 more: really as good as seen 100%, really equal 78%, really as much worse 19%
+as on the 88 unused: D new166 against A today
+   net win >= 4 (approved): really as good as seen 68%, really equal 5%, really as much worse 0%
+   net win >= 2: really as good as seen 96%, really equal 24%, really as much worse 0%
+   net win >= 1: really as good as seen 99%, really equal 42%, really as much worse 0%
+   not worse (net >= 0): really as good as seen 100%, really equal 59%, really as much worse 1%
+   loses at most 1 more: really as good as seen 100%, really equal 76%, really as much worse 5%
+as on the 88 unused: D new166 against B today166
+   net win >= 4 (approved): really as good as seen 40%, really equal 3%, really as much worse 0%
+   net win >= 2: really as good as seen 85%, really equal 20%, really as much worse 0%
+   net win >= 1: really as good as seen 96%, really equal 39%, really as much worse 0%
+   not worse (net >= 0): really as good as seen 100%, really equal 61%, really as much worse 4%
+   loses at most 1 more: really as good as seen 100%, really equal 80%, really as much worse 16%
+as on the 20 open: C new against A today
+   net win >= 4 (approved): really as good as seen 57%, really equal 4%, really as much worse 0%
+   net win >= 2: really as good as seen 92%, really equal 21%, really as much worse 0%
+   net win >= 1: really as good as seen 98%, really equal 39%, really as much worse 0%
+   not worse (net >= 0): really as good as seen 100%, really equal 60%, really as much worse 2%
+   loses at most 1 more: really as good as seen 100%, really equal 78%, really as much worse 8%
+as on the 20 open: D new166 against A today
+   net win >= 4 (approved): really as good as seen 58%, really equal 4%, really as much worse 0%
+   net win >= 2: really as good as seen 92%, really equal 23%, really as much worse 0%
+   net win >= 1: really as good as seen 98%, really equal 40%, really as much worse 0%
+   not worse (net >= 0): really as good as seen 100%, really equal 61%, really as much worse 2%
+   loses at most 1 more: really as good as seen 100%, really equal 77%, really as much worse 7%
+as on the 20 open: D new166 against B today166
+   net win >= 4 (approved): really as good as seen 14%, really equal 1%, really as much worse 0%
+   net win >= 2: really as good as seen 60%, really equal 13%, really as much worse 0%
+   net win >= 1: really as good as seen 87%, really equal 35%, really as much worse 0%
+   not worse (net >= 0): really as good as seen 100%, really equal 65%, really as much worse 14%
+   loses at most 1 more: really as good as seen 100%, really equal 87%, really as much worse 41%

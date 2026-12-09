@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Company profile</title>
+<style>
+/* The company page (M4 task 6, FR-005 to FR-008). Layout follows the approved mockup: the
+   figures on the left, the risks on the right, one column on a phone. No coloured mark
+   anywhere, also not for the quote check: results are words in a plain outline (FR-012,
+   PR #97 review, finding 5, owner: neutral colours). No style= attributes (contracts/pages.md). */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --fg: #17202a; --muted: #5b6876; --line: #d5dce3; --accent: #2c5a85;
+  --year-a: #a3b3c3; --year-b: #2c5a85;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640; --accent: #7fb0dd;
+  --year-a: #4f6273; --year-b: #7fb0dd; color-scheme: dark } }
+/* Text sizes are in rem: a share of the root size, 16 px on a laptop and 18 px on a phone (owner,
+   30 Nov 2026: easier reading). The smallest is 0.8rem, 14.4 px on a phone. */
+html { font-size: 16px; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; padding-block: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: center; }
+nav .brand { font-weight: 650; margin-right: auto; }
+nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a[aria-current="page"], nav a[aria-current="true"] { color: var(--fg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2 { text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.6rem, 4.4vw, 2.4rem); font-weight: 700; }
+h2 { font-size: 1.3rem; font-weight: 650; }
+p { margin: 0; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.stack { display: grid; gap: 18px; min-width: 0; }
+.tight { display: grid; gap: 6px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
+.back { color: var(--accent); text-decoration: none; font-size: 0.875rem; }
+.filings { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.875rem; }
+.filings a { color: var(--accent); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; font-size: 0.875rem; padding: 5px 12px; border: 0; background: var(--surface); color: var(--muted); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.file { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 20px; align-items: start; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: grid; gap: 14px; min-width: 0; }
+.legend { display: flex; gap: 14px; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
+.sw.a, .ya { background: var(--year-a); fill: var(--year-a); }
+.sw.b, .yb { background: var(--year-b); fill: var(--year-b); }
+.zero { stroke: var(--muted); stroke-width: 1; }
+.ratio-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding-block: 8px; border-bottom: 1px solid var(--line); }
+.ratio-row:last-child { border-bottom: 0; }
+.ratio-row .name { font-size: 0.9rem; }
+.ratio-row .vals { font-family: var(--font-num); font-size: 0.875rem; font-variant-numeric: tabular-nums; text-align: right; }
+.ratio-row svg, .ratio-row .note, .ratio-row details, .ratio-row .fnote { grid-column: 1 / -1; }
+.na { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+details.inputs { font-size: 0.85rem; color: var(--muted); }
+details.inputs summary { cursor: pointer; }
+details.inputs ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.mono { font-family: var(--font-num); font-size: 0.8rem; overflow-wrap: anywhere; }
+.fnote { font-size: 0.875rem; background: var(--bg); border-radius: 6px; padding: 8px 10px; }
+.theme { border: 1px solid var(--line); border-radius: 8px; }
+.theme summary { cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; justify-content: space-between; align-items: baseline; }
+.theme-title { font-size: 1.05rem; font-weight: 650; }
+.count { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.theme .body { padding: 0 14px 14px; display: grid; gap: 10px; }
+blockquote { margin: 0; padding: 10px 12px; background: var(--bg); border-radius: 6px; font-size: 0.95rem; display: grid; gap: 6px; }
+.found, .missing { font-size: 0.8rem; color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); padding: 1px 8px; border-radius: 999px; width: fit-content; }
+.missing { color: var(--muted); font-style: italic; }
+.flag { font-size: 0.875rem; box-shadow: inset 0 0 0 1px var(--line); border-radius: 6px; padding: 8px 10px; }
+.flag strong { font-weight: 650; }
+.src { font-size: 0.8rem; color: var(--muted); font-family: var(--font-num); }
+.item { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; align-items: baseline; font-size: 0.9rem; }
+.tag { font-size: 0.8rem; text-transform: uppercase; letter-spacing: .06em; padding: 2px 6px; border-radius: 4px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
+.note { font-size: 0.875rem; color: var(--muted); }
+.btn { display: inline-flex; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); border-radius: 6px; padding: 10px 16px; font: 600 1rem var(--font-body); text-decoration: none; width: fit-content; }
+.limits { border-left: 3px solid var(--line); padding-left: 14px; color: var(--muted); font-size: 0.875rem; max-width: 70ch; }
+.error { border-left: 3px solid var(--line); padding-left: 12px; }
+.freshness { font-size: 0.875rem; color: var(--muted); margin: -16px 0 28px; max-width: 90ch; }
+.disclaimer { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; font-size: 0.875rem; margin-bottom: 28px; max-width: 90ch; }
+/* Phones: a larger root size, the menu as three equal tabs under the site name, and one column. */
+@media (max-width: 760px) {
+  html { font-size: 18px; }
+  nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 6px; }
+  nav .brand { grid-column: 1 / -1; margin: 0 0 4px; }
+  nav a { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 4px; font-size: 0.85rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .file { grid-template-columns: minmax(0, 1fr); }
+  .panel { padding: 14px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Supplier Risk from Public Filings</span>
+    <a href="/">The problem</a>
+    <a href="/companies" aria-current="true">Compare companies</a>
+    <a href="/question">Ask a question</a>
+  </nav>
+  <aside class="disclaimer" role="note" aria-label="Disclaimer"><strong>A demonstration of AI tool development only.</strong> This demo shows how an AI tool that reads company filings is built. It is not an investment analysis and not a real service. Its content was written by AI models and can be wrong. It has had no outside professional review. It is not investment advice, not a credit rating and not a recommendation to buy, sell or hold any security. Do not use it for an investment, credit or procurement decision. Read the companies' own filings, and ask a qualified adviser.</aside>
+  <p class="freshness">Data as of: filings and figures pulled from the SEC on 24 and 25 Nov 2026, sector codes on 30 Nov 2026, profiles made on 29 Nov 2026 and checked on 29 and 30 Nov 2026. It does not update by itself.</p>
+  <main id="app" class="stack">
+    <a class="back" href="/companies">&larr; All companies</a>
+    <p id="status" role="status" aria-live="polite">Loading the profile.</p>
+  </main>
+  <p class="limits">This is a demo. It explains what companies say in their own filings. It is not a credit rating, not advice and never a trade recommendation. The quote check proves a quote is in the filing, not that it supports the theme above it.</p>
+</div>
+<script>
+"use strict";
+// Every value from the snapshot is shown with textContent, never parsed as HTML.
+const SVG = "http://www.w3.org/2000/svg";
+const RATIOS = [
+  { key: "acid", label: "Acid ratio", fmt: (v) => v.toFixed(2) },
+  { key: "operating_margin", label: "Operating margin", fmt: (v) => (v * 100).toFixed(1) + "%" },
+  { key: "net_debt_to_ebitda", label: "Net debt / EBITDA", fmt: (v) => v.toFixed(1) + "x" },
+  { key: "interest_cover", label: "Interest cover", fmt: (v) => v.toFixed(1) + "x" },
+  { key: "fcf_to_net_debt", label: "Free cash flow / net debt", fmt: (v) => (v * 100).toFixed(0) + "%" },
+];
+const STATUS = { not_reported: "not reported", not_meaningful: "not meaningful", not_applicable: "not applicable" };
+const VERDICTS = { not_fair: "not fair", unsure: "unsure" };
+
+const app = document.getElementById("app");
+const statusLine = document.getElementById("status");
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  if (cls) node.className = cls;
+  return node;
+}
+
+function add(parent, ...children) {
+  for (const child of children) if (child) parent.appendChild(child);
+  return parent;
+}
+
+function svgEl(tag, attrs) {
+  const node = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+  return node;
+}
+
+// A link to the SEC only. Any other address from the data is shown as text.
+function secLink(url, text) {
+  if (typeof url !== "string" || !url.startsWith("https://www.sec.gov/")) return el("span", text);
+  const a = el("a", text);
+  a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  return a;
+}
+
+function value(r) {
+  return r && r.status === "ok" && typeof r.value === "number" ? r.value : null;
+}
+
+function money(i) {
+  if (typeof i.value !== "number") return "not reported";
+  if (i.unit === "USD") return "USD " + (i.value / 1e6).toLocaleString("en-US", { maximumFractionDigits: 1 }) + " million";
+  return i.value.toLocaleString("en-US") + (i.unit ? " " + i.unit : "");
+}
+
+function bars(rs, w) {
+  const vs = rs.map(value);
+  const known = vs.filter((v) => v !== null);
+  const svg = svgEl("svg", { width: w, height: 16, viewBox: "0 0 " + w + " 16", "aria-hidden": "true" });
+  const pos = Math.max(0, ...known);
+  const neg = Math.max(0, ...known.map((v) => -v));
+  const span = pos + neg;
+  const zero = span > 0 ? 1 + (neg / span) * (w - 2) : 1;
+  vs.forEach((v, i) => {
+    if (v === null || span === 0) return;
+    const len = Math.max(1, (Math.abs(v) / span) * (w - 2));
+    svg.appendChild(svgEl("rect", { class: i ? "yb" : "ya", x: (v < 0 ? zero - len : zero).toFixed(1), y: 2 + i * 7, width: len.toFixed(1), height: 5, rx: 1 }));
+  });
+  if (neg > 0) svg.appendChild(svgEl("line", { class: "zero", x1: zero.toFixed(1), x2: zero.toFixed(1), y1: 0, y2: 16 }));
+  return svg;
+}
+
+// Where a quote comes from. A quote passes when it is found anywhere in the filing, so "Item 1A"
+// is said only when the quote is also inside the Item 1A text (PR #97 review, finding 3).
+function source(q, year) {
+  const checked = q.checked, item = q.item;
+  if (checked && item === "1A") return "Item 1A · FY" + year + " 10-K";
+  if (checked) return "Elsewhere in the FY" + year + " 10-K";
+  return (q.same_words ? "FY" : "Based on the FY") + year + " 10-K";
+}
+
+function quote(text, checked, label, sameWords) {
+  const missing = sameWords ? "Found in the filing, apart from capital letters, the last mark or a page break"
+    : "No exact match in the filing. Not counted as checked.";
+  const box = el("blockquote");
+  add(box, el("span", "“" + text + "”"),
+    checked ? el("span", "Found in the filing", "found") : el("span", missing, "missing"),
+    el("span", label, "src"));
+  return box;
+}
+
+function ratioRow(c, rat, year) {
+  const rs = c.filings.map((f) => c.ratios.find((x) => x.ratio === rat.key && x.fiscal_year === f.fiscal_year) || null);
+  const r = rs[c.filings.findIndex((f) => f.fiscal_year === year)];
+  const row = el("div", null, "ratio-row");
+  row.appendChild(el("span", rat.label, "name"));
+  const v = value(r);
+  if (v !== null) {
+    row.appendChild(el("span", rat.fmt(v), "vals"));
+  } else {
+    row.appendChild(el("span", r ? STATUS[r.status] || r.status : "not reported", "na"));
+  }
+  row.appendChild(bars(rs, 300));
+  if (!r) return row;
+  if (r.status !== "ok" && r.reason) row.appendChild(el("p", "Why: " + r.reason, "note"));
+  if (r.note) row.appendChild(el("p", "Note: " + r.note, "note"));
+  for (const text of r.figure_notes || []) row.appendChild(el("p", "From the check against the printed statements: " + text, "fnote"));
+  const details = el("details", null, "inputs");
+  details.appendChild(el("summary", "Inputs and formula"));
+  details.appendChild(el("p", "Formula: " + r.formula));
+  const list = el("ul");
+  for (const i of r.inputs || []) {
+    const li = el("li");
+    add(li, el("span", i.name + ": " + money(i) + ", period ending " + i.period_end + ", "), el("span", i.concept || "no single XBRL concept", "mono"));
+    if (i.accession) li.appendChild(el("span", " (from filing " + i.accession + ")"));
+    list.appendChild(li);
+  }
+  if (list.children.length) details.appendChild(list);
+  details.appendChild(el("p", "Filing: " + r.accession, "mono"));
+  row.appendChild(details);
+  return row;
+}
+
+function themesPanel(data, c, year) {
+  const panel = add(el("section", null, "panel"), el("h2", "Main risk themes"),
+    el("p", "From Item 1A of the FY" + year + " 10-K. Open a theme to read its quotes. Written by DeepSeek V3.2. " + data.checked_by.themes, "note"));
+  const themes = c.themes.filter((t) => t.fiscal_year === year).sort((a, b) => a.position - b.position);
+  if (!themes.length) panel.appendChild(el("p", "No themes were made for this filing.", "note"));
+  themes.forEach((t, n) => {
+    const missing = t.quotes.filter((q) => !q.checked && !q.same_words).length;
+    const d = el("details", null, "theme");
+    if (n === 0) d.open = true;
+    const s = el("summary");
+    add(s, el("span", t.title, "theme-title"),
+      el("span", t.quotes.length + (t.quotes.length === 1 ? " quote" : " quotes") + (missing ? ", " + missing + " not exact" : ""), "count"));
+    const body = el("div", null, "body");
+    body.appendChild(el("p", t.summary));
+    if (t.check) {
+      const flag = el("p", null, "flag");
+      add(flag, el("strong", "Flagged by the theme check as " + (VERDICTS[t.check.verdict] || t.check.verdict) + ": "),
+        document.createTextNode(t.check.reason));
+      body.appendChild(flag);
+    }
+    for (const q of t.quotes) body.appendChild(quote(q.text, q.checked, source(q, year), q.same_words));
+    d.appendChild(s);
+    d.appendChild(body);
+    panel.appendChild(d);
+  });
+  return panel;
+}
+
+function partiesPanel(data, c) {
+  const panel = add(el("section", null, "panel"), el("h2", "Suppliers and customers named"));
+  // "Rarely name" only when the model named nobody. Otherwise the left-out line below says why
+  // none is shown (PR #97 review, finding 2).
+  if (!c.parties.length && c.parties_left_out === 0) {
+    panel.appendChild(el("p", "The filings name none. Large companies rarely name their suppliers in a 10-K.", "note"));
+  } else if (!c.parties.length) {
+    panel.appendChild(el("p", "None of the named parties passed both checks.", "note"));
+  }
+  for (const p of c.parties) {
+    const item = el("div", null, "item");
+    const right = el("div", null, "tight");
+    add(right, el("strong", p.name), quote(p.quote, true, source({ checked: true, item: p.item }, p.fiscal_year)));
+    if (p.note) right.appendChild(el("p", "Note: " + p.note, "fnote"));
+    add(item, el("span", p.role, "tag"), right);
+    panel.appendChild(item);
+  }
+  if (c.parties_left_out) {
+    panel.appendChild(el("p", c.parties_left_out + (c.parties_left_out === 1 ? " more party was" : " more parties were") +
+      " named by the model but left out: the quote was not found in the filing, or the role check did not confirm the role.", "note"));
+  }
+  panel.appendChild(el("p", data.checked_by.party_roles, "note"));
+  return panel;
+}
+
+function changesPanel(c) {
+  const ch = c.risk_changes;
+  const panel = add(el("section", null, "panel"), el("h2", "Changed since last year"));
+  if (ch.status !== "compared") {
+    panel.appendChild(el("p", "Not compared: " + ch.reason + ".", "note"));
+    return panel;
+  }
+  for (const [label, list] of [["Added", ch.added], ["Removed", ch.removed]]) {
+    for (const h of list) {
+      panel.appendChild(add(el("div", null, "item"), el("span", label, "tag"), quote(h.heading, h.checked, "Item 1A heading · FY" + h.fiscal_year + " 10-K")));
+    }
+  }
+  if (!ch.added.length && !ch.removed.length) panel.appendChild(el("p", "No risk heading was added or removed.", "note"));
+  panel.appendChild(el("p", ch.unchanged + " of " + ch.total + " risk headings matched between the two filings. Found by comparing the headings of the two filings. Each heading shown is checked against its filing.", "note"));
+  return panel;
+}
+
+function draw(data, c, year) {
+  app.replaceChildren();
+  const back = el("a", "← All companies", "back");
+  back.href = "/companies";
+  app.appendChild(back);
+  const title = add(el("div", null, "tight"), el("span", c.ticker + " · " + c.sector, "eyebrow"), el("h1", c.name), el("span", c.legal_name, "note"));
+  const seg = el("div", null, "seg");
+  seg.setAttribute("role", "group");
+  seg.setAttribute("aria-label", "Fiscal year");
+  for (const f of c.filings) {
+    const b = el("button", "FY" + f.fiscal_year);
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(f.fiscal_year === year));
+    b.addEventListener("click", () => draw(data, c, f.fiscal_year));
+    seg.appendChild(b);
+  }
+  app.appendChild(add(el("div", null, "toolbar"), title, seg));
+  const filings = el("div", null, "filings");
+  for (const f of c.filings) filings.appendChild(secLink(f.url, "FY" + f.fiscal_year + " 10-K on the SEC site"));
+  app.appendChild(filings);
+  if (c.bank) {
+    app.appendChild(el("p", "This is a bank. The five ratios are built for companies that sell goods and services, so none of them applies here and each shows \"not applicable\". The bank does report its figures.", "limits"));
+  }
+  const standing = add(el("section", null, "panel"), el("h2", "Financial standing"),
+    el("p", "Values for FY" + year + ". The bars show both years on one scale per ratio.", "note"));
+  const legend = el("div", null, "legend");
+  c.filings.forEach((f, i) => {
+    const s = el("span");
+    add(s, el("span", null, "sw " + (i ? "b" : "a")), document.createTextNode("FY" + f.fiscal_year));
+    legend.appendChild(s);
+  });
+  standing.appendChild(legend);
+  for (const rat of RATIOS) standing.appendChild(ratioRow(c, rat, year));
+  const ask = add(el("section", null, "panel"), el("h2", "Ask a follow-up"),
+    el("p", "The question page opens with this company filled in. Questions need an access code and have a cost limit.", "note"));
+  const askLink = el("a", "Ask about " + c.name, "btn");
+  askLink.href = "/question?ticker=" + encodeURIComponent(c.ticker);
+  ask.appendChild(askLink);
+  const right = add(el("div", null, "stack"), themesPanel(data, c, year), partiesPanel(data, c), changesPanel(c), ask);
+  app.appendChild(add(el("div", null, "file"), standing, right));
+}
+
+function fail(text) {
+  statusLine.textContent = text;
+  statusLine.className = "error";
+}
+
+async function load() {
+  const asked = (new URLSearchParams(location.search).get("ticker") || "").toUpperCase();
+  let data;
+  try {
+    const response = await fetch("/profiles.json");
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    data = await response.json();
+    // A snapshot of another shape (an old cached copy after a release) is not drawn (finding 9).
+    if (data.schema !== 1) throw new Error("schema " + data.schema);
+  } catch (err) {
+    return fail("The profile could not be loaded. The demo may be switched off. Reload the page to try again.");
+  }
+  const c = data.companies.find((x) => x.ticker === asked);
+  // Only a ticker-shaped value is repeated on the page (PR #97 review, finding 6).
+  if (!c) return fail((/^[A-Z.]{1,6}$/.test(asked) ? "“" + asked + "” is not" : "This address does not name") + " one of the 20 companies. Pick one from the overview.");
+  c.filings.sort((a, b) => a.fiscal_year - b.fiscal_year);
+  if (!c.filings.length) return fail("This company has no filings in the profiles.");
+  document.title = c.name + " · Supplier Risk from Public Filings";
+  draw(data, c, c.filings[c.filings.length - 1].fiscal_year);
+}
+
+load();
+</script>
+</body>
+</html>

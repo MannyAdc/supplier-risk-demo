@@ -1,0 +1,191 @@
+﻿Level 4 wrong answers: 20 of 48
+
+M6-M-01 many path=many relation= terms=['Taiwan']
+  key: ["AAPL", "AMD", "COST", "F", "INTC", "JPM", "LMT", "NVDA", "PFE"]
+  reply: refused=False checked_no=False companies=['AAPL', 'AMD', 'COST', 'INTC', 'JPM', 'LMT', 'NVDA', 'PFE'] value=None
+  answer: Companies whose filing mentions it: AAPL, AMD, COST, INTC, JPM, LMT, NVDA, PFE. No mention found in: AMZN fiscal 2025, BA fiscal 2025, CAT fiscal 2025, CVX fiscal 2025, GOOGL fiscal 2025, JNJ fiscal 2025, MSFT fiscal 202
+  evidence AAPL 2026: verdict=yes, chunks the words reach=8
+  evidence NVDA 2026: verdict=yes, chunks the words reach=8
+  evidence AMD 2025: verdict=yes, chunks the words reach=5
+  evidence INTC 2025: verdict=yes, chunks the words reach=4
+  evidence COST 2026: verdict=yes, chunks the words reach=4
+  evidence PFE 2025: verdict=yes, chunks the words reach=3
+  evidence JPM 2025: verdict=yes, chunks the words reach=1
+  evidence LMT 2025: verdict=yes, chunks the words reach=1
+  evidence F 2025: verdict=unclear, chunks the words reach=3 note: the model said yes, but its quote failed the quote check
+
+M6-M-03 many path=many relation= terms=['earthquake', 'seismic', 'tremor']
+  key: ["AAPL", "AMD", "CAT", "COST", "CVX", "GOOGL", "INTC", "JNJ", "LMT", "MSFT", "NVDA", "TSLA", "WMT", "XOM"]
+  reply: refused=False checked_no=False companies=['AAPL', 'AMD', 'CAT', 'COST', 'CVX', 'GOOGL', 'INTC', 'JNJ', 'LMT', 'MSFT', 'NVDA', 'WMT', 'XOM'] value=None
+  answer: Companies whose filing mentions it: AAPL, AMD, CAT, COST, CVX, GOOGL, INTC, JNJ, LMT, MSFT, NVDA, WMT, XOM. No mention found in: AMZN fiscal 2025, BA fiscal 2025, F fiscal 2025, JPM fiscal 2025, PFE fiscal 2025, PG fisca
+  evidence AAPL 2025: verdict=yes, chunks the words reach=0
+  evidence MSFT 2025: verdict=yes, chunks the words reach=1
+  evidence NVDA 2025: verdict=yes, chunks the words reach=0
+  evidence AMD 2025: verdict=yes, chunks the words reach=1
+  evidence INTC 2025: verdict=yes, chunks the words reach=0
+  evidence GOOGL 2025: verdict=yes, chunks the words reach=0
+  evidence TSLA 2025: verdict=unclear, chunks the words reach=0 note: the model said yes, but its quote failed the quote check
+  evidence WMT 2025: verdict=yes, chunks the words reach=0
+  evidence COST 2025: verdict=yes, chunks the words reach=0
+  evidence JNJ 2025: verdict=yes, chunks the words reach=1
+  evidence XOM 2025: verdict=yes, chunks the words reach=1
+  evidence CVX 2025: verdict=yes, chunks the words reach=5
+  evidence LMT 2025: verdict=yes, chunks the words reach=0
+  evidence CAT 2025: verdict=yes, chunks the words reach=1
+
+M6-M-05 many path=many relation= terms=['satellites', 'satellite']
+  key: ["AMZN", "BA", "LMT"]
+  reply: refused=False checked_no=False companies=['AMZN', 'BA'] value=None
+  answer: Companies whose filing mentions it: AMZN, BA. No mention found in: AAPL fiscal 2026, AMD fiscal 2025, CAT fiscal 2025, COST fiscal 2026, CVX fiscal 2025, F fiscal 2025, GOOGL fiscal 2025, INTC fiscal 2025, JNJ fiscal 202
+  evidence AMZN 2025: verdict=yes, chunks the words reach=9
+  evidence BA 2025: verdict=yes, chunks the words reach=9
+  evidence LMT 2025: verdict=unclear, chunks the words reach=5 note: the model said yes, but its quote failed the quote check
+
+M6-M-09 many path=many relation= terms=['sold', 'business', 'billion', 'divestiture']
+  key: ["AMD", "BA", "INTC"]
+  reply: refused=False checked_no=False companies=['AMD', 'BA', 'INTC', 'JNJ'] value=None
+  answer: Companies whose filing mentions it: AMD, BA, INTC, JNJ. No mention found in: CAT fiscal 2025, LMT fiscal 2025.
+  evidence BA 2025: verdict=yes, chunks the words reach=89
+  evidence INTC 2025: verdict=yes, chunks the words reach=208
+  evidence AMD 2025: verdict=yes, chunks the words reach=145
+
+M6-M-10 many path=many relation= terms=['pension', 'obligations', 'insurers', 'annuity']
+  key: ["LMT", "XOM"]
+  reply: refused=False checked_no=False companies=['JNJ', 'LMT', 'XOM'] value=None
+  answer: Companies whose filing mentions it: JNJ, LMT, XOM. No mention found in: BA fiscal 2025, CAT fiscal 2025, F fiscal 2025.
+  evidence LMT 2025: verdict=yes, chunks the words reach=79
+  evidence XOM 2025: verdict=yes, chunks the words reach=44
+
+M6-B-01 many_two_years path=many_two_years relation=older_only terms=['Red Sea']
+  key: ["F", "TSLA", "WMT"]
+  reply: refused=False checked_no=False companies=[] value=None
+  answer: Do not fit: AAPL, AMD, AMZN, BA, CAT, COST, CVX, F, GOOGL, INTC, JNJ, JPM, LMT, MSFT, NVDA, PFE, PG, TSLA, WMT, XOM. Years compared: AAPL fiscal 2025 and 2026, AMD fiscal 2024 and 2025, AMZN fiscal 2024 and 2025, BA fisc
+  evidence TSLA 2024: verdict=no, chunks the words reach=1
+  evidence WMT 2025: verdict=no, chunks the words reach=1
+  evidence F 2024: verdict=no, chunks the words reach=1
+
+M6-B-02 many_two_years path=many_two_years relation=older_only terms=['Israel']
+  key: ["F", "LMT", "MSFT", "WMT"]
+  reply: refused=False checked_no=False companies=['WMT'] value=None
+  answer: Companies whose older filing of the two newest mentions it but whose newer one does not: WMT. Do not fit: CVX, F, LMT, MSFT, NVDA. Years compared: CVX fiscal 2024 and 2025, F fiscal 2024 and 2025, LMT fiscal 2024 and 202
+  evidence MSFT 2025: verdict=no, chunks the words reach=2
+  evidence WMT 2025: verdict=yes, chunks the words reach=1
+  evidence LMT 2024: verdict=no, chunks the words reach=2
+  evidence F 2024: verdict=no, chunks the words reach=1
+
+M6-B-03 many_two_years path=many_two_years relation=newer_only terms=['One Big Beautiful Bill']
+  key: ["AMD", "AMZN", "BA", "CVX", "F", "INTC", "JNJ", "LMT", "PFE", "TSLA"]
+  reply: refused=False checked_no=False companies=['AMD', 'AMZN', 'BA', 'CVX', 'F', 'INTC', 'JNJ', 'PFE', 'TSLA'] value=None
+  answer: Companies whose filing mentions it in fiscal 2025 but not in fiscal 2024: AMD, AMZN, BA, CVX, F, INTC, JNJ, PFE, TSLA. Do not fit: CAT, GOOGL, JPM, LMT, XOM. Not compared, holding only fiscal 2025: AAPL, COST, MSFT, NVDA
+  evidence AMD 2025: verdict=yes, chunks the words reach=1
+  evidence INTC 2025: verdict=yes, chunks the words reach=2
+  evidence AMZN 2025: verdict=yes, chunks the words reach=1
+  evidence TSLA 2025: verdict=yes, chunks the words reach=1
+  evidence JNJ 2025: verdict=yes, chunks the words reach=1
+  evidence PFE 2025: verdict=yes, chunks the words reach=1
+  evidence CVX 2025: verdict=yes, chunks the words reach=1
+  evidence BA 2025: verdict=yes, chunks the words reach=2
+  evidence LMT 2025: verdict=no, chunks the words reach=4
+  evidence F 2025: verdict=yes, chunks the words reach=1
+
+M6-B-04 many_two_years path=many_two_years relation=newer_only terms=['rare earth', 'rare earths', 'rare earth elements', 'REE']
+  key: ["F", "INTC"]
+  reply: refused=False checked_no=False companies=[] value=None
+  answer: Do not fit: AAPL, AMD, AMZN, BA, CAT, COST, CVX, F, GOOGL, INTC, JNJ, JPM, LMT, MSFT, NVDA, PFE, PG, TSLA, WMT, XOM. Years compared: AAPL fiscal 2025 and 2026, AMD fiscal 2024 and 2025, AMZN fiscal 2024 and 2025, BA fisc
+  evidence INTC 2025: verdict=no, chunks the words reach=1
+  evidence F 2025: verdict=no, chunks the words reach=5
+
+M6-B-05 many_two_years path=many_two_years relation=both terms=['drought']
+  key: ["AMD", "COST", "F", "INTC", "PFE", "WMT"]
+  reply: refused=False checked_no=False companies=['AMD', 'F', 'WMT'] value=None
+  answer: Companies whose two newest filings both mention it: AMD, F, WMT. Do not fit: AAPL, AMZN, BA, CAT, COST, CVX, GOOGL, INTC, JNJ, JPM, LMT, MSFT, NVDA, PFE, PG, TSLA, XOM. Years compared: AAPL fiscal 2025 and 2026, AMD fisc
+  evidence AMD 2024: verdict=yes, chunks the words reach=2
+  evidence AMD 2025: verdict=yes, chunks the words reach=2
+  evidence INTC 2024: verdict=no, chunks the words reach=1
+  evidence INTC 2025: verdict=no, chunks the words reach=1
+  evidence WMT 2025: verdict=yes, chunks the words reach=2
+  evidence WMT 2026: verdict=yes, chunks the words reach=0
+  evidence COST 2025: verdict=yes, chunks the words reach=0
+  evidence COST 2026: verdict=no, chunks the words reach=0
+  evidence PFE 2024: verdict=no, chunks the words reach=1
+  evidence PFE 2025: verdict=yes, chunks the words reach=1
+  evidence F 2024: verdict=yes, chunks the words reach=0
+  evidence F 2025: verdict=yes, chunks the words reach=0
+
+M6-B-06 many_two_years path=many_two_years relation=both terms=['Ukraine', 'Russia', 'conflict', 'war']
+  key: ["MSFT", "NVDA", "PG"]
+  reply: refused=False checked_no=False companies=['MSFT'] value=None
+  answer: Companies whose filing mentions it in both fiscal 2025 and fiscal 2026: MSFT. Do not fit: AAPL, COST, NVDA, PG, WMT. Not compared, holding only fiscal 2025: AMD, AMZN, BA, CAT, CVX, F, GOOGL, INTC, JNJ, JPM, LMT, PFE, TS
+  evidence MSFT 2025: verdict=yes, chunks the words reach=4
+  evidence MSFT 2026: verdict=yes, chunks the words reach=4
+  evidence NVDA 2025: verdict=no, chunks the words reach=11
+  evidence NVDA 2026: verdict=yes, chunks the words reach=8
+  evidence PG 2025: verdict=no, chunks the words reach=5
+  evidence PG 2026: verdict=yes, chunks the words reach=5
+
+M6-B-09 many_two_years path=many_two_years relation=newer_only terms=['acquisition', 'takeover', 'billion', 'acquired']
+  key: ["AMD", "BA", "CVX", "PFE"]
+  reply: refused=False checked_no=False companies=['AMD', 'BA', 'PFE'] value=None
+  answer: Companies whose newer filing of the two newest mentions it but whose older one does not: AMD, BA, PFE. Do not fit: CAT, CVX, JNJ, LMT, XOM. Years compared: AMD fiscal 2024 and 2025, BA fiscal 2024 and 2025, CAT fiscal 20
+  evidence AMD 2025: verdict=yes, chunks the words reach=61
+  evidence BA 2025: verdict=yes, chunks the words reach=63
+  evidence CVX 2025: verdict=yes, chunks the words reach=86
+  evidence PFE 2025: verdict=yes, chunks the words reach=112
+
+M6-B-10 many_two_years path=many_two_years relation=older_only terms=['walkout', 'strike', 'labor', 'production']
+  key: ["F"]
+  reply: refused=False checked_no=False companies=['BA', 'F'] value=None
+  answer: Companies whose filing mentions it in fiscal 2024 but not in fiscal 2025: BA, F. Do not fit: CAT, LMT, TSLA. A company listed here was found in one year only. 'Not in the other year' means the passages found there did no
+  evidence F 2024: verdict=yes, chunks the words reach=64
+
+M6-B-11 many_two_years path=many_two_years relation=both terms=['10%', 'ten percent', 'revenue', 'customer']
+  key: ["INTC", "NVDA", "PG"]
+  reply: refused=False checked_no=False companies=['INTC', 'PG'] value=None
+  answer: Companies whose two newest filings both mention it: INTC, PG. Do not fit: AMD, COST, NVDA, WMT. Years compared: AMD fiscal 2024 and 2025, COST fiscal 2025 and 2026, INTC fiscal 2024 and 2025, NVDA fiscal 2025 and 2026, P
+  evidence PG 2025: verdict=yes, chunks the words reach=27
+  evidence PG 2026: verdict=yes, chunks the words reach=21
+  evidence NVDA 2025: verdict=no, chunks the words reach=75
+  evidence NVDA 2026: verdict=yes, chunks the words reach=80
+  evidence INTC 2024: verdict=yes, chunks the words reach=77
+  evidence INTC 2025: verdict=yes, chunks the words reach=89
+
+M6-L-01 level2 path=level2 relation= terms=['net income']
+  key: 9226
+  reply: refused=False checked_no=False companies=[] value=9226000000
+  answer: Costco's net income in fiscal 2026 was $9,226 million.
+  evidence COST 2026: verdict=not searched, chunks the words reach=7
+
+M6-L-02 level2 path=level2 relation= terms=['net sales', 'revenue', 'total revenue']
+  key: {"change": 62673, "from": 416161, "to": 478834}
+  reply: refused=False checked_no=False companies=[] value=62673000000
+  answer: Apple added $62,673 million to its total net sales between fiscal 2025 and fiscal 2026.
+  evidence AAPL 2026: verdict=not searched, chunks the words reach=38
+
+M6-L-04 level2 path=level2 relation= terms=['auditor', 'accounting firm', 'audited', 'independent auditor']
+  key: "PricewaterhouseCoopers LLP"
+  reply: refused=True checked_no=False companies=[] value=None
+  answer: The excerpts do not name the accounting firm that audited JPMorgan Chase's financial statements for 2025. Excerpts came from: JPM fiscal 2024, JPM fiscal 2025.
+  evidence JPM 2025: verdict=not searched, chunks the words reach=17
+
+M6-L-06 level2 path=level2 relation= terms=['net loss', 'net income loss', 'net loss attributable']
+  key: ["BA", "F", "INTC"]
+  reply: refused=False checked_no=False companies=['BA', 'INTC'] value=None
+  answer: Boeing (BA) reported a net loss in 2024 and 2023, and Intel (INTC) reported a net loss in 2024. The excerpts do not contain data for 2026 or for 20 companies.
+  evidence BA 2025: verdict=not searched, chunks the words reach=5
+  evidence F 2025: verdict=not searched, chunks the words reach=1
+  evidence INTC 2025: verdict=not searched, chunks the words reach=3
+
+M6-L-07 level2 path=level2 relation= terms=['revenue', 'growth', 'percent', 'increase']
+  key: ["AMD", "GOOGL"]
+  reply: refused=False checked_no=False companies=['AMD'] value=None
+  answer: AMD grew revenue by more than 14% from fiscal 2024 to fiscal 2025. Intel's revenue change is not provided in the excerpts, Alphabet's revenue change is not provided for 2024 to 2025, and Amazon is not covered in the exce
+  evidence AMD 2025: verdict=not searched, chunks the words reach=74
+  evidence GOOGL 2025: verdict=not searched, chunks the words reach=59
+
+M6-L-08 level2 path=level2 relation= terms=['net income', 'net loss', 'decrease', 'decline']
+  key: ["CVX", "PFE", "XOM"]
+  reply: refused=False checked_no=False companies=['XOM', 'CVX'] value=None
+  answer: ExxonMobil's net income fell from 2024 to 2025. Chevron's net income also fell from 2024 to 2025. Johnson & Johnson and Pfizer are not mentioned in the excerpts, so no information is provided about their net income.
+  evidence XOM 2025: verdict=not searched, chunks the words reach=44
+  evidence CVX 2025: verdict=not searched, chunks the words reach=43
+  evidence PFE 2025: verdict=not searched, chunks the words reach=52

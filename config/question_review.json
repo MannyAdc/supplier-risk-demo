@@ -1,0 +1,12 @@
+{
+  "A-emp-JNJ": {
+    "alternatives": [140800],
+    "evidence": [{"accession": "0000200406-26-000016", "phrase": "Employees(1) | 140,800 | 139,800"}],
+    "reason": "The filing gives two figures: 'approximately 138,200 employees' in the text and full-time equivalent positions, and 140,800 in the 'Employees' table row. Both are accepted (review 25 Nov 2026)."
+  },
+  "C-emp-JNJ": {
+    "alternatives": [1000],
+    "evidence": [{"accession": "0000200406-26-000016", "phrase": "Employees(1) | 140,800 | 139,800"}],
+    "reason": "Same two figures as A-emp-JNJ. The 'Employees' row changes by 1,000 (139,800 to 140,800), the full-time equivalent count by 100. Both are accepted (review 25 Nov 2026)."
+  }
+}

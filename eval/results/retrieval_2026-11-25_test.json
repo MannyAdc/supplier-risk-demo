@@ -1,0 +1,3573 @@
+{
+ "date": "2026-11-25",
+ "questions": "eval/test_set_seal.json (test set)",
+ "n_questions": 50,
+ "ks": [
+  5,
+  10,
+  20
+ ],
+ "full": {
+  "level1_256": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.125,
+      "full": 0.125,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.333,
+      "full": 0.167,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.069,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 0.938,
+      "full": 0.875,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.273,
+      "full": 0.273,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.372,
+      "full": 0.321,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.445,
+      "full": 0.404,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.16666666666666666
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.375,
+      "full": 0.375,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.417,
+      "full": 0.333,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.186,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.364,
+      "full": 0.364,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.486,
+      "full": 0.429,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.545,
+      "full": 0.511,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.2
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.625,
+      "full": 0.625,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.667,
+      "full": 0.5,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.242,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.364,
+      "full": 0.364,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.623,
+      "full": 0.536,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.627,
+      "full": 0.574,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.2
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level1_1024": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.25,
+      "full": 0.25,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.417,
+      "full": 0.333,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.093,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.182,
+      "full": 0.182,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.431,
+      "full": 0.393,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.469,
+      "full": 0.447,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.16666666666666666
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.5,
+      "full": 0.5,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.667,
+      "full": 0.667,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.232,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.182,
+      "full": 0.182,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.585,
+      "full": 0.536,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.562,
+      "full": 0.532,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.667,
+      "full": 0.667,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.354,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.364,
+      "full": 0.364,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.719,
+      "full": 0.643,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.684,
+      "full": 0.638,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.4
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_256": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.667,
+      "full": 0.667,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.232,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 0.938,
+      "full": 0.875,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.273,
+      "full": 0.273,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.657,
+      "full": 0.607,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.615,
+      "full": 0.574,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.917,
+      "full": 0.833,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.256,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.273,
+      "full": 0.273,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.751,
+      "full": 0.679,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.682,
+      "full": 0.638,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "C": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.345,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.364,
+      "full": 0.364,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.86,
+      "full": 0.786,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.767,
+      "full": 0.723,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.2
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_1024": {
+   "5": {
+    "summary": {
+     "A": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.583,
+      "full": 0.5,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.232,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 0.938,
+      "full": 0.875,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.182,
+      "full": 0.182,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.639,
+      "full": 0.571,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.583,
+      "full": 0.532,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 0.5
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "A": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "B": {
+      "mean": 0.875,
+      "full": 0.875,
+      "n": 8
+     },
+     "C": {
+      "mean": 0.75,
+      "full": 0.667,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.232,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.273,
+      "full": 0.273,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.71,
+      "full": 0.643,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.657,
+      "full": 0.617,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 0.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 0.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 0.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 0.5
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.14285714285714285
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "A": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "B": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "C": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 6
+     },
+     "D": {
+      "mean": 0.367,
+      "full": 0.0,
+      "n": 6
+     },
+     "P": {
+      "mean": 1.0,
+      "full": 1.0,
+      "n": 8
+     },
+     "R": {
+      "mean": 0.273,
+      "full": 0.273,
+      "n": 11
+     },
+     "ABCD": {
+      "mean": 0.864,
+      "full": 0.786,
+      "n": 28
+     },
+     "all": {
+      "mean": 0.749,
+      "full": 0.702,
+      "n": 47
+     }
+    },
+    "per_question": [
+     {
+      "qid": "T-A-holders-AAPL",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-TSLA",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-LMT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-PFE",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-holders-COST",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-PG",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-CAT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-A-audsince-MSFT",
+      "qtype": "A",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-ocf-NVDA",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-rd-INTC",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-capex-MSFT",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-tax-JPM",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-sbc-AAPL",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-assets-CVX",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-goodwill-JNJ",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-B-equity-AMZN",
+      "qtype": "B",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JPM",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-holders-JNJ",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-ocf-BA",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-rd-MSFT",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-assets-COST",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-C-capex-GOOGL",
+      "qtype": "C",
+      "score": 1.0
+     },
+     {
+      "qid": "T-D-venezuela",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "T-D-dma",
+      "qtype": "D",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "T-D-pfas",
+      "qtype": "D",
+      "score": 0.25
+     },
+     {
+      "qid": "T-D-medicare",
+      "qtype": "D",
+      "score": 0.2857142857142857
+     },
+     {
+      "qid": "T-D-lithium",
+      "qtype": "D",
+      "score": 0.0
+     },
+     {
+      "qid": "T-D-shutdown",
+      "qtype": "D",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "T-P-nav-NVDA",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-PG",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-CAT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-nav-F",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-WMT",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-COST",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-JNJ",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-P-fcf-XOM",
+      "qtype": "P",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-MSFT",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-NVDA",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-JNJ",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AAPL",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-mention-GOOGL",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-INTC",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-CVX",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-AMD",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-F",
+      "qtype": "R",
+      "score": 0.0
+     },
+     {
+      "qid": "T-R-mention-PG",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-TSLA",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-mention-CAT",
+      "qtype": "R",
+      "score": null
+     },
+     {
+      "qid": "T-R-read-BA",
+      "qtype": "R",
+      "score": 1.0
+     },
+     {
+      "qid": "T-R-read-PFE",
+      "qtype": "R",
+      "score": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "subset": {}
+}

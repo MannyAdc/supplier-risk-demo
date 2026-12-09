@@ -1,0 +1,18 @@
+{
+  "file": "eval/sealed_m7/questions_m7.jsonl",
+  "sha256": "cc6772f0816a6adeb1556fb596def459a0f1ab36959624b38d8cd10b08d4f170",
+  "total": 24,
+  "counts_by_kind": {"many_two_years": 12, "many": 8, "level2": 4},
+  "needs_meaning": 6,
+  "wording_check": "pass on the final file: 0 of 24 close, as reported by the separate session (the building session may not run it)",
+  "set_check": "pass on the final file: 24 of 24, as reported by the separate session",
+  "key_check": "24 of 24 keys agreed in round 1 (an earlier note said \"22 of 24\", which the writer then called its own error). 4 questions changed (1 replaced, 2 rewritten, 1 clarified), and 4 of 4 passed both blind teams after their last change of wording or key. The judges noted 4 problems and 4 were fixed. needs_meaning confirmed on 24 of 24 by both teams. As reported by the separate session",
+  "written_by": "a separate Claude Code session (not the building session), from local data only, following specs/006-judge-fix/writer-brief.md, with one fresh reviewer: 3 findings, 3 fixed (as reported by that session)",
+  "freeze_checks": "the owner's three checks on 6 Dec 2026, on main at 7a2962c: scripts/check_m7_set.py \"check: pass\" (24 questions, scorer dry run 24 of 24 right, rules broken: none); the wording check \"1 failed, 5 passed\", close: M7-L-01, source tests/test_unit_rule.py; the prompt-leak check \"25 passed\", with LEAK_CHECK_QUESTIONS set to the M7 file in the owner's pasted command line (D124)",
+  "left_out": "M7-L-01",
+  "left_out_why": "flagged by the wording check at the freeze, against tests/test_unit_rule.py, which the building session changed after the seal (3 Dec 2026, 19:59 and 20:28). It is left out of every result by ID with --drop, with no exception (measurement rules, section 5)",
+  "sealed": "2026-12-03",
+  "unsealed": true,
+  "unsealed_on": "2026-12-06",
+  "unsealed_on_note": "the day the unseal pull request was written. The owner's merge unseals the set, and the merge commit gives the exact time (as D86 noted for M6)"
+}

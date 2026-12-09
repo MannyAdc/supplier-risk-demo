@@ -1,0 +1,14 @@
+{
+ "outside_many": {"question": "Which companies mention tariffs in fiscal 2019?", "filings": "full"},
+ "outside_two_years": {"question": "Which of Boeing's 10-Ks for fiscal 2019 and fiscal {YB} mention tariffs?", "filings": "full"},
+ "outside_mention_two_companies": {"question": "Which of the 10-Ks of Boeing and Apple for fiscal 2019 and fiscal {YB} mention tariffs?", "filings": "full"},
+ "many_two_years": {"question": "Which companies mention tariffs in fiscal {YA} and fiscal {YB}?", "filings": "full"},
+ "many_no_filing": {"question": "Which companies mention tariffs?", "filings": "empty"},
+ "many_absent_company": {"question": "Which companies among Apple and Boeing mention tariffs in fiscal 2026?", "filings": "full"},
+ "many_one_year": {"question": "Which companies mention tariffs in fiscal {YB}?", "filings": "full"},
+ "many_reversed_rows": {"question": "Which companies mention tariffs?", "filings": "reversed"},
+ "two_years_three_filings": {"question": "Which of Boeing's 10-Ks for fiscal {YA} and fiscal {YB} mention tariffs?", "filings": "extra_ba"},
+ "two_years_ok": {"question": "Which of Boeing's 10-Ks for fiscal {YA} and fiscal {YB} mention tariffs?", "filings": "full"},
+ "many_wording_one_company": {"question": "Which companies does Boeing name as competitors?", "filings": "full"},
+ "plain_year_not_held": {"question": "What was Boeing's revenue in fiscal 2019?", "filings": "full"}
+}

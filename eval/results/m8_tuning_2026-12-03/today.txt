@@ -1,0 +1,9 @@
+131 tuning questions. Each setting gets no more text than today's search.
+BM25 instead of Postgres keywords: 109 -> 106 of 131, wins 7, losses 10, p = 0.63, keep old (draft 86 -> 81 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)
+BM25, any year in the question: 109 -> 107 of 131, wins 8, losses 10, p = 0.81, keep old (draft 86 -> 81 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 19 of 20)
+BM25, vector weight 2: 109 -> 108 of 131, wins 6, losses 7, p = 1, keep old (draft 86 -> 83 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)
+BM25, keyword weight 2: 109 -> 103 of 131, wins 9, losses 15, p = 0.31, keep old (draft 86 -> 78 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)
+BM25, vectors only: 109 -> 105 of 131, wins 6, losses 10, p = 0.45, keep old (draft 86 -> 80 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)
+BM25, keywords only: 109 -> 79 of 131, wins 7, losses 37, p = 5.3e-06, keep old (draft 86 -> 57 of 98; m5 4 -> 3 of 7; m6 2 -> 2 of 6; m8 17 -> 17 of 20)
+BM25, 20 candidates from each list: 109 -> 108 of 131, wins 8, losses 9, p = 1, keep old (draft 86 -> 83 of 98; m5 4 -> 4 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)
+BM25, 200 candidates from each list: 109 -> 110 of 131, wins 8, losses 7, p = 1, keep old (draft 86 -> 84 of 98; m5 4 -> 5 of 7; m6 2 -> 3 of 6; m8 17 -> 18 of 20)

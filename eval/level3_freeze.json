@@ -1,0 +1,611 @@
+{
+  "task": "T019",
+  "frozen_on": "2026-11-25",
+  "commit": "1003b2f008fb182dc3683afef38e248941f29780",
+  "note": "Level 3 code is unchanged from d6d7a05, the commit of the T018 development run. SHA-256 per file, with line endings set to LF. See docs/DECISIONS.md D28. T020 changed scripts/run_answers.py (the --test-set flag and the log name) and recorded its new hash. The Level 3 path is unchanged (D29). The Bedrock read timeout in src/procrisk/embed.py went from 30 to 120 seconds, with a new hash. No prompt or answer logic changed (D31). M5 task S2 split src/procrisk/agent/router.py into the keyword router and build_route, with a new hash. Every one of the 198 questions keeps the same route (D59). M5 task S4 wired the AI router in as an option, with new hashes for scripts/run_answers.py, budget.py, graph.py and wiring.py. The keyword router stays the default, and no prompt, cap or answer logic of the keyword path changed (D61). M5 task S7a gave scripts/run_answers.py the --m5-set flag and log names that say the set and the router, with a new hash. No Level 3 logic changed (D65).",
+  "models": {
+    "ANSWER_MODEL": "deepseek.v3.2",
+    "EMBED_MODEL": "amazon.titan-embed-text-v2:0"
+  },
+  "files": {
+    "config/companies.json": "fd9a6b9e0080ae2c535dd6ba29d37352fdcf41d1b20c331eb1bca6124a191417",
+    "config/prices.json": "a27c4c28624d21adac091f799b8cae47f67529785cca83315c41753de8fb9c27",
+    "scripts/run_answers.py": "445d2db168e0e9b6b2d2a1b439fe7a208b5d65d219dde6a9b96e59b0e5ed4b95",
+    "src/procrisk/agent/__init__.py": "0637073db34813071cab1e0f5a37ffbd44e1b8d86b3f826a9d2ac9bbdce8d963",
+    "src/procrisk/agent/assemble.py": "d96e2258296e6791e0baae0374554cffa8c16792b5389ee800cba44355485fc3",
+    "src/procrisk/agent/budget.py": "e75368b82417e31c8197fd141f47cec847e2f3a347a30e56a0245dd2fc43ffae",
+    "src/procrisk/agent/graph.py": "114e92bf66e24bbec712518ec908b9c23a9bf850275effe5acc503e8644baff8",
+    "src/procrisk/agent/nodes.py": "4de212599f984e85c174d371b531017e5e465fca56ddc8fde88ae4a8c775cc02",
+    "src/procrisk/agent/router.py": "a38b80ff573b3a95ce32cf2f6bff92727c9b92c84014c524b5b82ecadb625555",
+    "src/procrisk/agent/wiring.py": "11d8eb4b528cd33f4a7c6e14324ce4d691f87b1fad8af36f23737f5227764ad1",
+    "src/procrisk/answer.py": "6c151a201057ecabf2f3361872627c92712910f1a2b86f58f53a5c3ad4af2781",
+    "src/procrisk/config.py": "c01b2eaac54a36d85e1b2bf9a073fca6044b6e7e3fb3551aa4815457c9471351",
+    "src/procrisk/embed.py": "1000acb0a3be20ff22da399128124e7f4d7f4f2a507364f939431557f4cd401f",
+    "src/procrisk/htmltext.py": "511583670a203791d0bd4a3d14930f87cb5047e91e8d1b098c59f94ca2c723ec",
+    "src/procrisk/quotecheck.py": "d39f70a5d0d354adb6f94b5b64fe8ed8e207015e90a005598f4f78664e8e1944",
+    "src/procrisk/retrieve.py": "de7f76111d4c23c7bd92971d7c31dd4e7f4915464084ba565f7363cfdda7f0ef"
+  },
+  "m5": {
+    "task": "S7",
+    "frozen_on": "2026-12-01",
+    "commit": "9f87e7716baba9dd11fc5d670b4af42c1698070c",
+    "note": "The AI router is frozen for its test run on the sealed natural-wording set. The commit is main after PR #123. The other Level 3 files keep the hashes above, which already include the M5 changes (D59, D61). router_prompt_sha256 is the SHA-256 of ai_router.SYSTEM as UTF-8. See docs/DECISIONS.md D63. After the M5 runs (S11, PR #136 review), one comment in agent/graph.py and one docstring in agent/wiring.py stopped calling the keyword router the default. Their hashes above changed. No code, prompt or answer logic changed (D71).",
+    "models": {
+      "ANSWER_MODEL": "deepseek.v3.2"
+    },
+    "router_prompt_sha256": "b0034e3b900337c3370de277f05c93492b64e0b595b816165bd9d089dd911b24",
+    "files": {
+      "src/procrisk/agent/ai_router.py": "aaf3902636034d75106d76d083f146ec597b3bb7293c4f03604081a1dfbc12c8"
+    }
+  },
+  "m6": {
+    "task": "T10",
+    "frozen_on": "2026-12-03",
+    "commit": "9f9a44617c81ea125536cd882a06b64d51dd7c38",
+    "note": "Level 4 and every tool that decides an M6 result are frozen for the runs on the M6 set. The commit is main after PR #154: Level 4's files, the measured path of the baselines on the M6 set (run_answers_m6.py, testset.py) and the tools that score and compare (measurement-rules.md section 1) are as there. The SC-003 baselines and the checks the owner runs (check_m6_set.py, wording_overlap.py, tests/test_m6_wording_overlap.py, tests/test_answer.py) are hashed as in PR #155. The M2 and M5 sections are not rewritten, so Level 3 stays as frozen for the baseline. router_prompt_sha256 is the SHA-256 of router4.SYSTEM as UTF-8. sc005_m6.py also reads the git-ignored data/processed/chunks.jsonl, SHA-256 3ffd1e8da4ccb1356cf052338491e52d8946c517fd4d6b86676ce239f7aabea5 (raw bytes). See docs/DECISIONS.md D85.",
+    "models": {
+      "ANSWER_MODEL": "deepseek.v3.2",
+      "EMBED_MODEL": "amazon.titan-embed-text-v2:0"
+    },
+    "router_prompt_sha256": "5e4cdd0841a54527c6acd82340205bbf50f9e8a6aee727ecae1fd2f00aea73de",
+    "files": {
+      "eval/runs/20261125_2316_level3_deepseek.v3.2_test.jsonl": "15f06326bf61feff20fd865d20084e12ad8ef2fc92f926fcf3dfa7f0db965deb",
+      "eval/runs/20261201_2208_level3_deepseek.v3.2_ai_m5.grades.json": "85a01ad3c6200c4f98f665af104578db84cf4e69c5eb76eb9e30012332a3b409",
+      "eval/runs/20261201_2208_level3_deepseek.v3.2_ai_m5.jsonl": "c22f1f99bedf0e09d9cb4398a66a4d18d9af0501b4ccd2cceb5f50ea805a60e8",
+      "scripts/check_m6_set.py": "de2cbea35acfb6016b8c86763d79438b080b982e96e947b77d80bc041e8ac4d3",
+      "scripts/compare_m5_runs.py": "61cec393f4ebbdbcc0ea0b75ec46a5fd563d7db7f3c6cd94862d21df0964d34c",
+      "scripts/compare_m6_runs.py": "670a92645e35b230055a674fea1b2d6e2b4c3c132d8352694b52f105be4da506",
+      "scripts/eval_retrieval.py": "76a0660b86844650fb03ed012112f70962d3c4b56b4a8bca64043df478bf9450",
+      "scripts/grade_choices.py": "8aa2b9dd748bab23bffea38a0e6fbd59b751e7ca421b823c8376a433d3d2cac4",
+      "scripts/harm_check_m6.py": "650df5b46aa8dc24a51de49ea4d6ac9d7772f989ba8cef6622f7e04fbe62dadb",
+      "scripts/run_answers_m6.py": "847196521d0c7f1e2203f04016aa1cd0cc25a37a21f7772cb5085765c2b294c6",
+      "scripts/run_level4.py": "ff1e1e4f7e528702fdd207f1c6481755abb4aa3034a182fc881886d0da59bbda",
+      "scripts/sc005_m6.py": "4da59130bb25b7a891b7a3b1ffff725c1c8e12c7223f5b1fe199830c24e626d2",
+      "scripts/score_answers.py": "ad47a765a1ee294e25471655166a9893d03b93b6a29986d0731fdf059522e3e3",
+      "src/procrisk/agent/assemble4.py": "a4fe5f8968af6ad1b44541e36ba9f6e77a690693b9ca6eefb459eacedabab097",
+      "src/procrisk/agent/graph4.py": "a968388fe0565a787af3fcc6718add23724ae1ddd9f44cfc48a834f41490618c",
+      "src/procrisk/agent/router4.py": "08501376d5696daaa63d00838f02a4c6ee350514565df6f56e8c5dee61ef2375",
+      "src/procrisk/agent/wiring4.py": "4f60e8e2534f26a3567aa124012c1e7ddec9d0dac071e0d1f494eabf2b1abdf5",
+      "src/procrisk/choice_grader.py": "5c36caaeb1685a908f7133eba2509e3a0d5f5f34033fbed28d59cc2765d90f40",
+      "src/procrisk/evaluate.py": "d23009de54bbf3c926ba5a1e34e8d4bfaeb6e7834c958e347c410bf9a8fd874e",
+      "src/procrisk/route_scoring.py": "421f9e5ea5bfd8e0ceeb3d34e67d7415aa9a79060df9465d82505fb086f02629",
+      "src/procrisk/termsearch.py": "81df727c884d5ba9764295ad131c776deb3fed3937eda36047a8160d17438e2b",
+      "src/procrisk/testset.py": "ce5062a4f3b3c92d152fb84f04118274e12c5dfa82e12c70d8ade241fd9c7ef6",
+      "src/procrisk/wording_overlap.py": "3b70a72267847a46c8bae48e814660508d14a1a1e8b2576475f9767c700054ff",
+      "tests/test_answer.py": "90e472c781ec11f3c658d55a03565996bb905a700f956d501999d9c5f154757a",
+      "tests/test_m6_wording_overlap.py": "fbef3f410fe10e976def4d467415d54433cce97e2b6515fa917c3a27713c04c8"
+    }
+  },
+  "m7": {
+    "plan": "specs/006-judge-fix/plan.md",
+    "note": "M7 changes frozen files only through these entries. Each changed file has a chain of steps: the first 'from' is its frozen hash, each later 'from' is the previous 'to', the last 'to' is its current hash, and each step names its M7 task and reason (tests/freeze_records.py). M8 step 6 uses the same chains, and its steps say so. The m2, m5 and m6 sections are not rewritten.",
+    "changed": {
+      "scripts/score_answers.py": [
+        {
+          "from": "ad47a765a1ee294e25471655166a9893d03b93b6a29986d0731fdf059522e3e3",
+          "to": "04badb902bdca4234817e4e392f8b56932eaa1e80418a24a0338c2d379ebeb9e",
+          "task": "1",
+          "reason": "The unit rule: a key for a question that says millions or billions of dollars is compared in full units, as answer.SYSTEM asks, and a key already in full units under such a question stops the scorer (D90, D91). No question of the M2, M5 or draft sets meets the rule."
+        },
+        {
+          "from": "04badb902bdca4234817e4e392f8b56932eaa1e80418a24a0338c2d379ebeb9e",
+          "to": "a35cdfe582b2e1c44dd2234caf838e7872b1007d964ffbc39a74dd2ef3696143",
+          "task": "2",
+          "reason": "PASSING and quotes_found count the m7 status across_page_header as found, and quote_counts reports it apart (D92). No earlier log holds that status, so earlier scores do not change."
+        },
+        {
+          "from": "a35cdfe582b2e1c44dd2234caf838e7872b1007d964ffbc39a74dd2ef3696143",
+          "to": "5596e021d2b060678b4c986fd2f51c54d1aea48f26ee6a22528c758cb6691c03",
+          "task": "6",
+          "reason": "Adds --m7-set, and the M7 set reads choice answers through the grader as the M5 and M6 sets do (D66). No earlier set or score changes."
+        },
+        {
+          "from": "5596e021d2b060678b4c986fd2f51c54d1aea48f26ee6a22528c758cb6691c03",
+          "to": "9fbc1ced8a24655cff0584bf5e5034de423a23b76dc469eb75da9ab7012c82ce",
+          "task": "M9",
+          "reason": "M9 adds set_f1, shown next to exact scoring (specs/014-judge-year-check). correct() is unchanged, so no recorded result changes."
+        }
+      ],
+      "src/procrisk/quotecheck.py": [
+        {
+          "from": "d39f70a5d0d354adb6f94b5b64fe8ed8e207015e90a005598f4f78664e8e1944",
+          "to": "14b6c79944c844ee30540785a7a7f48db73ed7874c05c20542bfb19936422e3b",
+          "task": "2",
+          "reason": "Adds check_quote_m7, strip_page_headers and extend_short for Level 4's m7 judge (D92). check_quote does not change. The new status across_page_header counts as found, and only check_quote_m7 gives it."
+        },
+        {
+          "from": "14b6c79944c844ee30540785a7a7f48db73ed7874c05c20542bfb19936422e3b",
+          "to": "f132f1d19d4254062dd428ffd71c9bde74e3261d753230663991c722ab50250e",
+          "task": "2",
+          "reason": "Removes extend_short, which let a one-word quote count, and joins text across a page header only when the sentence goes on (D100, the audit of 3 Dec 2026). check_quote does not change."
+        },
+        {
+          "from": "f132f1d19d4254062dd428ffd71c9bde74e3261d753230663991c722ab50250e",
+          "to": "83273dabadb44196dff1cc6872a7fe2f94ea13e6d188a1026f54d92227ecdc41",
+          "task": "M8 whole-project check",
+          "reason": "A quote that cuts a number at a comma or a point is not found (whole-project check, 5 Dec 2026). None of 2,119 saved quotes changes."
+        },
+        {
+          "from": "83273dabadb44196dff1cc6872a7fe2f94ea13e6d188a1026f54d92227ecdc41",
+          "to": "1962e4c188445f3e2ac5f2d687b50bbb5a5683d7c288514716be752eec656a66",
+          "task": "M8 whole-project check",
+          "reason": "A quote with fewer than 12 letters and digits, such as a line of underscores or dots, is too short (whole-project check, 6 Dec 2026). too_short_reason gives the reason in words, for check_quote and the Level 3 and 4 log alike. None of the 1,197 distinct quotes in the tracked run logs and results changes."
+        },
+        {
+          "from": "1962e4c188445f3e2ac5f2d687b50bbb5a5683d7c288514716be752eec656a66",
+          "to": "e1e081a86ec2dbbdc05fed3ae35912c92d9def84a0c596d6299506bc7b1e8217",
+          "task": "8",
+          "reason": "Only a comment changed: QuoteResult.status also lists across_page_header, from check_quote_m7 only (specs/010-quote-label-page-header). No check changes."
+        }
+      ],
+      "src/procrisk/agent/nodes.py": [
+        {
+          "from": "4de212599f984e85c174d371b531017e5e465fca56ddc8fde88ae4a8c775cc02",
+          "to": "5567f77ffe858f2e5cb03711fa65030c28c66180de20dc8f4cbdbf2144477d78",
+          "task": "2",
+          "reason": "judge_filing takes optional check and extend parameters (D92). Their defaults are the old rules, so Level 3's judge is unchanged (tests/test_quote_check_m7_graphs.py checks its trace). An accepted extension logs extended_from, a failed one logs the model's words and checked_quote."
+        },
+        {
+          "from": "5567f77ffe858f2e5cb03711fa65030c28c66180de20dc8f4cbdbf2144477d78",
+          "to": "75be361e40470ed71371515b2c280be0dddb45140d11cf26cc58a42f45b01e04",
+          "task": "2",
+          "reason": "judge_filing loses its extend parameter, because extend_short is gone (D100). Its default check, and so Level 3, does not change."
+        },
+        {
+          "from": "75be361e40470ed71371515b2c280be0dddb45140d11cf26cc58a42f45b01e04",
+          "to": "3f79a580e7c28642df035d52cbd1955ff323f88bcef6260ab162ab3e4009d581",
+          "task": "M8 whole-project check",
+          "reason": "The log takes its too-short reason from quotecheck.too_short_reason, so it names the new case (under 12 letters and digits) and measures the same text as the check (whole-project check, 6 Dec 2026). Only the log text changes, never a verdict."
+        }
+      ],
+      "src/procrisk/agent/assemble.py": [
+        {
+          "from": "d96e2258296e6791e0baae0374554cffa8c16792b5389ee800cba44355485fc3",
+          "to": "13f5e0a7287110136d801535be6bea552e5b8b6eb5a76daf308f4b876e5d5d74",
+          "task": "2",
+          "reason": "_recheck, two_years and many take an optional check parameter, default check_quote (D92). _recheck tests result.found, which is the same set of statuses as the removed PASSING constant for the old check."
+        },
+        {
+          "from": "13f5e0a7287110136d801535be6bea552e5b8b6eb5a76daf308f4b876e5d5d74",
+          "to": "5db4ce90fba4ba7d1ad0a4e62624f0650ac00baee87bb207a78d3195c6b2a161",
+          "task": "M8 whole-project check",
+          "reason": "no_filing says which companies have no filing for the year of the question."
+        }
+      ],
+      "src/procrisk/agent/assemble4.py": [
+        {
+          "from": "a4fe5f8968af6ad1b44541e36ba9f6e77a690693b9ca6eefb459eacedabab097",
+          "to": "229d5fd261d77f33593385b99609d8c57d5c45f47e859629573b354da2df3b71",
+          "task": "2",
+          "reason": "many_two_years passes an optional check parameter, default check_quote, to _recheck (D92)."
+        }
+      ],
+      "src/procrisk/agent/graph4.py": [
+        {
+          "from": "a968388fe0565a787af3fcc6718add23724ae1ddd9f44cfc48a834f41490618c",
+          "to": "6c8fb5f2d4d972942577c3c3cce46a609d9ff7ebdeb5cdafe6ba5edd9ac23b6f",
+          "task": "2",
+          "reason": "Level4Deps gets a judge field, default m6, and quote_rules picks the quote check for it (D92). With m6, Level 4 runs as M6 froze it."
+        },
+        {
+          "from": "6c8fb5f2d4d972942577c3c3cce46a609d9ff7ebdeb5cdafe6ba5edd9ac23b6f",
+          "to": "7f6dea4f0cc4907ce8785f290b69afc89805c3af8a376a2a7c53993b4be3be4d",
+          "task": "3",
+          "reason": "JUDGE_NOTE, judge_question and judge_of: with m7 the per-filing judge gets the question plus the note the D89 probe sent, and the route step records the judge, also when the router call fails (D93). With m6 the judge's question is unchanged."
+        },
+        {
+          "from": "7f6dea4f0cc4907ce8785f290b69afc89805c3af8a376a2a7c53993b4be3be4d",
+          "to": "03d39bbc67ecf3e5f93fd6d80e721ae3d5f64eebfd74f6cc536e722aac7a9266",
+          "task": "2",
+          "reason": "quote_rules returns only the quote check, because extend_short is gone (D100). With judge m6, Level 4 runs as M6 froze it."
+        },
+        {
+          "from": "03d39bbc67ecf3e5f93fd6d80e721ae3d5f64eebfd74f6cc536e722aac7a9266",
+          "to": "bc6e83b15bccb2f4edc427befc28a0e207ab806d7842fba9f953beb861427220",
+          "task": "M8 step 6",
+          "reason": "Only a comment or docstring changed: the setting m6 is M6's judge and quote check. Its Level 2 path sends more text since M8 (D110)."
+        },
+        {
+          "from": "bc6e83b15bccb2f4edc427befc28a0e207ab806d7842fba9f953beb861427220",
+          "to": "53e0e509548a826b445966b1731f2e661cbaefb02e60282c66acbc9883792774",
+          "task": "M8 whole-project check",
+          "reason": "The answer of a which-companies question adds that, and the router's note."
+        },
+        {
+          "from": "53e0e509548a826b445966b1731f2e661cbaefb02e60282c66acbc9883792774",
+          "to": "2530f375e4e799ffa35a5953fd244e3ce72a4485a9e58a14575d6c9db75dc343",
+          "task": "8",
+          "reason": "M7 passed, so Level4Deps.judge defaults to m7 (D128, specs/009-m7-judge-default). m6 stays selectable by name. No prompt, quote check or limit changed."
+        },
+        {
+          "from": "2530f375e4e799ffa35a5953fd244e3ce72a4485a9e58a14575d6c9db75dc343",
+          "to": "6e21dcefe76fe7cd1684858267b3872a16e0fd0aacc2a9e2c353d0090f8c78f5",
+          "task": "M9",
+          "reason": "M9 adds the judge m9 (JUDGE_NOTE_M9, specs/014-judge-year-check). m6, m7 and the default m7 are unchanged, so no recorded result changes."
+        }
+      ],
+      "src/procrisk/agent/wiring.py": [
+        {
+          "from": "11d8eb4b528cd33f4a7c6e14324ce4d691f87b1fad8af36f23737f5227764ad1",
+          "to": "a9963022c8d2c82d452a539f7c982e3c3aeaf5f9ab5f977789c8ea7023798fe6",
+          "task": "M8 step 6",
+          "reason": "The Level 2 path of Levels 3 and 4 sends up to 24,000 characters of text for a question about exactly one company, as the final test chose (D110). Every other question is searched as before. Each log line names that amount."
+        },
+        {
+          "from": "a9963022c8d2c82d452a539f7c982e3c3aeaf5f9ab5f977789c8ea7023798fe6",
+          "to": "bb25646973e6eded618737f955625da1e1b483eeafa11dfcd93697e4e2d016de",
+          "task": "M8 whole-project check",
+          "reason": "An empty search for one company without a filing for its year says so (whole-project check, 5 Dec 2026)."
+        },
+        {
+          "from": "bb25646973e6eded618737f955625da1e1b483eeafa11dfcd93697e4e2d016de",
+          "to": "a64af223eda55f3c65ed0da1cec721ec2f9908bf743e2904871265a0ac1b7d8b",
+          "task": "bug hunt",
+          "reason": "make_level2_answer and build_deps take quote_checker: the API passes the bounded check of Levels 0 to 2, and with None every quote is checked as before, so evaluation runs and recorded results do not change (specs/011-api-guards-every-level)."
+        }
+      ],
+      "src/procrisk/agent/wiring4.py": [
+        {
+          "from": "4f60e8e2534f26a3567aa124012c1e7ddec9d0dac071e0d1f494eabf2b1abdf5",
+          "to": "5df6bf7c04360a0c9a2057b9c1f1a361c2f94d9184822050ed7f3edfabdef44b",
+          "task": "3",
+          "reason": "level4_judge reads LEVEL4_JUDGE (default m6), build_deps4 takes judge (default m6), and level4_record and the failed record in run_questions4 log the judge (D93)."
+        },
+        {
+          "from": "5df6bf7c04360a0c9a2057b9c1f1a361c2f94d9184822050ed7f3edfabdef44b",
+          "to": "28dda889472e80b7f599c479e2166ddc0d8b9b96ec92c79f3516bd2dd1e9f584",
+          "task": "M8 step 6",
+          "reason": "Only a comment or docstring changed: the setting m6 is M6's judge and quote check. Its Level 2 path sends more text since M8 (D110)."
+        },
+        {
+          "from": "28dda889472e80b7f599c479e2166ddc0d8b9b96ec92c79f3516bd2dd1e9f584",
+          "to": "38c543fe227b66294c8cc929e381d9c867ecd174417f378a603454513688fb65",
+          "task": "8",
+          "reason": "M7 passed, so level4_judge reads an empty or missing LEVEL4_JUDGE as m7, and build_deps4's judge defaults to m7 (D128, specs/009-m7-judge-default). m6 stays selectable by name. No prompt, quote check or limit changed."
+        },
+        {
+          "from": "38c543fe227b66294c8cc929e381d9c867ecd174417f378a603454513688fb65",
+          "to": "4b3fbba39c4c21c32ca1cc91b11edbb43272fb7894a79b30e5bfa795eaf9a417",
+          "task": "bug hunt",
+          "reason": "build_deps4 passes quote_checker to the Level 2 path, as wiring.build_deps does. With None nothing changes (specs/011-api-guards-every-level)."
+        },
+        {
+          "from": "4b3fbba39c4c21c32ca1cc91b11edbb43272fb7894a79b30e5bfa795eaf9a417",
+          "to": "d91a60d26bb1771f5d9d1ffc169686112f571ec75465ccabbc4603383d7497e1",
+          "task": "M9",
+          "reason": "M9: only the docstring of level4_judge names m9 (specs/014-judge-year-check). No behaviour changes."
+        }
+      ],
+      "scripts/run_level4.py": [
+        {
+          "from": "ff1e1e4f7e528702fdd207f1c6481755abb4aa3034a182fc881886d0da59bbda",
+          "to": "b52b49955e0a1d96c9ccd04468ee8edec46bd1c9495e78afc19bdce7c1c2c8e6",
+          "task": "3",
+          "reason": "Reads LEVEL4_JUDGE through wiring4.level4_judge, prints it and passes it to build_deps4 (D93). Without the setting the run is M6's Level 4."
+        },
+        {
+          "from": "b52b49955e0a1d96c9ccd04468ee8edec46bd1c9495e78afc19bdce7c1c2c8e6",
+          "to": "277063e3f29549dea5dc1a4c2b2e8a882201c1ab7b9005ef02cc6011fcce39d9",
+          "task": "M8 step 6",
+          "reason": "The dry run uses the same text as the product: up to 24,000 characters for a question about exactly one company (D110). Every other question is searched as before."
+        },
+        {
+          "from": "277063e3f29549dea5dc1a4c2b2e8a882201c1ab7b9005ef02cc6011fcce39d9",
+          "to": "688e60de446d0e5b7c03b6f0b833378dc0accd976d0152c34b68375bbb9f6523",
+          "task": "8",
+          "reason": "Only the docstring and a comment changed: without LEVEL4_JUDGE the run uses m7 since M7 passed (D128, specs/009-m7-judge-default)."
+        }
+      ],
+      "src/procrisk/testset.py": [
+        {
+          "from": "ce5062a4f3b3c92d152fb84f04118274e12c5dfa82e12c70d8ade241fd9c7ef6",
+          "to": "fed46b809afa87cc2d0c1598f772f7bbe4450d5259a8c606b5dd0d711f0a5836",
+          "task": "4",
+          "reason": "Knows the M7 set: its seal record, log suffix, flag and folder, which load_question_file refuses (D95). The other sets load as before."
+        }
+      ],
+      "src/procrisk/wording_overlap.py": [
+        {
+          "from": "3b70a72267847a46c8bae48e814660508d14a1a1e8b2576475f9767c700054ff",
+          "to": "64c32b24fe98486eb33e5e17b911362333484075d77fc730ce630d1145b29eba",
+          "task": "4",
+          "reason": "m7_sources: M6's sources plus the M6 set and the M7 plan folder, leaving out the M7 sealed folder (D95). m6_sources calls the same helper with M6's own settings, and the M6 tests pass unchanged."
+        }
+      ],
+      "tests/test_answer.py": [
+        {
+          "from": "90e472c781ec11f3c658d55a03565996bb905a700f956d501999d9c5f154757a",
+          "to": "e4212e383de3a372526e44226831cd62eb53b6fabf65c64b9c7343c6c791f901",
+          "task": "4",
+          "reason": "The prompt-leak check also reads graph4.JUDGE_NOTE, M7's one new prompt text, so the owner's check at the M7 freeze covers it (D95, PR #166 review)."
+        },
+        {
+          "from": "e4212e383de3a372526e44226831cd62eb53b6fabf65c64b9c7343c6c791f901",
+          "to": "c126d28ab096d4be4e143bf585650feb6a77a76fcc675eace8c8c89d541965a6",
+          "task": "M8 whole-project check",
+          "reason": "A test for answer.LEVEL0_NOTE. The leak check reads it, as it reads every prompt."
+        }
+      ],
+      "scripts/run_answers.py": [
+        {
+          "from": "445d2db168e0e9b6b2d2a1b439fe7a208b5d65d219dde6a9b96e59b0e5ed4b95",
+          "to": "3026333e119e72df6c75b703d1f2a5288c185d5d03e0c5dd11b7f2a6dcea779c",
+          "task": "M8 step 6",
+          "reason": "Level 2 and the Level 3 dry run use the same text as the product: up to 24,000 characters for a question about exactly one company (D110). Every other question is searched as before. Each log line names that amount."
+        }
+      ],
+      "scripts/run_answers_m6.py": [
+        {
+          "from": "847196521d0c7f1e2203f04016aa1cd0cc25a37a21f7772cb5085765c2b294c6",
+          "to": "a76bb52a839a9af302872595d1c8d933a229d5f64e36de136866cb40343f0a24",
+          "task": "M8 step 6",
+          "reason": "Only the docstring changed: run_answers.py sends more text for a question about exactly one company (D110)."
+        }
+      ],
+      "src/procrisk/agent/router4.py": [
+        {
+          "from": "08501376d5696daaa63d00838f02a4c6ee350514565df6f56e8c5dee61ef2375",
+          "to": "fbb1dfdddd02c074ed1243bc81df03445e6aa34e51ac6d4315e882d00430c47e",
+          "task": "M8 step 6",
+          "reason": "Only the docstring changed: it said that Level 3 stays as M5 froze it. Its Level 2 path sends more text since M8 (D110)."
+        },
+        {
+          "from": "fbb1dfdddd02c074ed1243bc81df03445e6aa34e51ac6d4315e882d00430c47e",
+          "to": "31f58e2502002044e2098d9a313dab7562fee98b076f8362c541d1dfb1ee6b1e",
+          "task": "M8 whole-project check",
+          "reason": "The same as ai_router.py. A list of years in the text now fits the model's reply."
+        }
+      ],
+      "src/procrisk/agent/graph.py": [
+        {
+          "from": "114e92bf66e24bbec712518ec908b9c23a9bf850275effe5acc503e8644baff8",
+          "to": "e3dedf6631cc5f9cdd62743cdf9a0a24e6ab8890d5a34ab70545330d5e2f4dce",
+          "task": "M8 whole-project check",
+          "reason": "The answer of a which-companies question adds that, and the router's note."
+        }
+      ],
+      "src/procrisk/agent/router.py": [
+        {
+          "from": "a38b80ff573b3a95ce32cf2f6bff92727c9b92c84014c524b5b82ecadb625555",
+          "to": "4e7fd47f1dd6c957065d7a966f8e75cd6025dc843eb953cb9e269603e6b4eab5",
+          "task": "M8 whole-project check",
+          "reason": "The reason names the companies that have no filing for the year of a question about all companies. Refusal years come from asked_years (right after the word fiscal), and why_no_filing writes the refusal for a company without a filing for its year."
+        }
+      ],
+      "src/procrisk/retrieve.py": [
+        {
+          "from": "de7f76111d4c23c7bd92971d7c31dd4e7f4915464084ba565f7363cfdda7f0ef",
+          "to": "d37bd5487e68882822d55081cb82ac6b8a8f2f36a7544273faf180a03d0308b5",
+          "task": "M8 whole-project check",
+          "reason": "Reads every year of a list, most tickers and 'JP Morgan'. A search inside one filing uses no other filter, and a company that is the topic stays in its words. A question about one company without a filing for its year gets a helpful refusal (whole-project check, 5 Dec 2026). The filters of 316 older questions are the same except two (N-T-05, N-T-07)."
+        },
+        {
+          "from": "d37bd5487e68882822d55081cb82ac6b8a8f2f36a7544273faf180a03d0308b5",
+          "to": "47e6eb325134f6e3032f6b6bfc2bef3a8d71d398bf409b596a0233f8e995ed14",
+          "task": "M8 whole-project check",
+          "reason": "Level 2 searches with search_filters: when a plural subject such as 'companies' asks about one named company only as the topic ('Which companies mention Apple?'), that company is no longer a filter, so every company's reports are searched, unless the question names the company before the plural. It follows the idea of the AI router's drop_topic (whole-project check, 6 Dec 2026). The Level 2 filters of all 314 saved questions (draft, M2 test, M5, M6, open M8) and of the 52 hidden M8 questions stay the same, with the live company list."
+        },
+        {
+          "from": "47e6eb325134f6e3032f6b6bfc2bef3a8d71d398bf409b596a0233f8e995ed14",
+          "to": "3d211995a9cf25ac9586ce1b4054f766d01430d10c6eaf5a79451b11f312774d",
+          "task": "M8 whole-project check, word list",
+          "reason": "The keyword search no longer leaves out 11 words, most of them from the draft questions' wording. The other 40 stay: the 51-word list found clearly more than Postgres's own list in one test and about the same in another (D117, D118), and outside the draft questions the totals without the 11 stayed within 1 pair (D119)."
+        }
+      ],
+      "src/procrisk/agent/ai_router.py": [
+        {
+          "from": "aaf3902636034d75106d76d083f146ec597b3bb7293c4f03604081a1dfbc12c8",
+          "to": "99b143c793f0cff75c8b4489d7fe5856fda5b320da128e43e6a1321f6a6d275e",
+          "task": "M8 whole-project check",
+          "reason": "A company that is only the topic no longer narrows a which-companies search, and a year that no filing covers is said in the answer. The word fiscal still decides what is refused."
+        }
+      ],
+      "src/procrisk/route_scoring.py": [
+        {
+          "from": "421f9e5ea5bfd8e0ceeb3d34e67d7415aa9a79060df9465d82505fb086f02629",
+          "to": "aa6d1c201e9c387a092f7e6b8c051694ec3f36ca4b5f714fa85e1b7fe82342c3",
+          "task": "M8 whole-project check",
+          "reason": "Reads the refusal years like the routers (asked_years)."
+        }
+      ],
+      "src/procrisk/termsearch.py": [
+        {
+          "from": "81df727c884d5ba9764295ad131c776deb3fed3937eda36047a8160d17438e2b",
+          "to": "bf96557e932e073322c99ba4033971d12a46ba05c89589fa73ed3882225fcd40",
+          "task": "M8 whole-project check",
+          "reason": "Only the docstring changed: retrieve.py changes only with a record."
+        }
+      ],
+      "src/procrisk/answer.py": [
+        {
+          "from": "6c151a201057ecabf2f3361872627c92712910f1a2b86f58f53a5c3ad4af2781",
+          "to": "f33d2a2f27518e2bcb3b00240d220f6d80953c43cffbe2acef1f005c45447c3e",
+          "task": "M8 whole-project check",
+          "reason": "Level 0 gets no excerpts, so its note now says that the rule about excerpts does not apply (whole-project check, 5 Dec 2026). No other prompt changes."
+        },
+        {
+          "from": "f33d2a2f27518e2bcb3b00240d220f6d80953c43cffbe2acef1f005c45447c3e",
+          "to": "c08118ffd10b3fec0754487902b79964eaad6beeeb8b3b84f5847309175b61e9",
+          "task": "M8 whole-project check, page fixes",
+          "reason": "The model's `refused` field is read in one place, and only a clear yes is a refusal (whole-project check, 5 Dec 2026). All 1,484 saved values are plain true or false, so no saved result changes."
+        }
+      ],
+      "scripts/grade_choices.py": [
+        {
+          "from": "8aa2b9dd748bab23bffea38a0e6fbd59b751e7ca421b823c8376a433d3d2cac4",
+          "to": "7af81f0b8cd2a83e76d0fe2b993b7e7f1f4169198374d685eeece0363f944b4c",
+          "task": "6",
+          "reason": "Adds --m7-set, so the M7 set's logs can be graded, and refuses a log of scripts/m7_runs.py (eval/runs/m7/) until every question has an answer, because a log is graded once. No earlier set or grade changes."
+        }
+      ],
+      "scripts/eval_retrieval.py": [
+        {
+          "from": "76a0660b86844650fb03ed012112f70962d3c4b56b4a8bca64043df478bf9450",
+          "to": "174d8f0797badc2b5e99e7fe014a012cc272a32aa4d33a603b5cd1b5800ed7a6",
+          "task": "6",
+          "reason": "Adds --m7-set, so the M7 set's question vectors can be made after the unseal (measurement rules, section 2). No earlier set or result changes."
+        }
+      ],
+      "scripts/harm_check_m6.py": [
+        {
+          "from": "650df5b46aa8dc24a51de49ea4d6ac9d7772f989ba8cef6622f7e04fbe62dadb",
+          "to": "14695e174bea3458b7c24835ba846453940db1e752ad8d43a434bd37a24b013e",
+          "task": "6",
+          "reason": "Adds --m7, M7's SC-B with its own baseline (Level 4 with the M6 judge) and its allowance from eval/results/m7_allowance.json, as measurement-rules.md section 3 asks. M6's use with --set and --new does not change."
+        }
+      ]
+    }
+  },
+  "m7_measure": {
+    "task": "6",
+    "frozen_on": "2026-12-06",
+    "plan": "specs/006-judge-fix/measurement-rules.md",
+    "note": "Recorded before the first run of section 2 of the rules, so before the unseal. A file changes only through a step in 'changed' (a chain as in the m7 section), and scripts/m7_runs.py stops a paid run when the database differs.",
+    "files": {
+      "scripts/m7_runs.py": "f5b6d38b2f01852f1b8e158baf4c033e99796f3b5aa927a7e741f3a0c2ace1be",
+      "scripts/run_level4.py": "277063e3f29549dea5dc1a4c2b2e8a882201c1ab7b9005ef02cc6011fcce39d9",
+      "scripts/run_answers.py": "3026333e119e72df6c75b703d1f2a5288c185d5d03e0c5dd11b7f2a6dcea779c",
+      "src/procrisk/agent/__init__.py": "0637073db34813071cab1e0f5a37ffbd44e1b8d86b3f826a9d2ac9bbdce8d963",
+      "src/procrisk/agent/ai_router.py": "99b143c793f0cff75c8b4489d7fe5856fda5b320da128e43e6a1321f6a6d275e",
+      "src/procrisk/agent/assemble.py": "5db4ce90fba4ba7d1ad0a4e62624f0650ac00baee87bb207a78d3195c6b2a161",
+      "src/procrisk/agent/assemble4.py": "229d5fd261d77f33593385b99609d8c57d5c45f47e859629573b354da2df3b71",
+      "src/procrisk/agent/budget.py": "e75368b82417e31c8197fd141f47cec847e2f3a347a30e56a0245dd2fc43ffae",
+      "src/procrisk/agent/graph.py": "e3dedf6631cc5f9cdd62743cdf9a0a24e6ab8890d5a34ab70545330d5e2f4dce",
+      "src/procrisk/agent/graph4.py": "53e0e509548a826b445966b1731f2e661cbaefb02e60282c66acbc9883792774",
+      "src/procrisk/agent/nodes.py": "3f79a580e7c28642df035d52cbd1955ff323f88bcef6260ab162ab3e4009d581",
+      "src/procrisk/agent/router.py": "4e7fd47f1dd6c957065d7a966f8e75cd6025dc843eb953cb9e269603e6b4eab5",
+      "src/procrisk/agent/router4.py": "31f58e2502002044e2098d9a313dab7562fee98b076f8362c541d1dfb1ee6b1e",
+      "src/procrisk/agent/wiring.py": "bb25646973e6eded618737f955625da1e1b483eeafa11dfcd93697e4e2d016de",
+      "src/procrisk/agent/wiring4.py": "28dda889472e80b7f599c479e2166ddc0d8b9b96ec92c79f3516bd2dd1e9f584",
+      "src/procrisk/quotecheck.py": "1962e4c188445f3e2ac5f2d687b50bbb5a5683d7c288514716be752eec656a66",
+      "src/procrisk/termsearch.py": "bf96557e932e073322c99ba4033971d12a46ba05c89589fa73ed3882225fcd40",
+      "src/procrisk/retrieve.py": "3d211995a9cf25ac9586ce1b4054f766d01430d10c6eaf5a79451b11f312774d",
+      "src/procrisk/search_text.py": "b24ab4d61ae8ca8c79311e6e6d6bf57e6106d0daabfa698faad2b86b61ab043d",
+      "src/procrisk/embed.py": "1000acb0a3be20ff22da399128124e7f4d7f4f2a507364f939431557f4cd401f",
+      "src/procrisk/config.py": "c01b2eaac54a36d85e1b2bf9a073fca6044b6e7e3fb3551aa4815457c9471351",
+      "src/procrisk/answer.py": "c08118ffd10b3fec0754487902b79964eaad6beeeb8b3b84f5847309175b61e9",
+      "src/procrisk/chunking.py": "40411676bf9c9017ed87b04e11aa79ae68b528c10ada967cff9844650c965f32",
+      "config/companies.json": "fd9a6b9e0080ae2c535dd6ba29d37352fdcf41d1b20c331eb1bca6124a191417",
+      "config/prices.json": "a27c4c28624d21adac091f799b8cae47f67529785cca83315c41753de8fb9c27",
+      "data/filing_list.json": "91d8d858419d12aa72f1457ba72e184f243ac4db7a977aa704da9992099cc671",
+      "scripts/score_answers.py": "5596e021d2b060678b4c986fd2f51c54d1aea48f26ee6a22528c758cb6691c03",
+      "scripts/grade_choices.py": "7af81f0b8cd2a83e76d0fe2b993b7e7f1f4169198374d685eeece0363f944b4c",
+      "scripts/compare_levels.py": "8acf3936c72f396f51dcedb8558fdcf6ca5ad050148c118ff27638c4a778fb6e",
+      "scripts/compare_m7_runs.py": "f0a8d36026a0a3df253414e1e70206bc6a3a7c9c88f75652a105b59d500fe6e1",
+      "scripts/harm_check_m6.py": "14695e174bea3458b7c24835ba846453940db1e752ad8d43a434bd37a24b013e",
+      "scripts/compare_m5_runs.py": "61cec393f4ebbdbcc0ea0b75ec46a5fd563d7db7f3c6cd94862d21df0964d34c",
+      "src/procrisk/testset.py": "fed46b809afa87cc2d0c1598f772f7bbe4450d5259a8c606b5dd0d711f0a5836",
+      "src/procrisk/route_scoring.py": "aa6d1c201e9c387a092f7e6b8c051694ec3f36ca4b5f714fa85e1b7fe82342c3",
+      "scripts/check_m7_set.py": "5155fdbfabb47d3317afb501548183fdffe9ffe2b0c5b8313dcf7e878ca1364e",
+      "scripts/eval_retrieval.py": "174d8f0797badc2b5e99e7fe014a012cc272a32aa4d33a603b5cd1b5800ed7a6",
+      "scripts/m8_answers.py": "f4cc42dc52cf87a0b297f8417eb253c35d41ce9132857bcb29dfe680ce57b3db",
+      "tests/test_answer.py": "c126d28ab096d4be4e143bf585650feb6a77a76fcc675eace8c8c89d541965a6",
+      "eval/runs/20261203_0629_level4_deepseek.v3.2_m6.jsonl": "cedc86faab37515ce3a1519d017e1ab81b795cd1568c6a46915dc54e50e61c49",
+      "eval/runs/20261203_0629_level4_deepseek.v3.2_m6.grades.json": "f92024b84e0acec3c402701f3e7014b1db3ea4bcf1587de3ec6bdff34db4d5db",
+      "eval/runs/20261201_2208_level3_deepseek.v3.2_ai_m5.jsonl": "c22f1f99bedf0e09d9cb4398a66a4d18d9af0501b4ccd2cceb5f50ea805a60e8",
+      "eval/runs/20261125_2316_level3_deepseek.v3.2_test.jsonl": "15f06326bf61feff20fd865d20084e12ad8ef2fc92f926fcf3dfa7f0db965deb",
+      "scripts/m7_freeze.py": "097e5f8069b372632f4c40765236046504dcaebaaf7d7d632a88b097e5b7f027",
+      "scripts/m8_hidden.py": "406a1ba7b2aeecfdf5c41bcb861e5949e6ac11e4d6a97a533898801b3e680038"
+    },
+    "level3_router_prompt": "b0034e3b900337c3370de277f05c93492b64e0b595b816165bd9d089dd911b24",
+    "level4_router_prompt": "5e4cdd0841a54527c6acd82340205bbf50f9e8a6aee727ecae1fd2f00aea73de",
+    "judge_note": "5317157ce2d1f30245ee957bd599f9ec1c78d567b493d058316585a173329e89",
+    "database": "a7f4c4f751a2d243ac642f2da4896e4d4f1cb4d69690ec64c9c01cef131669ee",
+    "changed": {
+      "src/procrisk/quotecheck.py": [
+        {
+          "from": "1962e4c188445f3e2ac5f2d687b50bbb5a5683d7c288514716be752eec656a66",
+          "to": "e1e081a86ec2dbbdc05fed3ae35912c92d9def84a0c596d6299506bc7b1e8217",
+          "task": "8",
+          "reason": "After M7's runs and its pass: only a comment changed, QuoteResult.status also lists across_page_header (specs/010-quote-label-page-header). No check changes, so no result changes."
+        }
+      ],
+      "src/procrisk/agent/graph4.py": [
+        {
+          "from": "53e0e509548a826b445966b1731f2e661cbaefb02e60282c66acbc9883792774",
+          "to": "2530f375e4e799ffa35a5953fd244e3ce72a4485a9e58a14575d6c9db75dc343",
+          "task": "8",
+          "reason": "After M7's runs and its pass: Level4Deps.judge defaults to m7 (D128, specs/009-m7-judge-default). Every run of M7 named its judge, so no result changes."
+        },
+        {
+          "from": "2530f375e4e799ffa35a5953fd244e3ce72a4485a9e58a14575d6c9db75dc343",
+          "to": "6e21dcefe76fe7cd1684858267b3872a16e0fd0aacc2a9e2c353d0090f8c78f5",
+          "task": "M9",
+          "reason": "M9 adds the judge m9 (JUDGE_NOTE_M9, specs/014-judge-year-check). m6, m7 and the default m7 are unchanged, so no recorded result changes."
+        }
+      ],
+      "src/procrisk/agent/wiring4.py": [
+        {
+          "from": "28dda889472e80b7f599c479e2166ddc0d8b9b96ec92c79f3516bd2dd1e9f584",
+          "to": "38c543fe227b66294c8cc929e381d9c867ecd174417f378a603454513688fb65",
+          "task": "8",
+          "reason": "After M7's runs and its pass: level4_judge and build_deps4 default to m7 (D128, specs/009-m7-judge-default). Every run of M7 named its judge, so no result changes."
+        },
+        {
+          "from": "38c543fe227b66294c8cc929e381d9c867ecd174417f378a603454513688fb65",
+          "to": "4b3fbba39c4c21c32ca1cc91b11edbb43272fb7894a79b30e5bfa795eaf9a417",
+          "task": "bug hunt",
+          "reason": "After M7: build_deps4 passes quote_checker to the Level 2 path. With None nothing changes, so no result changes (specs/011-api-guards-every-level)."
+        },
+        {
+          "from": "4b3fbba39c4c21c32ca1cc91b11edbb43272fb7894a79b30e5bfa795eaf9a417",
+          "to": "d91a60d26bb1771f5d9d1ffc169686112f571ec75465ccabbc4603383d7497e1",
+          "task": "M9",
+          "reason": "M9: only the docstring of level4_judge names m9 (specs/014-judge-year-check). No behaviour changes."
+        }
+      ],
+      "src/procrisk/agent/wiring.py": [
+        {
+          "from": "bb25646973e6eded618737f955625da1e1b483eeafa11dfcd93697e4e2d016de",
+          "to": "a64af223eda55f3c65ed0da1cec721ec2f9908bf743e2904871265a0ac1b7d8b",
+          "task": "bug hunt",
+          "reason": "After M7: make_level2_answer and build_deps take quote_checker. With None every quote is checked as before, so no result changes (specs/011-api-guards-every-level)."
+        }
+      ],
+      "scripts/run_level4.py": [
+        {
+          "from": "277063e3f29549dea5dc1a4c2b2e8a882201c1ab7b9005ef02cc6011fcce39d9",
+          "to": "688e60de446d0e5b7c03b6f0b833378dc0accd976d0152c34b68375bbb9f6523",
+          "task": "8",
+          "reason": "After M7's runs and its pass: only the docstring and a comment changed (D128, specs/009-m7-judge-default)."
+        }
+      ],
+      "scripts/m7_runs.py": [
+        {
+          "from": "f5b6d38b2f01852f1b8e158baf4c033e99796f3b5aa927a7e741f3a0c2ace1be",
+          "to": "83339d25792df93ed052d7ee25c48c58bae203b56b963ac653c62ac2d65f84a8",
+          "task": "M9",
+          "reason": "M9 adds the variant L4-m9 and --m9-judge (specs/014-judge-year-check). Without the flag the variants and logs are unchanged."
+        }
+      ],
+      "scripts/score_answers.py": [
+        {
+          "from": "5596e021d2b060678b4c986fd2f51c54d1aea48f26ee6a22528c758cb6691c03",
+          "to": "9fbc1ced8a24655cff0584bf5e5034de423a23b76dc469eb75da9ab7012c82ce",
+          "task": "M9",
+          "reason": "M9 adds set_f1, shown next to exact scoring (specs/014-judge-year-check). correct() is unchanged, so no recorded result changes."
+        }
+      ],
+      "scripts/compare_m7_runs.py": [
+        {
+          "from": "f0a8d36026a0a3df253414e1e70206bc6a3a7c9c88f75652a105b59d500fe6e1",
+          "to": "f88a91e7ebbf981a78329b3a13eb45bfcad3f043b0a524351094b5b4acbb2013",
+          "task": "M9",
+          "reason": "M9 adds the m9 command (specs/014-judge-year-check). The other commands are unchanged, so no recorded result changes."
+        },
+        {
+          "from": "f88a91e7ebbf981a78329b3a13eb45bfcad3f043b0a524351094b5b4acbb2013",
+          "to": "a03277ef7e1a041c0289081142caba916b297d05fafecae85eef35fb79a93a7e",
+          "task": "M9",
+          "reason": "M9's m9 report adds the number-question count and stops on the m7 set without --drop M7-L-01 (D124). The other commands are unchanged, so no recorded result changes."
+        },
+        {
+          "from": "a03277ef7e1a041c0289081142caba916b297d05fafecae85eef35fb79a93a7e",
+          "to": "775d37b8ce3e574ca811e842773a4a31cf7209b070ae952303d00b897a386388",
+          "task": "M9",
+          "reason": "M9 adds the score out of N to the m9 report (the owner's choice for the README, 8 Dec 2026). The other commands are unchanged, so no recorded result changes."
+        }
+      ]
+    }
+  }
+}

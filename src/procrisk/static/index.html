@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supplier Risk from Public Filings</title>
+<style>
+/* The story page (M4 task 6, FR-001, FR-002). Layout and colours follow the approved mockup
+   (specs/003-company-risk-profiles/mockup). System fonts only. No style= attributes: the
+   Content-Security-Policy allows this one style block by its hash (contracts/pages.md). */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --fg: #17202a; --muted: #5b6876; --line: #d5dce3; --accent: #2c5a85;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640; --accent: #7fb0dd; color-scheme: dark } }
+/* Text sizes are in rem: a share of the root size, 16 px on a laptop and 18 px on a phone (owner,
+   30 Nov 2026: easier reading). The smallest is 0.8rem, 14.4 px on a phone. */
+html { font-size: 16px; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; padding-block: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: center; }
+nav .brand { font-weight: 650; margin-right: auto; }
+nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a[aria-current="page"] { color: var(--fg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2 { text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.6rem, 4.4vw, 2.4rem); font-weight: 700; }
+h2 { font-size: 1.3rem; font-weight: 650; }
+p { margin: 0; }
+.lede { max-width: 64ch; font-size: 1.1rem; color: var(--muted); }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.stack { display: grid; gap: 18px; }
+.story { display: grid; gap: 28px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 6px; min-width: 0; }
+.fact .num { font-family: var(--font-num); font-size: 1.375rem; font-variant-numeric: tabular-nums; }
+.fact p { color: var(--muted); font-size: 0.875rem; }
+.diagram { overflow-x: auto; }
+.diagram svg { width: 100%; height: auto; display: block; }
+.diagram .wide { min-width: 560px; }
+.diagram .tall { display: none; }
+.diagram .tall { max-width: 420px; }
+.diagram .tall .t { font-size: 17px; }
+.diagram .tall .s { font-size: 15px; }
+.diagram .group { fill: none; stroke: var(--line); stroke-dasharray: 4 3; }
+.diagram .box { fill: var(--surface); stroke: var(--line); }
+.diagram .box-b { fill: var(--surface); stroke: var(--accent); stroke-width: 1.5; }
+.diagram .t { fill: var(--fg); font: 600 14px var(--font-body); }
+.diagram .s { fill: var(--muted); font: 12px var(--font-body); }
+.diagram .arrow { stroke: var(--accent); stroke-width: 2; fill: none; }
+.diagram .head { fill: var(--accent); }
+.who { max-width: 70ch; display: grid; gap: 8px; }
+.who p { color: var(--muted); }
+.limits { border-left: 3px solid var(--line); padding-left: 14px; color: var(--muted); font-size: 0.875rem; max-width: 70ch; }
+.disclaimer { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; font-size: 0.875rem; margin-bottom: 28px; max-width: 90ch; }
+.freshness { font-size: 0.875rem; color: var(--muted); margin: -16px 0 28px; max-width: 90ch; }
+.btn { display: inline-flex; background: var(--accent); color: var(--bg); border-radius: 6px; padding: 10px 16px; font: 600 1rem var(--font-body); text-decoration: none; width: fit-content; }
+/* Below 900 px the wide diagram's small text would be about 10 px, so the tall one is used
+   (PR #99 review). Its text is in drawing units: about 14 px on a 375 px phone, less on a
+   smaller one. */
+@media (max-width: 900px) {
+  .diagram .wide { display: none; }
+  .diagram .tall { display: block; }
+}
+/* Phones: a larger root size and the menu as three equal tabs under the site name. */
+@media (max-width: 760px) {
+  html { font-size: 18px; }
+  nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 6px; }
+  nav .brand { grid-column: 1 / -1; margin: 0 0 4px; }
+  nav a { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 4px; font-size: 0.85rem; line-height: 1.25; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Supplier Risk from Public Filings</span>
+    <a href="/" aria-current="page">The problem</a>
+    <a href="/companies">Compare companies</a>
+    <a href="/question">Ask a question</a>
+  </nav>
+  <aside class="disclaimer" role="note" aria-label="Disclaimer"><strong>A demonstration of AI tool development only.</strong> This demo shows how an AI tool that reads company filings is built. It is not an investment analysis and not a real service. Its content was written by AI models and can be wrong. It has had no outside professional review. It is not investment advice, not a credit rating and not a recommendation to buy, sell or hold any security. Do not use it for an investment, credit or procurement decision. Read the companies' own filings, and ask a qualified adviser.</aside>
+  <p class="freshness">Data as of: filings and figures pulled from the SEC on 24 and 25 Nov 2026, sector codes on 30 Nov 2026, profiles made on 29 Nov 2026 and checked on 29 and 30 Nov 2026. It does not update by itself.</p>
+  <main class="story">
+    <div class="stack">
+      <span class="eyebrow">An AI tool demo, built around supplier risk screening</span>
+      <h1>Before you sign a contract, can this supplier last, and what could disrupt it?</h1>
+      <p class="lede">Public buyers check a supplier's financial standing before a contract. For a listed US company, the facts are in its annual 10-K report. But the figures, the risks and last year's changes are spread over a document of more than a hundred pages. This demo turns each company's two latest 10-Ks into one page you can check line by line.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><span class="eyebrow">A typical 10-K here</span><span class="num">409,348</span><p>characters (median of the 40 filings), roughly 130 pages.</p></div>
+      <div class="fact"><span class="eyebrow">Risk Factors (Item 1A)</span><span class="num">32,301 to 135,703</span><p>characters per filing. This is where a company describes what could hurt it.</p></div>
+      <div class="fact"><span class="eyebrow">Standard checks</span><span class="num">5 ratios</span><p>from the UK government's guidance on a supplier's economic and financial standing.</p></div>
+    </div>
+    <div class="stack">
+      <h2>How a page is made</h2>
+      <div class="diagram" role="img" aria-label="Diagram: two 10-K filings per company go through three checked steps and become one page per company.">
+        <svg class="wide" viewBox="0 0 900 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="10" y="35" width="180" height="120" rx="8"/>
+          <text class="t" x="30" y="70">Two 10-K filings</text>
+          <text class="s" x="30" y="94">per company, from the</text>
+          <text class="s" x="30" y="112">SEC's public EDGAR</text>
+          <text class="s" x="30" y="130">20 companies, 40 filings</text>
+          <path class="arrow" d="M195,95 L245,95" marker-end="url(#ah)"/>
+          <rect class="box-b" x="250" y="10" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="32">Figures</text>
+          <text class="s" x="268" y="50">Code computes the ratios from the company's own reported XBRL facts</text>
+          <rect class="box-b" x="250" y="70" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="92">Risks</text>
+          <text class="s" x="268" y="110">DeepSeek V3.2 groups Item 1A into themes with quotes, once, offline</text>
+          <rect class="box-b" x="250" y="130" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="152">Checks</text>
+          <text class="s" x="268" y="170">A script finds each quote in the filing. Claude rereads each theme</text>
+          <path class="arrow" d="M655,95 L705,95" marker-end="url(#ah)"/>
+          <rect class="box" x="710" y="35" width="180" height="120" rx="8"/>
+          <text class="t" x="730" y="70">One page per</text>
+          <text class="t" x="730" y="90">company</text>
+          <text class="s" x="730" y="114">figures, risk themes,</text>
+          <text class="s" x="730" y="132">changes since last year</text>
+        </svg>
+        <svg class="tall" viewBox="0 0 360 562" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="10" y="10" width="340" height="96" rx="8"/>
+          <text class="t" x="26" y="38">Two 10-K filings</text>
+          <text class="s" x="26" y="62">per company, from the SEC's public</text>
+          <text class="s" x="26" y="84">EDGAR: 20 companies, 40 filings</text>
+          <rect class="group" x="4" y="134" width="352" height="292" rx="10"/>
+          <path class="arrow" d="M180,108 L180,132" marker-end="url(#ah2)"/>
+          <rect class="box-b" x="10" y="142" width="340" height="86" rx="8"/>
+          <text class="t" x="26" y="168">Figures</text>
+          <text class="s" x="26" y="192">Code computes the ratios from each</text>
+          <text class="s" x="26" y="212">company's own reported XBRL facts</text>
+          <rect class="box-b" x="10" y="238" width="340" height="86" rx="8"/>
+          <text class="t" x="26" y="264">Risks</text>
+          <text class="s" x="26" y="288">DeepSeek V3.2 groups Item 1A into</text>
+          <text class="s" x="26" y="308">themes with quotes, once, offline</text>
+          <rect class="box-b" x="10" y="334" width="340" height="86" rx="8"/>
+          <text class="t" x="26" y="360">Checks</text>
+          <text class="s" x="26" y="384">A script finds each quote in the</text>
+          <text class="s" x="26" y="404">filing. Claude rereads each theme</text>
+          <path class="arrow" d="M180,428 L180,452" marker-end="url(#ah2)"/>
+          <rect class="box" x="10" y="456" width="340" height="96" rx="8"/>
+          <text class="t" x="26" y="484">One page per company</text>
+          <text class="s" x="26" y="508">figures, risk themes,</text>
+          <text class="s" x="26" y="530">changes since last year</text>
+        </svg>
+      </div>
+    </div>
+    <div class="who">
+      <h2>Who made what</h2>
+      <p>The ratios are computed by code from the figures each company reports to the SEC. No AI model is involved.</p>
+      <p>The risk themes, their quotes and the named suppliers and customers were written once by DeepSeek V3.2, an AI model run on Amazon Bedrock. A script then looked for every quote in the filing, word for word, after typographic clean-up, or in parts for a quote with "...". Each theme and each supplier or customer role was then read against the filing by Claude, a different AI model from the one that wrote it. A theme Claude flagged is shown with its reason. A supplier or customer is shown only if Claude confirmed its role.</p>
+    </div>
+    <a class="btn" href="/companies">Compare the 20 companies</a>
+    <p class="limits">This is a demo. It explains what companies say in their own filings. It is not a credit rating, not advice and never a trade recommendation. The quote check proves a quote is in the filing, not that it supports the theme above it.</p>
+  </main>
+</div>
+<script>
+"use strict";
+// The story page loads no data and calls nothing (FR-009). This block exists because every
+// page has exactly one script block, pinned by its hash in the Content-Security-Policy.
+</script>
+</body>
+</html>

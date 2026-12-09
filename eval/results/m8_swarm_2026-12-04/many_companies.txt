@@ -1,0 +1,4 @@
+4.58 characters a token, 93 output tokens for each agent
+Which companies, one year: 12 questions, swarm calculated USD 0.74, Level 3 measured USD 0.034, 22 times
+Which companies, one year: 12 questions, swarm calculated USD 0.74, Level 4 measured USD 0.032, 23 times
+Which companies, two years: 12 questions, swarm calculated USD 1.44, Level 4 measured USD 0.064, 23 times

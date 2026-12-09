@@ -1,0 +1,34 @@
+# HTTPS for the demo's domain (M3 task T012). Caddy gets a free Let's Encrypt certificate by
+# itself when the domain points at this instance and ports 80 and 443 are open [read: Caddy,
+# "Automatic HTTPS"]. DOMAIN comes from compose.aws.yml and is replaced before parsing.
+# No ACME email: Caddy calls it "highly recommended", and no address goes in the repository.
+# Facts and sources: docs/DECISIONS.md, D36.
+
+# HTTP/1.1 and HTTP/2 only. The default adds HTTP/3, which needs UDP 443, and neither the
+# compose file nor the security group opens it.
+{
+	servers {
+		protocols h1 h2
+	}
+}
+
+{$DOMAIN} {
+	# Security review 1, finding 11. Browsers then use HTTPS only for this domain for a year.
+	header Strict-Transport-Security "max-age=31536000"
+
+	# M4 task 6. encode compresses application/json and text/* by default and prefers the
+	# first format listed [read: Caddy docs, "encode" directive, 30 Nov 2026]. Only the free GET
+	# paths are matched, so the paid answers at /ask and /search are sent exactly as before.
+	# Probed with the pinned image in front of the app on the laptop [tested, 30 Nov 2026]:
+	# profiles.json 536,986 bytes, 102,866 with gzip, 100,464 with zstd. /ask not compressed.
+	@pages path / /companies /company /question /profiles.json
+	encode @pages zstd gzip
+
+	reverse_proxy api:8000 {
+		transport http {
+			# One question can last about 420 s and the page waits 430 s (PR #56 review). The
+			# default is "No timeout"; 450 s still cuts a stuck API after the page has given up.
+			response_header_timeout 450s
+		}
+	}
+}

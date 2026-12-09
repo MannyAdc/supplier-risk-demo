@@ -1,0 +1,23 @@
+{
+  "approved": "2026-11-24, by the owner",
+  "filings_per_company": 2,
+  "tickers": [
+    "AAPL", "MSFT", "NVDA", "AMD", "INTC", "AMZN", "GOOGL", "TSLA",
+    "WMT", "COST", "PG", "JNJ", "PFE", "JPM", "XOM", "CVX",
+    "BA", "LMT", "CAT", "F"
+  ],
+  "aliases": {
+    "AAPL": ["Apple"], "MSFT": ["Microsoft"], "NVDA": ["NVIDIA"], "AMD": ["AMD", "Advanced Micro Devices"],
+    "INTC": ["Intel"], "AMZN": ["Amazon"], "GOOGL": ["Alphabet", "Google"], "TSLA": ["Tesla"],
+    "WMT": ["Walmart"], "COST": ["Costco"], "PG": ["Procter & Gamble", "Procter and Gamble", "P&G"],
+    "JNJ": ["Johnson & Johnson", "J&J"], "PFE": ["Pfizer"], "JPM": ["JPMorgan", "JPMorgan Chase"],
+    "XOM": ["Exxon", "ExxonMobil", "Exxon Mobil"], "CVX": ["Chevron"], "BA": ["Boeing"],
+    "LMT": ["Lockheed Martin", "Lockheed"], "CAT": ["Caterpillar"], "F": ["Ford", "Ford Motor"]
+  },
+  "cik_overrides": {
+    "XOM": {
+      "cik": 34088,
+      "reason": "Ticker XOM now maps to ExxonMobil Holdings Corp (CIK 2115436), which filed form 8-K12B (successor issuer) on 2026-07-01 and has no 10-K yet. The FY2025 and FY2024 10-Ks are filed by Exxon Mobil Corp, CIK 34088. Checked on data.sec.gov, 24 Nov 2026."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+88 unused: average text today 14276 min 10908 max 16012
+   today, 66% more per question: found 72 of 88, sent 23449 characters
+   new, 66% more per question: found 79 of 88, sent 23689 characters
+   today, 24,000 for every question: found 72 of 88, sent 23779 characters
+   new, 24,000 for every question: found 79 of 88, sent 23990 characters
+   today: the fixed limit won 0 and lost 0 against the other one
+   new: the fixed limit won 1 and lost 1 against the other one
+131 tuning: average text today 14494 min 11333 max 15867
+   today, 66% more per question: found 117 of 131, sent 23775 characters
+   new, 66% more per question: found 126 of 131, sent 24052 characters
+   today, 24,000 for every question: found 119 of 131, sent 23755 characters
+   new, 24,000 for every question: found 127 of 131, sent 23990 characters
+   today: the fixed limit won 2 and lost 0 against the other one
+   new: the fixed limit won 1 and lost 0 against the other one

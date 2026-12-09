@@ -1,0 +1,66 @@
+scripts/compare_m5_runs.py --keyword eval/runs/20261201_2159_level3_deepseek.v3.2_keyword_m5.jsonl --ai eval/runs/20261201_2208_level3_deepseek.v3.2_ai_m5.jsonl --level2 eval/runs/20261201_2220_level2_deepseek.v3.2_m5.jsonl --s8 eval/results/routing_2026-12-01_m5_ai.json
+
+Correct answers (95% Wilson interval), per kind:
+  Level 2: 16 of 48 (0.22 to 0.47); level2 8 of 16 (0.28 to 0.72), many 0 of 16 (0.00 to 0.19), two_years 8 of 16 (0.28 to 0.72)
+  Level 3, keyword router: 17 of 48 (0.23 to 0.50); level2 8 of 16 (0.28 to 0.72), many 1 of 16 (0.01 to 0.28), two_years 8 of 16 (0.28 to 0.72)
+  Level 3, AI router: 27 of 48 (0.42 to 0.69); level2 8 of 16 (0.28 to 0.72), many 8 of 16 (0.28 to 0.72), two_years 11 of 16 (0.44 to 0.86)
+SC-002: AI router 27 against keyword router 17 in all, 19 against 9 on many and two_years together: passed
+Paired comparisons (right only in the first, right only in the second, exact McNemar p):
+  ai against keyword: 11 and 1, p = 0.00635
+  ai against level2: 12 and 1, p = 0.00342
+  keyword against level2: 1 and 0, p = 1 (5 or fewer differ, so p cannot be below 0.05)
+Neither Level 3 run answered fewer questions correctly than Level 2.
+Level 3 runs differ on 12 questions: route changed 12 ['N-M-03', 'N-M-06', 'N-M-08', 'N-M-09', 'N-M-13', 'N-M-14', 'N-M-16', 'N-T-07', 'N-T-10', 'N-T-11', 'N-T-13', 'N-T-16'], run noise 0 []
+Routing scored again from the AI run: 44 of 48 correct, disputed []. Routes that differ from S8: 1 ['N-M-05']
+SC-005: median router time 0.80 s (limit under 5), median router cost USD 0.000592 (limit under 0.001): passed
+Median seconds per question: AI run 7.1, keyword run 4.3
+Cost from tokens, USD: level2 0.1306, keyword 0.3629, ai 0.8892
+Per question (qid, kind, Level 2, keyword, AI; then keyword path and AI path):
+  N-M-01 many: wrong, wrong, wrong; many, many
+  N-M-02 many: wrong, wrong, wrong; many, many
+  N-M-03 many: wrong, wrong, right; level2, many
+  N-M-04 many: wrong, wrong, wrong; level2, many
+  N-M-05 many: wrong, wrong, wrong; level2, many
+  N-M-06 many: wrong, wrong, right; level2, many
+  N-M-07 many: wrong, right, right; many, many
+  N-M-08 many: wrong, wrong, right; level2, many
+  N-M-09 many: wrong, wrong, right; level2, many
+  N-M-10 many: wrong, wrong, wrong; level2, many
+  N-M-11 many: wrong, wrong, wrong; level2, many
+  N-M-12 many: wrong, wrong, wrong; many, many
+  N-M-13 many: wrong, wrong, right; level2, many
+  N-M-14 many: wrong, wrong, right; level2, many
+  N-M-15 many: wrong, wrong, wrong; level2, many
+  N-M-16 many: wrong, wrong, right; level2, many
+  N-T-01 two_years: right, right, right; level2, two_years
+  N-T-02 two_years: wrong, wrong, wrong; level2, two_years
+  N-T-03 two_years: right, right, right; level2, two_years
+  N-T-04 two_years: right, right, right; level2, two_years
+  N-T-05 two_years: right, right, right; level2, two_years
+  N-T-06 two_years: right, right, right; level2, two_years
+  N-T-07 two_years: wrong, wrong, right; level2, two_years
+  N-T-08 two_years: wrong, wrong, wrong; level2, two_years
+  N-T-09 two_years: wrong, wrong, wrong; level2, two_years
+  N-T-10 two_years: wrong, wrong, right; level2, two_years
+  N-T-11 two_years: right, right, wrong; level2, two_years
+  N-T-12 two_years: right, right, right; level2, two_years
+  N-T-13 two_years: wrong, wrong, right; level2, two_years
+  N-T-14 two_years: right, right, right; level2, two_years
+  N-T-15 two_years: wrong, wrong, wrong; level2, two_years
+  N-T-16 two_years: wrong, wrong, right; level2, two_years
+  N-L-01 level2: wrong, wrong, wrong; many, many
+  N-L-02 level2: right, right, right; level2, level2
+  N-L-03 level2: wrong, wrong, wrong; level2, level2
+  N-L-04 level2: right, right, right; level2, level2
+  N-L-05 level2: wrong, wrong, wrong; level2, level2
+  N-L-06 level2: right, right, right; level2, level2
+  N-L-07 level2: wrong, wrong, wrong; level2, level2
+  N-L-08 level2: right, right, right; level2, level2
+  N-L-09 level2: right, right, right; level2, level2
+  N-L-10 level2: wrong, wrong, wrong; level2, level2
+  N-L-11 level2: right, right, right; level2, level2
+  N-L-12 level2: wrong, wrong, wrong; level2, level2 (fallback: many-companies route did not fit)
+  N-L-13 level2: right, right, right; level2, level2
+  N-L-14 level2: wrong, wrong, wrong; level2, level2 (fallback: many-companies route did not fit)
+  N-L-15 level2: wrong, wrong, wrong; level2, many
+  N-L-16 level2: right, right, right; level2, level2

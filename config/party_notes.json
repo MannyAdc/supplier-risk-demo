@@ -1,0 +1,12 @@
+{
+  "note": "Notes shown next to a named supplier or customer (M4 plan task 6). Each is the owner's decision on a party the role check confirmed (docs/checks/party-check.md). Facts only, no judgement (FR-012). A note on a party that is not shown stops the export.",
+  "notes": [
+    {
+      "ticker": "LMT",
+      "fiscal_year": 2024,
+      "name": "Taiwan",
+      "source": "owner, 30 Nov 2026",
+      "text": "The direct seller to Taiwan is the U.S. Government, through foreign military sales. Lockheed Martin sells to the U.S. Government."
+    }
+  ]
+}

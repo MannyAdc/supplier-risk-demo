@@ -1,0 +1,37 @@
+== Stricter quote count (27 Nov 2026): each named filing needs a passing quote that also contains the asked term. Saved logs re-scored, no model calls.
+== python scripts/score_answers.py eval/runs/20261125_0923_level1_deepseek.v3.2.jsonl
+D: company recall 0.24, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 3 supported, 3 unsupported, 1 named nothing, 1 skipped (refused or malformed), of 8 questions
+D: ... and the quote also contains the asked term: 3 term quoted, 3 term missing, 1 named nothing, 1 skipped, of 8 questions
+R: quote from its own filing for every named company or filing: 9 supported, 0 unsupported, 6 named nothing, 0 skipped (refused or malformed), of 15 questions
+R: ... and the quote also contains the asked term: 7 term quoted, 2 term missing, 6 named nothing, 0 skipped, of 15 questions
+== python scripts/score_answers.py eval/runs/20261125_0932_level2_deepseek.v3.2.jsonl
+D: company recall 0.35, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 2 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 8 questions
+D: ... and the quote also contains the asked term: 4 term quoted, 2 term missing, 2 named nothing, 0 skipped, of 8 questions
+R: quote from its own filing for every named company or filing: 11 supported, 0 unsupported, 3 named nothing, 1 skipped (refused or malformed), of 15 questions
+R: ... and the quote also contains the asked term: 11 term quoted, 0 term missing, 3 named nothing, 1 skipped, of 15 questions
+== python scripts/score_answers.py eval/runs/20261125_1858_level3_deepseek.v3.2.jsonl
+D: company recall 1.00, wrong companies per question 0.12 (8 questions)
+D: quote from its own filing for every named company or filing: 8 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 8 questions
+D: ... and the quote also contains the asked term: 7 term quoted, 1 term missing, 0 named nothing, 0 skipped, of 8 questions
+R: quote from its own filing for every named company or filing: 13 supported, 0 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 15 questions
+R: ... and the quote also contains the asked term: 12 term quoted, 1 term missing, 2 named nothing, 0 skipped, of 15 questions
+== python scripts/score_answers.py eval/runs/20261125_2245_level1_deepseek.v3.2_test.jsonl --test-set
+D: company recall 0.23, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 0 unsupported, 0 named nothing, 2 skipped (refused or malformed), of 6 questions
+D: ... and the quote also contains the asked term: 3 term quoted, 1 term missing, 0 named nothing, 2 skipped, of 6 questions
+R: quote from its own filing for every named company or filing: 1 supported, 0 unsupported, 10 named nothing, 1 skipped (refused or malformed), of 12 questions
+R: ... and the quote also contains the asked term: 1 term quoted, 0 term missing, 10 named nothing, 1 skipped, of 12 questions
+== python scripts/score_answers.py eval/runs/20261125_2259_level2_deepseek.v3.2_test.jsonl --test-set
+D: company recall 0.29, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 1 unsupported, 1 named nothing, 0 skipped (refused or malformed), of 6 questions
+D: ... and the quote also contains the asked term: 4 term quoted, 1 term missing, 1 named nothing, 0 skipped, of 6 questions
+R: quote from its own filing for every named company or filing: 2 supported, 0 unsupported, 10 named nothing, 0 skipped (refused or malformed), of 12 questions
+R: ... and the quote also contains the asked term: 2 term quoted, 0 term missing, 10 named nothing, 0 skipped, of 12 questions
+== python scripts/score_answers.py eval/runs/20261125_2316_level3_deepseek.v3.2_test.jsonl --test-set
+D: company recall 1.00, wrong companies per question 0.00 (6 questions)
+D: quote from its own filing for every named company or filing: 6 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 6 questions
+D: ... and the quote also contains the asked term: 6 term quoted, 0 term missing, 0 named nothing, 0 skipped, of 6 questions
+R: quote from its own filing for every named company or filing: 8 supported, 0 unsupported, 4 named nothing, 0 skipped (refused or malformed), of 12 questions
+R: ... and the quote also contains the asked term: 7 term quoted, 1 term missing, 4 named nothing, 0 skipped, of 12 questions

@@ -1,0 +1,1773 @@
+{
+ "date": "2026-12-06",
+ "questions": "eval/test_set_m7_seal.json (M7 set)",
+ "n_questions": 24,
+ "ks": [
+  5,
+  10,
+  20
+ ],
+ "full": {
+  "level1_256": {
+   "5": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.075,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.0,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.15,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.138,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.0,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.171,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.194,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.042,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.21,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level1_1024": {
+   "5": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.113,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.069,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.197,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.138,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.146,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.244,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.194,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.2,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.29,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_256": {
+   "5": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.156,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.049,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.201,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.237,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.062,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.235,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.6
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.294,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.149,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.298,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.125
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.8
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   }
+  },
+  "level2_1024": {
+   "5": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.131,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.097,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.217,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "10": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.181,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.118,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.244,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.6
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   },
+   "20": {
+    "summary": {
+     "level2": {
+      "mean": 0.75,
+      "full": 0.75,
+      "n": 4
+     },
+     "many": {
+      "mean": 0.381,
+      "full": 0.0,
+      "n": 8
+     },
+     "many_two_years": {
+      "mean": 0.198,
+      "full": 0.0,
+      "n": 12
+     },
+     "all": {
+      "mean": 0.351,
+      "full": 0.125,
+      "n": 24
+     }
+    },
+    "per_question": [
+     {
+      "qid": "M7-B-01",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-02",
+      "qtype": "many_two_years",
+      "score": 0.6666666666666666
+     },
+     {
+      "qid": "M7-B-03",
+      "qtype": "many_two_years",
+      "score": 0.125
+     },
+     {
+      "qid": "M7-B-04",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-05",
+      "qtype": "many_two_years",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-B-06",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-07",
+      "qtype": "many_two_years",
+      "score": 0.3333333333333333
+     },
+     {
+      "qid": "M7-B-08",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-09",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-10",
+      "qtype": "many_two_years",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-B-11",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-B-12",
+      "qtype": "many_two_years",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-01",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-M-02",
+      "qtype": "many",
+      "score": 0.8
+     },
+     {
+      "qid": "M7-M-03",
+      "qtype": "many",
+      "score": 0.2
+     },
+     {
+      "qid": "M7-M-04",
+      "qtype": "many",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-M-05",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-06",
+      "qtype": "many",
+      "score": 0.25
+     },
+     {
+      "qid": "M7-M-07",
+      "qtype": "many",
+      "score": 0.4
+     },
+     {
+      "qid": "M7-M-08",
+      "qtype": "many",
+      "score": 0.5
+     },
+     {
+      "qid": "M7-L-01",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-02",
+      "qtype": "level2",
+      "score": 0.0
+     },
+     {
+      "qid": "M7-L-03",
+      "qtype": "level2",
+      "score": 1.0
+     },
+     {
+      "qid": "M7-L-04",
+      "qtype": "level2",
+      "score": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "subset": {}
+}

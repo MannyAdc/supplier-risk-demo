@@ -1,0 +1,28 @@
+Level 2 against Level 1 on the 50 M2 test questions (the run logs of 25 Nov 2026). No model call.
+Made on 6 Dec 2026 with:
+  python scripts/compare_runs.py eval/runs/20261125_2259_level2_deepseek.v3.2_test.jsonl eval/runs/20261125_2245_level1_deepseek.v3.2_test.jsonl --test-set
+The script was written to compare Level 3 with Level 2, so its labels are off by one level:
+"Level 3" below is the Level 2 run, and "Level 2" is the Level 1 run. Level 3 made no model calls, because there is no Level 3 here.
+Level 2 is right on 29 of 50 (4 + 8 + 4 + 0 + 7 + 6). Of the 7 changed questions, 6 are right only with Level 2 and 1 only with Level 1:
+exact McNemar p = 0.125.
+
+Paths: {None: 50}
+Correct per type (Level 3): A 4 of 8, B 8 of 8, C 4 of 6, D 0 of 6, P 7 of 8, R 6 of 14
+SC-001: both 0 of 3, only newer year 1 of 3
+Questions whose result changed against Level 2:
+  T-A-holders-TSLA: Level 2 wrong, Level 3 right
+  T-A-holders-LMT: Level 2 wrong, Level 3 right
+  T-A-audsince-MSFT: Level 2 wrong, Level 3 right
+  T-C-holders-JNJ: Level 2 wrong, Level 3 right
+  T-C-ocf-BA: Level 2 wrong, Level 3 right
+  T-R-mention-AAPL: Level 2 wrong, Level 3 right
+  T-R-mention-AMD: Level 2 right, Level 3 wrong
+Judge steps with a cleaned chunk id: 0. Rejected judge replies: 0.
+Cost per type in USD, from tokens (Level 2 / Level 3, Level 3 model calls):
+  A: 0.0220 / 0.0218 (0 calls)
+  B: 0.0278 / 0.0268 (0 calls)
+  C: 0.0194 / 0.0192 (0 calls)
+  D: 0.0155 / 0.0171 (0 calls)
+  P: 0.0287 / 0.0285 (0 calls)
+  R: 0.0307 / 0.0375 (0 calls)
+Total: Level 2 USD 0.1441, Level 3 USD 0.1509 (0 calls)

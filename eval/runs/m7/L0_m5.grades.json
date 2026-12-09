@@ -1,0 +1,53 @@
+{
+ "grades": {
+  "N-T-02": {
+   "choice": "unclear",
+   "input_tokens": 232,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-06": {
+   "choice": "both",
+   "input_tokens": 222,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-08": {
+   "choice": "unclear",
+   "input_tokens": 212,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-09": {
+   "choice": "unclear",
+   "input_tokens": 218,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-10": {
+   "choice": "both",
+   "input_tokens": 217,
+   "output_tokens": 7,
+   "source": "grader"
+  },
+  "N-T-11": {
+   "choice": "unclear",
+   "input_tokens": 266,
+   "output_tokens": 8,
+   "source": "grader"
+  },
+  "N-T-14": {
+   "choice": "only fiscal 2025",
+   "input_tokens": 235,
+   "output_tokens": 11,
+   "source": "grader"
+  },
+  "N-T-16": {
+   "choice": "unclear",
+   "input_tokens": 240,
+   "output_tokens": 8,
+   "source": "grader"
+  }
+ },
+ "model": "deepseek.v3.2"
+}

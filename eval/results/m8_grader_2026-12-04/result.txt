@@ -1,0 +1,6 @@
+54 answers, 2 models: 108 calls, about USD 0.031
+openai.gpt-oss-120b-1:0, right means every fact: full 6 of 7, long 7 of 7, missing 7 of 7, wrong 7 of 7, vague 7 of 7, real 19 of 19. Undecided 0. Passes
+openai.gpt-oss-120b-1:0, right means half fact: full 7 of 7, long 7 of 7, missing 6 of 7, wrong 7 of 7, vague 7 of 7, real 18 of 19. Undecided 0. Passes
+qwen.qwen3-235b-a22b-2507-v1:0, right means every fact: full 7 of 7, long 7 of 7, missing 7 of 7, wrong 7 of 7, vague 7 of 7, real 18 of 19. Undecided 0. Passes
+qwen.qwen3-235b-a22b-2507-v1:0, right means half fact: full 7 of 7, long 7 of 7, missing 7 of 7, wrong 7 of 7, vague 7 of 7, real 17 of 19. Undecided 0. Does not pass
+Spent in all: USD 0.0141 of 0.50

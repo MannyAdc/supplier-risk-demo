@@ -1,0 +1,10 @@
+# Git hooks are shell scripts: keep Unix line endings on every checkout,
+# or sh may fail on Windows-style line endings.
+.githooks/* text eol=lf
+
+# The deploy files run on the Linux instance (boot.sh with CRLF fails). PR #63 review.
+deploy/** text eol=lf
+
+# The test question file is checked by its SHA-256 over the exact bytes (eval/test_set_seal.json).
+# Never convert its line endings.
+eval/sealed/questions_test.jsonl -text

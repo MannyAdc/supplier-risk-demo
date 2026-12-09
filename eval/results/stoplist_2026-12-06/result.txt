@@ -1,0 +1,11 @@
+The standard list of ignored words (Postgres's own) against today's list (specs/007-search-tuning/stoplist.md).
+Text found with today's list, the standard list, and today's list without its 11 question words (shown only);
+then the standard list against today's.
+hidden M8 (decides): of 52, old 50, standard 50, without the 11 50; standard wins 1, loses 1; 52 of 52 get up to 24,000 characters
+open M8 (decides): of 20, old 18, standard 18, without the 11 18; standard wins 0, loses 0; 20 of 20 get up to 24,000 characters
+M5 (decides): of 11, old 8, standard 7, without the 11 8; standard wins 0, loses 1; 11 of 11 get up to 24,000 characters
+M6 (decides): of 9, old 6, standard 6, without the 11 6; standard wins 0, loses 0; 9 of 9 get up to 24,000 characters
+draft (Claude's templates) (shown): of 138, old 132, standard 117, without the 11 129; standard wins 1, loses 16; 138 of 138 get up to 24,000 characters
+M2 test (shown): of 41, old 27, standard 27, without the 11 27; standard wins 1, loses 1; 41 of 41 get up to 24,000 characters
+Deciding questions: of 92, standard wins 1, loses 2, exact McNemar p = 1
+Rule: the standard list replaces today's list

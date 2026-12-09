@@ -1,0 +1,402 @@
+[
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "cik": 320193,
+    "accession": "0000320193-26-000026",
+    "filing_date": "2026-11-03",
+    "report_date": "2026-09-26",
+    "primary_document": "aapl-20260926.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "cik": 320193,
+    "accession": "0000320193-25-000079",
+    "filing_date": "2025-10-31",
+    "report_date": "2025-09-27",
+    "primary_document": "aapl-20250927.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "cik": 789019,
+    "accession": "0001193125-26-323660",
+    "filing_date": "2026-07-29",
+    "report_date": "2026-06-30",
+    "primary_document": "msft-20260630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "cik": 789019,
+    "accession": "0000950170-25-100235",
+    "filing_date": "2025-07-30",
+    "report_date": "2025-06-30",
+    "primary_document": "msft-20250630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "cik": 1045810,
+    "accession": "0001045810-26-000021",
+    "filing_date": "2026-02-25",
+    "report_date": "2026-01-25",
+    "primary_document": "nvda-20260125.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "cik": 1045810,
+    "accession": "0001045810-25-000023",
+    "filing_date": "2025-02-26",
+    "report_date": "2025-01-26",
+    "primary_document": "nvda-20250126.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "cik": 2488,
+    "accession": "0000002488-26-000018",
+    "filing_date": "2026-02-04",
+    "report_date": "2025-12-27",
+    "primary_document": "amd-20251227.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "cik": 2488,
+    "accession": "0000002488-25-000012",
+    "filing_date": "2025-02-05",
+    "report_date": "2024-12-28",
+    "primary_document": "amd-20241228.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "cik": 50863,
+    "accession": "0000050863-26-000011",
+    "filing_date": "2026-01-23",
+    "report_date": "2025-12-27",
+    "primary_document": "intc-20251227.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "cik": 50863,
+    "accession": "0000050863-25-000009",
+    "filing_date": "2025-01-31",
+    "report_date": "2024-12-28",
+    "primary_document": "intc-20241228.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "cik": 1018724,
+    "accession": "0001018724-26-000004",
+    "filing_date": "2026-02-06",
+    "report_date": "2025-12-31",
+    "primary_document": "amzn-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "cik": 1018724,
+    "accession": "0001018724-25-000004",
+    "filing_date": "2025-02-07",
+    "report_date": "2024-12-31",
+    "primary_document": "amzn-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "cik": 1652044,
+    "accession": "0001652044-26-000018",
+    "filing_date": "2026-02-05",
+    "report_date": "2025-12-31",
+    "primary_document": "goog-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "cik": 1652044,
+    "accession": "0001652044-25-000014",
+    "filing_date": "2025-02-05",
+    "report_date": "2024-12-31",
+    "primary_document": "goog-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "cik": 1318605,
+    "accession": "0001628280-26-003952",
+    "filing_date": "2026-01-29",
+    "report_date": "2025-12-31",
+    "primary_document": "tsla-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "cik": 1318605,
+    "accession": "0001628280-25-003063",
+    "filing_date": "2025-01-30",
+    "report_date": "2024-12-31",
+    "primary_document": "tsla-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "cik": 104169,
+    "accession": "0000104169-26-000055",
+    "filing_date": "2026-03-13",
+    "report_date": "2026-01-31",
+    "primary_document": "wmt-20260131.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "cik": 104169,
+    "accession": "0000104169-25-000021",
+    "filing_date": "2025-03-14",
+    "report_date": "2025-01-31",
+    "primary_document": "wmt-20250131.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "cik": 909832,
+    "accession": "0000909832-26-000093",
+    "filing_date": "2026-10-07",
+    "report_date": "2026-08-30",
+    "primary_document": "cost-20260830.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "cik": 909832,
+    "accession": "0000909832-25-000101",
+    "filing_date": "2025-10-08",
+    "report_date": "2025-08-31",
+    "primary_document": "cost-20250831.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+  },
+  {
+    "ticker": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "cik": 80424,
+    "accession": "0000080424-26-000103",
+    "filing_date": "2026-08-04",
+    "report_date": "2026-06-30",
+    "primary_document": "pg-20260630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+  },
+  {
+    "ticker": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "cik": 80424,
+    "accession": "0000080424-25-000076",
+    "filing_date": "2025-08-04",
+    "report_date": "2025-06-30",
+    "primary_document": "pg-20250630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/pg-20250630.htm"
+  },
+  {
+    "ticker": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "cik": 200406,
+    "accession": "0000200406-26-000016",
+    "filing_date": "2026-02-11",
+    "report_date": "2025-12-28",
+    "primary_document": "jnj-20251228.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+  },
+  {
+    "ticker": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "cik": 200406,
+    "accession": "0000200406-25-000038",
+    "filing_date": "2025-02-13",
+    "report_date": "2024-12-29",
+    "primary_document": "jnj-20241229.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm"
+  },
+  {
+    "ticker": "PFE",
+    "company": "PFIZER INC",
+    "cik": 78003,
+    "accession": "0000078003-26-000026",
+    "filing_date": "2026-02-26",
+    "report_date": "2025-12-31",
+    "primary_document": "pfe-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm"
+  },
+  {
+    "ticker": "PFE",
+    "company": "PFIZER INC",
+    "cik": 78003,
+    "accession": "0000078003-25-000054",
+    "filing_date": "2025-02-27",
+    "report_date": "2024-12-31",
+    "primary_document": "pfe-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm"
+  },
+  {
+    "ticker": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "cik": 19617,
+    "accession": "0001628280-26-008131",
+    "filing_date": "2026-02-13",
+    "report_date": "2025-12-31",
+    "primary_document": "jpm-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+  },
+  {
+    "ticker": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "cik": 19617,
+    "accession": "0000019617-25-000270",
+    "filing_date": "2025-02-14",
+    "report_date": "2024-12-31",
+    "primary_document": "jpm-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm"
+  },
+  {
+    "ticker": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "cik": 34088,
+    "accession": "0000034088-26-000045",
+    "filing_date": "2026-02-18",
+    "report_date": "2025-12-31",
+    "primary_document": "xom-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm"
+  },
+  {
+    "ticker": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "cik": 34088,
+    "accession": "0000034088-25-000010",
+    "filing_date": "2025-02-19",
+    "report_date": "2024-12-31",
+    "primary_document": "xom-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/xom-20241231.htm"
+  },
+  {
+    "ticker": "CVX",
+    "company": "CHEVRON CORP",
+    "cik": 93410,
+    "accession": "0000093410-26-000078",
+    "filing_date": "2026-02-24",
+    "report_date": "2025-12-31",
+    "primary_document": "cvx-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+  },
+  {
+    "ticker": "CVX",
+    "company": "CHEVRON CORP",
+    "cik": 93410,
+    "accession": "0000093410-25-000009",
+    "filing_date": "2025-02-21",
+    "report_date": "2024-12-31",
+    "primary_document": "cvx-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm"
+  },
+  {
+    "ticker": "BA",
+    "company": "BOEING CO",
+    "cik": 12927,
+    "accession": "0001628280-26-004357",
+    "filing_date": "2026-01-30",
+    "report_date": "2025-12-31",
+    "primary_document": "ba-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
+  },
+  {
+    "ticker": "BA",
+    "company": "BOEING CO",
+    "cik": 12927,
+    "accession": "0000012927-25-000015",
+    "filing_date": "2025-02-03",
+    "report_date": "2024-12-31",
+    "primary_document": "ba-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000015/ba-20241231.htm"
+  },
+  {
+    "ticker": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "cik": 936468,
+    "accession": "0001628280-26-004195",
+    "filing_date": "2026-01-29",
+    "report_date": "2025-12-31",
+    "primary_document": "lmt-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+  },
+  {
+    "ticker": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "cik": 936468,
+    "accession": "0000936468-25-000009",
+    "filing_date": "2025-01-28",
+    "report_date": "2024-12-31",
+    "primary_document": "lmt-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000009/lmt-20241231.htm"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "cik": 18230,
+    "accession": "0000018230-26-000008",
+    "filing_date": "2026-02-13",
+    "report_date": "2025-12-31",
+    "primary_document": "cat-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "cik": 18230,
+    "accession": "0000018230-25-000008",
+    "filing_date": "2025-02-14",
+    "report_date": "2024-12-31",
+    "primary_document": "cat-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000008/cat-20241231.htm"
+  },
+  {
+    "ticker": "F",
+    "company": "FORD MOTOR CO",
+    "cik": 37996,
+    "accession": "0000037996-26-000015",
+    "filing_date": "2026-02-11",
+    "report_date": "2025-12-31",
+    "primary_document": "f-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm"
+  },
+  {
+    "ticker": "F",
+    "company": "FORD MOTOR CO",
+    "cik": 37996,
+    "accession": "0000037996-25-000013",
+    "filing_date": "2025-02-06",
+    "report_date": "2024-12-31",
+    "primary_document": "f-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799625000013/f-20241231.htm"
+  }
+]

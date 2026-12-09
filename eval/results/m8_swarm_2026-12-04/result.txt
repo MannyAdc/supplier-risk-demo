@@ -1,0 +1,11 @@
+The draw: P-acid-COST, T-P-fcf-WMT, T-A-holders-LMT, T-A-holders-TSLA, T-B-equity-AMZN, T-B-ocf-NVDA, T-P-fcf-COST, P-margin-GOOGL, T-A-holders-COST, B-rev-AMD, B-rev-CAT, T-C-holders-JPM, C-emp-AMD, C-emp-GOOGL, T-R-mention-AAPL, T-R-mention-JNJ, T-R-mention-NVDA, A-aud-CAT, A-aud-COST, R-read-INTC
+315 calls, about USD 2.22 before the last calls of the swarm (3.73 characters a token, 100 output tokens)
+today: 14 of 20 right, USD 0.0029 a question
+today166: 16 of 20 right, USD 0.0045 a question
+new: 16 of 20 right, USD 0.0031 a question
+new166: 16 of 20 right, USD 0.0048 a question
+swarm: 18 of 20 right, USD 0.0795 a question
+Notes cut off by the output limit, used as they are: C-emp-AMD, T-R-mention-AAPL, T-R-mention-JNJ
+swarm against new166: won 4, lost 2, p = 0.69. Cost ratio 17
+Where they differ (swarm right): T-A-holders-LMT (True), T-A-holders-TSLA (True), T-A-holders-COST (True), C-emp-AMD (False), C-emp-GOOGL (False), T-R-mention-JNJ (True)
+Spent in all: USD 1.9612 of 3.00

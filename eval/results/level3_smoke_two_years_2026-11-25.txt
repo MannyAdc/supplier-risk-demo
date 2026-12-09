@@ -1,0 +1,27 @@
+== Level 3 smoke run: 20261125_1546_level3 (15 two-year questions, --only '^R-mention-', main at 5adef6e)
+type     n  correct  refused  format  quotes  found  in chunk
+R       15     0.87        2       0      16   1.00      1.00
+Tokens in/out: 121535 2069
+R: quote from its own filing for every named company or filing: 11 supported, 0 unsupported, 2 named nothing, 2 skipped (refused or malformed), of 15 questions
+== Level 2 on the same 15 questions: 20261125_0932_level2, filtered to R-mention
+type     n  correct  refused  format  quotes  found  in chunk
+R       15     0.60        0       1      24   1.00      0.83
+Tokens in/out: 48048 3129
+R: quote from its own filing for every named company or filing: 11 supported, 0 unsupported, 3 named nothing, 1 skipped (refused or malformed), of 15 questions
+== Per question (L3 = Level 3, L2 = Level 2; verdicts per filing: year, verdict, searches)
+R-mention-INTC-intel-14a                   key=only fiscal 2025  L3=ok  L2=ok  calls=3 2024:no/2 2025:yes/1
+R-mention-INTC-the-u-s-government-acqui    key=only fiscal 2025  L3=ok  L2=ok  calls=3 2024:no/2 2025:yes/1
+R-mention-JNJ-the-separation-of-its-or     key=only fiscal 2025  L3=ok  L2=ok  calls=3 2024:no/2 2025:yes/1
+R-mention-NVDA-openai                      key=only fiscal 2026  L3=ok  L2=BAD calls=3 2025:no/2 2026:yes/1
+R-mention-PG-the-middle-east               key=only fiscal 2026  L3=ok  L2=ok  calls=3 2025:no/2 2026:yes/1
+R-mention-TSLA-optimus                     key=only fiscal 2025  L3=ok  L2=ok  calls=3 2024:no/2 2025:yes/1
+R-mention-AMD-a-guarantee-or-guarantee     key=both              L3=ok  L2=ok  calls=2 2024:yes/1 2025:yes/1
+R-mention-AAPL-artificial-intelligence     key=both              L3=ok  L2=BAD calls=3 2025:yes/2 2026:yes/1
+R-mention-GOOGL-indebtedness               key=both              L3=BAD L2=BAD calls=3 2024:unclear/2 2025:yes/1
+R-mention-WMT-climate-change               key=both              L3=ok  L2=BAD calls=2 2025:yes/1 2026:yes/1
+R-mention-F-tariffs                        key=both              L3=BAD L2=BAD calls=3 2024:yes/1 2025:unclear/2
+R-mention-TSLA-gigafactory-new-york-buf    key=only fiscal 2024  L3=ok  L2=ok  calls=3 2024:yes/1 2025:no/2
+R-mention-XOM-pioneer-pioneer-natural-     key=only fiscal 2024  L3=ok  L2=BAD calls=3 2024:yes/1 2025:no/2
+R-mention-JPM-first-republic               key=neither           L3=ok  L2=ok  calls=4 2024:no/2 2025:no/2
+R-mention-WMT-glp-1-medications            key=neither           L3=ok  L2=ok  calls=4 2025:no/2 2026:no/2
+Level 3 total: 45 model calls, USD 0.0816 (sum of logged step costs)

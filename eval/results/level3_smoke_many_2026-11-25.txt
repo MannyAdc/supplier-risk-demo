@@ -1,0 +1,35 @@
+== Level 3 smoke run: 20261125_1650_level3 (8 type D questions, --only '^D-', main at e5ef69a)
+type     n  correct  refused  format  quotes  found  in chunk
+D        8     0.62        0       0      42   1.00      1.00
+Tokens in/out: 627050 7624
+D: company recall 0.95, wrong companies per question 0.12 (8 questions)
+D: quote from its own filing for every named company or filing: 8 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 8 questions
+== Level 2 on the same 8 questions: 20261125_0932_level2, filtered to D
+type     n  correct  refused  format  quotes  found  in chunk
+D        8     0.00        0       0      18   1.00      1.00
+Tokens in/out: 26820 1594
+D: company recall 0.35, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 2 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 8 questions
+== Re-run of 2 missed T013 questions: 20261125_1656_level3 (--only '^R-mention-(GOOGL-indebtedness|F-tariffs)$')
+type     n  correct  refused  format  quotes  found  in chunk
+R        2     0.50        1       0       3   1.00      1.00
+Tokens in/out: 14187 509
+R: quote from its own filing for every named company or filing: 1 supported, 0 unsupported, 0 named nothing, 1 skipped (refused or malformed), of 2 questions
+== Per question and every rejected judge reply (from the logs)
+D-tsmc         calls=30 missed=[] wrong=[] verdicts={'no': 17, 'yes': 3}
+D-ira          calls=30 missed=['AMD'] wrong=[] verdicts={'no': 13, 'unclear': 1, 'yes': 6}
+    rejected 0000002488-26-000018: cited chunk was not among the excerpts; cited '0000002488-26-000018:00207 | AMD | fiscal year 2025 | Item 8'
+D-pillar-two   calls=30 missed=['INTC'] wrong=['LMT'] verdicts={'no': 12, 'yes': 7, 'unclear': 1}
+    rejected 0000050863-26-000011: cited chunk was not among the excerpts; cited '0000050863-26-000011:00175 | INTC | fiscal year 2025 | Item 1A'
+D-rare-earth   calls=25 missed=[] wrong=[] verdicts={'yes': 4, 'no': 16}
+D-ukraine      calls=20 missed=['PFE'] wrong=[] verdicts={'no': 10, 'yes': 9, 'unclear': 1}
+    rejected 0000078003-26-000026: cited chunk was not among the excerpts; cited '0000078003-26-000026:00096 | PFE | fiscal year 2025 | Item 1A'
+D-israel       calls=20 missed=[] wrong=[] verdicts={'no': 13, 'yes': 7}
+D-nuclear      calls=30 missed=[] wrong=[] verdicts={'yes': 3, 'no': 17}
+D-quantum      calls=30 missed=[] wrong=[] verdicts={'no': 17, 'yes': 3}
+20261125_1650_level3_ total: 215 model calls, USD 0.4151
+R-mention-GOOGL-indebtedness   key=both answer=The excerpts found do not answer this question. Unclear: GOOGL fiscal 
+    rejected 0001652044-25-000014: cited chunk was not among the excerpts; cited '0001652044-25-000014:00079 | GOOGL | fiscal year 2024 | Item 1A'
+R-mention-F-tariffs            key=both answer=both
+    rejected 0000037996-25-000013: cited chunk was not among the excerpts; cited '0000037996-25-000013:00083 | F | fiscal year 2024 | Item 1A'
+20261125_1656_level3_ total: 6 model calls, USD 0.0100

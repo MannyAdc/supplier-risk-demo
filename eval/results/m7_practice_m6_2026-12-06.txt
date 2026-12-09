@@ -1,0 +1,12 @@
+scripts/compare_m7_runs.py practice
+
+The 48 M6 questions, after seeing the questions (D89). This decides nothing in section 3 of the rules.
+Right answers: L0 5 of 48, L1 17 of 48, L2 16 of 48, L2-8 12 of 48, L3 27 of 48, L4-m6 30 of 48, L4-m7 37 of 48
+  level2 (12): L0 2, L1 9, L2 9, L2-8 7, L3 9, L4-m6 9, L4-m7 9
+  many (12): L0 1, L1 0, L2 0, L2-8 0, L3 8, L4-m6 6, L4-m7 8
+  many_two_years (12): L0 1, L1 1, L2 0, L2-8 0, L3 1, L4-m6 3, L4-m7 8
+  two_years (12): L0 1, L1 7, L2 7, L2-8 5, L3 9, L4-m6 12, L4-m7 12
+Shown next to the scorer, decides nothing: right_or_stated takes L0 5, L1 18, L2 16, L2-8 13, L3 27, L4-m6 30, L4-m7 37
+L4-m6, filing by filing: yes on 82 of 104 evidence filings, yes on 20 of 299 other filings judged
+L4-m7, filing by filing: yes on 99 of 104 evidence filings, yes on 29 of 299 other filings judged
+The M7 judge got at least as many right as the M6 judge.

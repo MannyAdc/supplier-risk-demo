@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filings Q&amp;A demo</title>
+<style>
+/* The question page, in the same look as the profile pages (owner, 30 Nov 2026): the same
+   neutral palette and dark mode, system fonts, the same menu and boxes. Text sizes are in rem: a
+   share of the root size, 16 px on a laptop and 18 px on a phone. No style= attributes. */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --fg: #17202a; --muted: #5b6876; --line: #d5dce3; --accent: #2c5a85;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640; --accent: #7fb0dd; color-scheme: dark } }
+html { font-size: 16px; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; margin: 0; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; padding-block: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: center; }
+nav .brand { font-weight: 650; margin-right: auto; }
+nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a[aria-current="page"] { color: var(--fg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.disclaimer { display: block; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; font-size: 0.875rem; margin-bottom: 28px; max-width: 90ch; }
+.freshness { font-size: 0.875rem; color: var(--muted); margin: -16px 0 28px; max-width: 90ch; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+h1, h2 { text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.6rem, 4.4vw, 2.4rem); font-weight: 700; }
+h2 { font-size: 1.3rem; font-weight: 650; margin: 0.6rem 0 0; }
+p { margin: 0; }
+.intro, .notice { color: var(--muted); max-width: 70ch; }
+#company-line:empty { display: none; }
+form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; background: var(--surface); padding: 18px; border: 1px solid var(--line); border-radius: 8px; }
+label { font-weight: 600; margin-top: 8px; }
+input, textarea, select { font: inherit; max-width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+button { font: 600 1rem var(--font-body); margin-top: 14px; background: var(--accent); color: var(--bg); border: 0; border-radius: 6px; cursor: pointer; justify-self: start; padding: 10px 22px; }
+button:disabled { opacity: 0.6; cursor: wait; }
+#status { min-height: 1.5rem; }
+.error { color: var(--fg); font-weight: 600; border-left: 3px solid var(--accent); padding-left: 12px; }
+section { background: var(--surface); padding: 18px; border: 1px solid var(--line); border-radius: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+/* Long filing ids and words break inside their box, so an answer fits a phone (PR #99 review). */
+blockquote { margin: 0; padding: 10px 12px; background: var(--bg); border-radius: 6px; font-size: 0.95rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+.quote { display: grid; gap: 6px; margin-bottom: 8px; }
+.meta { font-size: 0.875rem; color: var(--muted); overflow-wrap: anywhere; }
+/* The quote check's result: the same plain outline for both, as on the company page. */
+.found, .missing { color: var(--fg); box-shadow: inset 0 0 0 1px var(--line); padding: 1px 8px; border-radius: 999px; width: fit-content; }
+/* The table scrolls sideways inside its box on a narrow screen. */
+table { display: block; overflow-x: auto; border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: pre-wrap; }
+th { font-size: 0.8rem; color: var(--muted); }
+/* Phones: a larger root size and the menu as three equal tabs under the site name. */
+@media (max-width: 760px) {
+  html { font-size: 18px; }
+  nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 6px; }
+  nav .brand { grid-column: 1 / -1; margin: 0 0 4px; }
+  nav a { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 4px; font-size: 0.85rem; line-height: 1.25; overflow-wrap: anywhere; }
+  form, section { padding: 14px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Supplier Risk from Public Filings</span>
+    <a href="/">The problem</a>
+    <a href="/companies">Compare companies</a>
+    <a href="/question" aria-current="page">Ask a question</a>
+  </nav>
+  <aside class="disclaimer" role="note" aria-label="Disclaimer"><strong>A demonstration of AI tool development only.</strong> This demo shows how an AI tool that reads company filings is built. It is not an investment analysis and not a real service. Its content was written by AI models and can be wrong. It has had no outside professional review. It is not investment advice, not a credit rating and not a recommendation to buy, sell or hold any security. Do not use it for an investment, credit or procurement decision. Read the companies' own filings, and ask a qualified adviser.</aside>
+  <p class="freshness">Data as of: filings and figures pulled from the SEC on 24 and 25 Nov 2026, sector codes on 30 Nov 2026, profiles made on 29 Nov 2026 and checked on 29 and 30 Nov 2026. It does not update by itself.</p>
+  <main>
+  <h1>Ask a question about a 10-K filing</h1>
+  <p class="intro">This demo answers questions about listed companies from their own SEC 10-K filings.
+    Answers at Levels 1 to 4 usually quote the filing, and a script checks that each quote is really in the filing. A quote that is too short is marked "too short to check", and some answers check only their first 10 quotes and mark the rest "not checked".
+    Level 0 answers from the AI model's memory.
+    It explains filings. It does not give investment advice.</p>
+  <p class="intro" id="company-line"></p>
+
+  <form id="ask-form">
+    <label for="code">Access code</label>
+    <input id="code" type="password" autocomplete="off" spellcheck="false" required>
+    <label for="question">Question</label>
+    <textarea id="question" minlength="3" maxlength="500" rows="4" required></textarea>
+    <label for="level">Level</label>
+    <select id="level">
+      <option value="0">0: no search (the AI model alone)</option>
+      <option value="1">1: search by meaning</option>
+      <option value="2" selected>2: hybrid search, kept to the company and year named</option>
+      <option value="3">3: an AI model picks a search path (some search each filing)</option>
+      <option value="4">4: an AI model picks a search path and search words</option>
+    </select>
+    <button type="submit" id="send">Ask</button>
+  </form>
+
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="result"></div>
+  </main>
+</div>
+<script>
+"use strict";
+
+// Every value from the server is shown with textContent, never parsed as HTML.
+const ERRORS = {
+  401: "The access code is missing or wrong.",
+  413: "The question is too long.",
+  422: "The question must be 3 to 500 characters long.",
+  429: "The spending limit for the demo is reached.",
+  502: "The model call failed. No answer was given.",
+  503: "The demo is not ready. Try again in a minute.",
+};
+const CHECKS = {
+  exact: ["found exactly in the filing", "found"],
+  normalized: ["found in the filing after spacing, quote marks and hyphens are made uniform", "found"],
+  fragments: ["found in parts (the quote uses ...), a weaker match", "found"],
+  across_page_header: ["found with a page header in the middle of the quote, a weaker match", "found"],
+  not_found: ["not found in the filing", "missing"],
+  too_short: ["too short to check", "missing"],
+  not_checked: ["not checked (only the first 10 quotes are checked)", "missing"],
+};
+const VERDICTS = { yes: "yes", no: "no", unclear: "unclear", not_searched: "not searched" };
+// The Level 3 and 4 paths in plain words (specs/004-ai-router contracts/route-note.md, M6 D80).
+const PATH_WORDS = {
+  many: "many companies, one filing each",
+  two_years: "two years of one company",
+  level2: "one hybrid search, as at Level 2",
+  outside: "refused: a fiscal year the filings do not cover",
+  many_two_years: "many companies, two years each",
+};
+// The relation of the many-companies two-year path in plain words (M6, research R4).
+const RELATION_WORDS = {
+  both: "in both years",
+  older_only: "in the older year only",
+  newer_only: "in the newer year only",
+  either: "in either year",
+};
+
+const form = document.getElementById("ask-form");
+const button = document.getElementById("send");
+const statusLine = document.getElementById("status");
+const result = document.getElementById("result");
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  if (cls) node.className = cls;
+  return node;
+}
+
+function showStatus(text, isError) {
+  statusLine.textContent = text;
+  statusLine.className = isError ? "error" : "";
+}
+
+// The same sentence can stand in two reports. It is shown once, with every report it comes from.
+function grouped(quotes) {
+  const out = [];
+  for (const q of quotes) {
+    const same = out.find((g) => g.quote === q.quote && g.status === q.status && g.in_cited_chunk === q.in_cited_chunk);
+    const source = { name: q.source, chunk_id: q.chunk_id };
+    if (!same) out.push({ ...q, sources: [source] });
+    else if (!same.sources.some((s) => s.chunk_id === q.chunk_id)) same.sources.push(source);
+  }
+  return out;
+}
+
+function renderQuotes(quotes, parent, level) {
+  parent.appendChild(el("h2", "Quotes and quote checks"));
+  if (!quotes.length) {
+    parent.appendChild(el("p", "No quotes were given."));
+    return;
+  }
+  for (const q of grouped(quotes)) {
+    const box = el("div", null, "quote");
+    box.appendChild(el("blockquote", q.quote));
+    const check = CHECKS[q.status] || [String(q.status), "missing"];
+    box.appendChild(el("div", "Quote check: " + check[0], "meta " + check[1]));
+    for (const s of level === 0 ? [] : q.sources) {
+      if (s.chunk_id) box.appendChild(el("div", (q.in_cited_chunk === true ? "From: " : "The AI names: ") + (s.name || "an unknown report") + " (excerpt " + s.chunk_id + ")", "meta"));
+    }
+    if (level !== 0 && q.in_cited_chunk === false) box.appendChild(el("div", "Not in the excerpt the model cited.", "meta missing"));
+    parent.appendChild(box);
+  }
+}
+
+function renderFilings(data, parent) {
+  if (data.route) {
+    const route = data.route;
+    parent.appendChild(el("h2", "Route (Level " + (data.level || 3) + ")"));
+    let chooser = "Path chosen by: fixed rules";
+    if (route.router === "ai") chooser = route.fallback ? "Path chosen by: an AI model, but its choice was not used" : "Path chosen by: an AI model";
+    // The search words are named only when a word search ran (the server sends them only then).
+    const words = Array.isArray(route.terms) && route.terms.length;
+    if (route.router === "ai4") chooser = route.fallback ? "Path chosen by: an AI model, but its choice was not used"
+      : (words ? "Path and search words chosen by: an AI model" : "Path chosen by: an AI model");
+    parent.appendChild(el("p", chooser));
+    parent.appendChild(el("p", "Path: " + (PATH_WORDS[route.path] || route.path)));
+    if (route.relation) parent.appendChild(el("p", "Relation: " + (RELATION_WORDS[route.relation] || route.relation)));
+    if (words) parent.appendChild(el("p", "Search words: " + route.terms.join(", ")));
+    // An older server sends no companies or years, so the page shows no line rather than a wrong one.
+    if (Array.isArray(route.tickers)) {
+      const all = route.path === "many" || route.path === "many_two_years";
+      const none = all ? "none named, so all companies" : "none named";
+      parent.appendChild(el("p", "Companies: " + (route.tickers.length ? route.tickers.join(", ") : none)));
+    }
+    if (Array.isArray(route.fiscal_years)) {
+      parent.appendChild(el("p", "Fiscal years: " + (route.fiscal_years.length ? route.fiscal_years.join(", ") : "none named")));
+    }
+    if (route.fallback) {
+      // The reason repeats the cause, so only this sentence is shown.
+      parent.appendChild(el("p", "The AI model's choice was not used (" + route.fallback + "), so the question took the Level 2 path.", "answer"));
+    } else {
+      parent.appendChild(el("p", "Reason: " + route.reason, "answer"));
+    }
+    const routerCalls = route.router_call_cap ? ", plus " + route.router_call_cap + " call to choose the path" : "";
+    parent.appendChild(el("p", "Steps used: " + data.step_count + " (call cap " + route.call_cap + routerCalls + ")"));
+  }
+  const filings = data.filings_searched || [];
+  if (!filings.length) return;
+  parent.appendChild(el("h2", "Filings searched"));
+  const table = el("table");
+  const head = el("tr");
+  for (const name of ["Company", "Fiscal year", "Verdict", "Searches", "Note"]) head.appendChild(el("th", name));
+  table.appendChild(head);
+  for (const f of filings) {
+    const row = el("tr");
+    for (const value of [f.ticker, f.fiscal_year, VERDICTS[f.verdict] || f.verdict, f.searches, f.note]) row.appendChild(el("td", value));
+    table.appendChild(row);
+  }
+  parent.appendChild(table);
+}
+
+function renderAnswer(data) {
+  result.replaceChildren();
+  const box = el("section");
+  box.appendChild(el("p", data.notice, "notice"));
+  box.appendChild(el("h2", "Answer (Level " + data.level + ")"));
+  const hasValue = data.value !== null && data.value !== undefined;
+  const hasCompanies = data.companies && data.companies.length;
+  if (data.refused) {
+    const declined = data.level === 0 ? "the AI model declined to answer." : "the model declined to answer from these excerpts.";
+    box.appendChild(el("p", "No answer: " + (data.reason || declined)));
+  } else {
+    const hasContent = data.answer || hasValue || hasCompanies;
+    if (data.level === 0 && hasContent) box.appendChild(el("p", "This answer comes from the AI model's memory, not from a filing. It can be wrong.", "missing"));
+    box.appendChild(el("p", data.answer === null ? "(no answer text)" : data.answer, "answer"));
+  }
+  if (hasValue) box.appendChild(el("p", "Value: " + data.value));
+  if (hasCompanies) box.appendChild(el("p", "Companies: " + data.companies.join(", ")));
+  if (data.format_error) box.appendChild(el("p", "The model's reply was not in the expected format.", "missing"));
+  renderQuotes(data.quotes || [], box, data.level);
+  renderFilings(data, box);
+  box.appendChild(el("h2", "Cost"));
+  const cost = data.cost_usd === null || data.cost_usd === undefined ? "not reported"
+    : Number(data.cost_usd).toFixed(6) + " for this question";
+  box.appendChild(el("p", "Cost: USD " + cost));
+  box.appendChild(el("p", "Model tokens: " + data.tokens.input + " in, " + data.tokens.output + " out"));
+  box.appendChild(el("p", "The cost is the real token counts times the listed model prices. It is not the AWS bill.", "meta"));
+  result.appendChild(box);
+}
+
+async function ask(event) {
+  event.preventDefault();
+  const code = document.getElementById("code").value.trim();
+  const question = document.getElementById("question").value.trim();
+  const level = Number(document.getElementById("level").value);
+  result.replaceChildren();
+  if (!/^[\x21-\x7e]+$/.test(code)) {
+    return showStatus("Enter the access code you were given. It has letters, digits and symbols, and no spaces.", true);
+  }
+  if (question.length < 3 || question.length > 500) return showStatus(ERRORS[422], true);
+  button.disabled = true;
+  const waits = {
+    3: "Asking. Level 3 usually takes under a minute. Questions about many companies can take 2 to 3 minutes.",
+    4: "Asking. Level 4 can take a few minutes, longer for many companies across two years.",
+  };
+  showStatus(waits[level] || "Asking.", false);
+  let response;
+  try {
+    response = await fetch("/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Access-Code": code },
+      body: JSON.stringify({ question: question, level: level }),
+      signal: AbortSignal.timeout(430000),
+    });
+  } catch (err) {
+    button.disabled = false;
+    if (err && err.name === "TimeoutError") return showStatus("The demo did not answer within 7 minutes. Try again later.", true);
+    return showStatus("The demo could not be reached. It may be switched off.", true);
+  }
+  let data = null;
+  try { data = await response.json(); } catch (err) { data = null; }
+  button.disabled = false;
+  if (!response.ok) {
+    const detail = data && typeof data.detail === "string" ? data.detail : null;
+    return showStatus(detail || ERRORS[response.status] || "Something went wrong (HTTP " + response.status + ").", true);
+  }
+  if (!data) return showStatus("The reply could not be read.", true);
+  showStatus("", false);
+  try {
+    renderAnswer(data);
+  } catch (err) {
+    result.replaceChildren();
+    showStatus("The reply could not be read.", true);
+  }
+}
+
+form.addEventListener("submit", ask);
+
+// M4 task 6: a company page links here with ?ticker=XXX. The search finds every company by its name,
+// but not every one by its ticker (retrieve.extract_filters), so the question starts with the company's first
+// alias in config/companies.json (tests/test_pages.py keeps the two the same).
+const COMPANIES = {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "NVIDIA", "AMD": "AMD", "INTC": "Intel",
+  "AMZN": "Amazon", "GOOGL": "Alphabet", "TSLA": "Tesla", "WMT": "Walmart", "COST": "Costco",
+  "PG": "Procter & Gamble", "JNJ": "Johnson & Johnson", "PFE": "Pfizer", "JPM": "JPMorgan", "XOM": "Exxon",
+  "CVX": "Chevron", "BA": "Boeing", "LMT": "Lockheed Martin", "CAT": "Caterpillar", "F": "Ford"};
+const askedTicker = (new URLSearchParams(location.search).get("ticker") || "").toUpperCase();
+if (Object.prototype.hasOwnProperty.call(COMPANIES, askedTicker)) {
+  const name = COMPANIES[askedTicker];
+  document.getElementById("question").value = name + ": ";
+  document.getElementById("company-line").textContent = "Company: " + name + " (" + askedTicker + "). " +
+    "The question starts with the company's name. At Levels 2 to 4, the search then keeps to its filings.";
+}
+</script>
+</body>
+</html>

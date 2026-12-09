@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supplier Risk Profiles Mockup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a narrow reading column for the story, a wide ledger table for the overview, a two-column file for each company. System fonts only (FR-013). No inline style attributes: the live pages use a hash-only style-src (contracts/pages.md). */
+:root {
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --fg: #17202a;
+  --muted: #5b6876;
+  --line: #d5dce3;
+  --accent: #2c5a85;
+  --year-a: #a3b3c3;
+  --year-b: #2c5a85;
+  --ok: #2f6b4f;
+  --ok-bg: #e3f0e8;
+  --fail: #8a3b2a;
+  --fail-bg: #f6e4df;
+  --warn-bg: #fdf3dc;
+  --warn: #7a5a12;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640;
+  --accent: #7fb0dd; --year-a: #4f6273; --year-b: #7fb0dd; --ok: #8fd0ad; --ok-bg: #1d3328;
+  --fail: #f0a896; --fail-bg: #3a221c; --warn-bg: #3a3018; --warn: #e8c878; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12171d; --surface: #1a2129; --fg: #e4e9ee; --muted: #9aa7b4; --line: #2c3640;
+  --accent: #7fb0dd; --year-a: #4f6273; --year-b: #7fb0dd; --ok: #8fd0ad; --ok-bg: #1d3328;
+  --fail: #f0a896; --fail-bg: #3a221c; --warn-bg: #3a3018; --warn: #e8c878; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+.sample { background: var(--warn-bg); color: var(--warn); font-size: 13px; padding-block: 8px; }
+.sample .wrap { padding-block: 0; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; padding-block: 14px; border-bottom: 1px solid var(--line); margin-bottom: 28px; align-items: center; }
+nav .brand { font-weight: 650; margin-right: auto; letter-spacing: .01em; }
+nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a[aria-current="page"] { color: var(--fg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(26px, 4.4vw, 38px); font-weight: 700; letter-spacing: -.01em; }
+h2 { font-size: 21px; font-weight: 650; }
+p { margin: 0; }
+.lede { max-width: 64ch; font-size: 17px; color: var(--muted); }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: var(--muted); font-weight: 600; }
+.stack { display: grid; gap: 18px; }
+.stack.tight { gap: 6px; }
+.narrow { max-width: 720px; }
+.story { display: grid; gap: 28px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 6px; min-width: 0; }
+.fact .num { font-family: var(--font-num); font-size: 22px; font-variant-numeric: tabular-nums; }
+.fact p { color: var(--muted); font-size: 14px; }
+.diagram { overflow-x: auto; }
+.diagram svg { width: 100%; min-width: 560px; height: auto; display: block; }
+.diagram .box { fill: var(--surface); stroke: var(--line); }
+.diagram .box-b { fill: var(--surface); stroke: var(--accent); stroke-width: 1.5; }
+.diagram .t { fill: var(--fg); font: 600 14px var(--font-body); }
+.diagram .s { fill: var(--muted); font: 12px var(--font-body); }
+.diagram .arrow { stroke: var(--accent); stroke-width: 2; fill: none; }
+.diagram .head { fill: var(--accent); }
+.limits { border-left: 3px solid var(--line); padding-left: 14px; color: var(--muted); font-size: 14px; max-width: 70ch; }
+.btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: var(--bg); border: 0; border-radius: 6px; padding: 10px 16px; font: 600 15px var(--font-body); cursor: pointer; text-decoration: none; width: fit-content; }
+.btn.ghost { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.toolbar label { color: var(--muted); font-size: 14px; display: flex; gap: 8px; align-items: center; }
+select, .field { font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); }
+.legend { display: flex; gap: 14px; font-size: 13px; color: var(--muted); align-items: center; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.sw.a { background: var(--year-a); }
+.sw.b { background: var(--year-b); }
+.ya { fill: var(--year-a); }
+.yb { fill: var(--year-b); }
+.table-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+th { font-size: 12px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
+th[aria-sort="ascending"] button::after { content: "\25B2"; color: var(--accent); }
+th[aria-sort="descending"] button::after { content: "\25BC"; color: var(--accent); }
+.co-link { font-weight: 600; color: var(--fg); text-decoration: none; }
+.co-link:hover { text-decoration: underline; }
+.co-tk { font-family: var(--font-num); color: var(--muted); font-size: 12px; }
+.cell { display: grid; gap: 3px; min-width: 96px; }
+.cell .v { font-family: var(--font-num); font-variant-numeric: tabular-nums; font-size: 13px; }
+.cell svg { display: block; }
+.na { color: var(--muted); font-size: 12px; font-style: italic; }
+.file { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 20px; align-items: start; }
+@media (max-width: 760px) { .file { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: grid; gap: 14px; min-width: 0; }
+.ratio-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding-block: 8px; border-bottom: 1px solid var(--line); }
+.ratio-row:last-child { border-bottom: 0; }
+.ratio-row .name { font-size: 14px; }
+.ratio-row .vals { font-family: var(--font-num); font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; }
+.ratio-row svg { grid-column: 1 / -1; }
+details.inputs { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+details.inputs summary { cursor: pointer; }
+.theme { border: 1px solid var(--line); border-radius: 8px; }
+.theme summary { cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; justify-content: space-between; align-items: baseline; }
+.theme-title { font-size: 16px; font-weight: 650; }
+.theme summary .count { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.theme .body { padding: 0 14px 14px; display: grid; gap: 10px; }
+blockquote { margin: 0; padding: 10px 12px; background: var(--bg); border-radius: 6px; font-size: 14px; display: grid; gap: 6px; }
+.check { font-size: 12px; color: var(--ok); background: var(--ok-bg); padding: 1px 8px; border-radius: 999px; width: fit-content; }
+.fail { font-size: 12px; color: var(--fail); background: var(--fail-bg); padding: 1px 8px; border-radius: 999px; width: fit-content; }
+.src { font-size: 12px; color: var(--muted); font-family: var(--font-num); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; font-size: 13px; padding: 5px 12px; border: 0; background: var(--surface); color: var(--muted); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.change { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; align-items: baseline; font-size: 14px; }
+.tag { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 2px 6px; border-radius: 4px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
+textarea { width: 100%; box-sizing: border-box; min-height: 80px; font: inherit; padding: 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+.note { font-size: 13px; color: var(--muted); }
+.back { color: var(--accent); text-decoration: none; font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) { .view { animation: fade .18s ease-out; } @keyframes fade { from { opacity: .4 } to { opacity: 1 } } }
+</style>
+
+<div class="sample"><div class="wrap">Mockup for the owner's review (M4 stage 1). The companies, figures and quotes below are invented sample data to show the layout. They are not real companies or real filings.</div></div>
+
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Supplier Risk from Public Filings</span>
+    <a href="#story" data-view="story">The problem</a>
+    <a href="#companies" data-view="companies">Compare companies</a>
+    <a href="#ask" data-view="ask">Ask a question</a>
+  </nav>
+  <main id="app"></main>
+</div>
+
+<template id="tpl-story">
+  <section class="view story">
+    <div class="stack">
+      <span class="eyebrow">For procurement and supplier risk analysts</span>
+      <h1>Before you sign a contract, can this supplier last, and what could disrupt it?</h1>
+      <p class="lede">Public buyers check a supplier's financial standing before a contract. For a listed US company, the facts are in its annual 10-K report. But the figures, the risks and last year's changes are spread over a document of more than a hundred pages. This demo turns each company's two latest 10-Ks into one page you can check line by line.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><span class="eyebrow">A typical 10-K here</span><span class="num">409,348</span><p>characters (median of the 40 filings), roughly 130 pages.</p></div>
+      <div class="fact"><span class="eyebrow">Risk Factors (Item 1A)</span><span class="num">32k to 136k</span><p>characters per filing. This is where a company describes what could hurt it.</p></div>
+      <div class="fact"><span class="eyebrow">Standard checks</span><span class="num">5 ratios</span><p>from the UK government's guidance on a supplier's economic and financial standing.</p></div>
+    </div>
+    <div class="stack">
+      <h2>How a page is made</h2>
+      <div class="diagram" role="img" aria-label="Diagram: two 10-K filings per company go through three checked steps and become one page per company.">
+        <svg viewBox="0 0 900 190" xmlns="http://www.w3.org/2000/svg">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="box" x="10" y="35" width="180" height="120" rx="8"/>
+          <text class="t" x="30" y="70">Two 10-K filings</text>
+          <text class="s" x="30" y="94">per company, from the</text>
+          <text class="s" x="30" y="112">SEC's public EDGAR</text>
+          <text class="s" x="30" y="130">20 companies, 40 filings</text>
+          <path class="arrow" d="M195,95 L245,95" marker-end="url(#ah)"/>
+          <rect class="box-b" x="250" y="10" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="32">Figures</text>
+          <text class="s" x="268" y="50">Code computes the ratios from the company's own reported XBRL facts</text>
+          <rect class="box-b" x="250" y="70" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="92">Risks</text>
+          <text class="s" x="268" y="110">A model groups Item 1A into themes and picks quotes, once, offline</text>
+          <rect class="box-b" x="250" y="130" width="400" height="50" rx="8"/>
+          <text class="t" x="268" y="152">Checks</text>
+          <text class="s" x="268" y="170">A script confirms every quote is in the filing, word for word</text>
+          <path class="arrow" d="M655,95 L705,95" marker-end="url(#ah)"/>
+          <rect class="box" x="710" y="35" width="180" height="120" rx="8"/>
+          <text class="t" x="730" y="70">One page per</text>
+          <text class="t" x="730" y="90">company</text>
+          <text class="s" x="730" y="114">figures, risk themes,</text>
+          <text class="s" x="730" y="132">changes since last year</text>
+        </svg>
+      </div>
+    </div>
+    <a class="btn" href="#companies">Compare the 20 companies</a>
+    <p class="limits">This is a demo. It explains what companies say in their own filings. It is not a credit rating, not advice and never a trade recommendation. It has had no outside professional review. The quote check proves a quote is in the filing, not that it supports the theme above it.</p>
+  </section>
+</template>
+
+<script>
+// Invented sample data. Stage 2 replaces it with profiles.json made from the real filings.
+// Formulas and sign rules match specs/003 research R1.
+const YEARS = ["FY2024", "FY2025"];
+const RATIOS = [
+  { key: "acid", label: "Acid ratio", fmt: v => v.toFixed(2), formula: "(current assets - inventories) / current liabilities" },
+  { key: "margin", label: "Operating margin", fmt: v => (v * 100).toFixed(1) + "%", formula: "operating profit / revenue" },
+  { key: "ndebitda", label: "Net debt / EBITDA", fmt: v => v.toFixed(1) + "x", formula: "(debt + lease liabilities - cash and short-term investments) / (operating profit + depreciation and amortisation)" },
+  { key: "cover", label: "Interest cover", fmt: v => v.toFixed(1) + "x", formula: "operating profit / interest paid" },
+  { key: "fcf", label: "Free cash flow / net debt", fmt: v => (v * 100).toFixed(0) + "%", formula: "(operating cash flow - capital spending) / (debt + lease liabilities - cash and short-term investments)" },
+];
+const NR = { s: "not reported" };
+const NA = { s: "not applicable", r: "does not apply to banks" };
+const NM = r => ({ s: "not meaningful", r });
+const C = [
+  { id: "halden", tk: "HLDN", name: "Halden Micro", sector: "Semiconductors", r: { acid: [1.8, 2.1], margin: [0.21, 0.24], ndebitda: [NM("net cash"), NM("net cash")], cover: [41.2, 47.5], fcf: [NM("net cash"), NM("net cash")] } },
+  { id: "corvane", tk: "CRVN", name: "Corvane Freight", sector: "Transport", r: { acid: [0.9, 0.8], margin: [0.07, 0.05], ndebitda: [2.6, 3.1], cover: [5.4, 3.9], fcf: [0.18, 0.11] } },
+  { id: "brightwell", tk: "BRWL", name: "Brightwell Foods", sector: "Consumer staples", r: { acid: [0.6, 0.6], margin: [0.12, 0.13], ndebitda: [1.9, 1.7], cover: [11.0, 12.3], fcf: [0.31, 0.35] } },
+  { id: "ostra", tk: "OSTR", name: "Ostra Aerospace", sector: "Industrials", r: { acid: [0.7, 0.8], margin: [-0.01, 0.02], ndebitda: [NM("EBITDA zero or negative"), 6.8], cover: [NM("operating loss"), 0.9], fcf: [-0.04, 0.03] } },
+  { id: "meridian", tk: "MRDN", name: "Meridian Energy", sector: "Energy", r: { acid: [1.1, 1.0], margin: [NR, NR], ndebitda: [NR, NR], cover: [NR, NR], fcf: [0.42, 0.38] } },
+  { id: "keystone", tk: "KYST", name: "Keystone Bank", sector: "Banks", bank: true, r: { acid: [NA, NA], margin: [NA, NA], ndebitda: [NA, NA], cover: [NA, NA], fcf: [NA, NA] } },
+  { id: "aldermoor", tk: "ALDM", name: "Aldermoor Software", sector: "Software", r: { acid: [1.4, 1.3], margin: [0.38, 0.41], ndebitda: [0.3, 0.1], cover: [28.0, 35.6], fcf: [3.9, 9.2] } },
+  { id: "tamsin", tk: "TMSN", name: "Tamsin Motors", sector: "Industrials", r: { acid: [0.9, 0.8], margin: [0.04, 0.03], ndebitda: [3.4, 4.0], cover: [NR, NR], fcf: [0.06, 0.02] } },
+];
+// Per sector: three themes in the newer filing, and one theme only in the older filing.
+const SECTOR_RISKS = {
+  Semiconductors: [["Reliance on outside chip factories", "We depend on a limited number of third-party foundries to manufacture our products."], ["Export controls", "New export restrictions could limit our ability to ship certain products to customers in some countries."], ["Customer concentration", "A small number of customers account for a significant portion of our revenue."], ["Inventory write-downs", "Changes in demand could require us to write down the value of our inventory."]],
+  Transport: [["Fuel prices", "Increases in fuel costs that we cannot pass on to customers could reduce our margins."], ["Labour availability", "A shortage of qualified drivers could limit our capacity and raise our costs."], ["Debt and refinancing", "Our indebtedness could limit our flexibility to respond to changing conditions."], ["Port congestion", "Congestion at major ports has delayed and may delay our shipments."]],
+  "Consumer staples": [["Input costs", "Volatility in the cost of raw materials and packaging could adversely affect our results."], ["Retailer concentration", "Our largest retail customers account for a significant share of our net sales."], ["Product recalls", "A product recall could harm our reputation and result in significant costs."], ["Currency movements", "Changes in exchange rates could reduce our reported sales."]],
+  Industrials: [["Supplier delays", "Delays by our suppliers in delivering parts have affected and may continue to affect our manufacturing schedules."], ["Fixed-price contracts", "Cost overruns on fixed-price contracts could reduce our profitability."], ["Quality and safety", "Quality problems could lead to delivery stoppages and regulatory scrutiny."], ["Pension obligations", "Our pension obligations could require larger contributions than planned."]],
+  Energy: [["Commodity prices", "Our results depend heavily on oil and natural gas prices, which are volatile."], ["Climate regulation", "New climate-related laws could increase our operating costs and reduce demand for our products."], ["Project execution", "Large capital projects may be delayed or cost more than planned."], ["Refining margins", "Lower refining margins could reduce the earnings of our downstream business."]],
+  Banks: [["Credit losses", "Deterioration in the credit quality of our borrowers could increase our credit losses."], ["Capital rules", "Changes in capital and liquidity requirements could limit our ability to return capital."], ["Cyber attacks", "A successful cyber attack could disrupt our operations and harm our clients."], ["Interest rate changes", "Changes in interest rates could reduce our net interest income."]],
+  Software: [["Security breaches", "A breach of our systems could expose customer data and harm our reputation."], ["Cloud capacity", "We depend on third-party data centers, and interruptions could disrupt our services."], ["Competition", "New competitors, including those using AI, could reduce demand for our products."], ["Licence model change", "Our move to subscriptions could reduce revenue in the short term."]],
+};
+const PARTIES = { halden: [["Foundry partner (named in the filing)", "supplier"]], corvane: [], brightwell: [["Largest retail customer (named in the filing)", "customer"]], ostra: [["Engine maker (named in the filing)", "supplier"]], meridian: [], keystone: [], aldermoor: [], tamsin: [["Battery cell supplier (named in the filing)", "supplier"]] };
+
+const app = document.getElementById("app");
+let sortKey = "name", sortDir = 1, sectorFilter = "All";
+
+function val(x) { return typeof x === "number" ? x : null; }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function status(x) { return `<span class="na">${esc(x.s)}${x.r ? " (" + esc(x.r) + ")" : ""}</span>`; }
+
+function bars(pair, max, w = 96) {
+  // Two bars on one scale: year 1 light, year 2 strong. No colour judges the value (FR-012).
+  const parts = pair.map((x, i) => {
+    const v = val(x);
+    if (v === null) return "";
+    const len = max > 0 ? Math.max(1, Math.min(1, Math.abs(v) / max) * (w - 2)) : 1;
+    return `<rect class="${i ? "yb" : "ya"}" x="1" y="${2 + i * 7}" width="${len.toFixed(1)}" height="5" rx="1"/>`;
+  }).join("");
+  return `<svg width="${w}" height="16" viewBox="0 0 ${w} 16" aria-hidden="true">${parts}</svg>`;
+}
+function colMax(key) { return Math.max(0, ...C.flatMap(c => c.r[key].map(val).filter(v => v !== null).map(Math.abs))); }
+function cell(pair, rat, max) {
+  const a = pair[0], b = pair[1];
+  const first = val(a) !== null ? rat.fmt(a) : "-";
+  const shown = val(b) !== null ? `<span class="v">${first} &rarr; ${rat.fmt(b)}</span>` : status(b);
+  return `<div class="cell">${shown}${bars(pair, max)}</div>`;
+}
+
+function renderCompanies() {
+  const sectors = ["All", ...new Set(C.map(c => c.sector))];
+  const rows = C.filter(c => sectorFilter === "All" || c.sector === sectorFilter).slice().sort((a, b) => {
+    if (sortKey === "name") return a.name.localeCompare(b.name) * sortDir;
+    const va = val(a.r[sortKey][1]), vb = val(b.r[sortKey][1]);
+    if (va === null && vb === null) return 0;
+    if (va === null) return 1;
+    if (vb === null) return -1;
+    return (va - vb) * sortDir;
+  });
+  const head = (key, label) => `<th scope="col"${sortKey === key ? ` aria-sort="${sortDir > 0 ? "ascending" : "descending"}"` : ""}><button type="button" data-sort="${key}">${label}</button></th>`;
+  app.innerHTML = `<section class="view stack">
+    <div class="stack"><span class="eyebrow">Overview</span><h1>Compare the companies</h1>
+    <p class="lede">Each ratio comes from the company's own reported figures for its two latest fiscal years. Sort by any column. A company that does not report an input shows "not reported". Nothing is estimated.</p></div>
+    <div class="toolbar">
+      <label for="sector">Sector <select id="sector">${sectors.map(s => `<option ${s === sectorFilter ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
+      <span class="legend"><span><span class="sw a"></span>${YEARS[0]}</span><span><span class="sw b"></span>${YEARS[1]}</span></span>
+    </div>
+    <div class="table-scroll"><table>
+      <thead><tr>${head("name", "Company")}${RATIOS.map(r => head(r.key, r.label)).join("")}</tr></thead>
+      <tbody>${rows.map(c => `<tr data-id="${c.id}">
+        <td><a class="co-link" href="#company-${c.id}">${esc(c.name)}</a><div class="co-tk">${c.tk} · ${esc(c.sector)}</div></td>
+        ${RATIOS.map(r => `<td>${cell(c.r[r.key], r, colMax(r.key))}</td>`).join("")}</tr>`).join("")}</tbody>
+    </table></div>
+    <p class="note">The live demo shows all 20 companies. Bars share one scale per column. Sorting uses ${YEARS[1]}. Changes since last year are on each company page.</p>
+    <p class="note">Ratios follow the GOV.UK standing guidance where the XBRL facts allow. A negative margin is shown as it is, although the guidance counts an operating loss as zero. Interest cover with an operating loss is 0.0x, as the guidance says. Left out of net debt: bank overdrafts and deferred consideration. Purchases of intangible assets are in capital spending only where the filing reports them together with equipment. Where a filing's figures cannot settle net debt, the page says "not reported" instead of guessing.</p>
+  </section>`;
+  app.querySelector("#sector").addEventListener("change", e => { sectorFilter = e.target.value; renderCompanies(); });
+  app.querySelectorAll("[data-sort]").forEach(b => b.addEventListener("click", () => {
+    const k = b.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; renderCompanies();
+  }));
+  // The company name is the keyboard and screen reader link. A click anywhere on the row is a mouse shortcut.
+  app.querySelectorAll("tbody tr").forEach(tr => tr.addEventListener("click", e => {
+    if (!e.target.closest("a")) location.hash = "company-" + tr.dataset.id;
+  }));
+}
+
+function themesFor(c, year) {
+  // The newer filing has themes 0, 1 and 2. The older filing has 0, 2 and 3.
+  const r = SECTOR_RISKS[c.sector] || [];
+  return year === 1 ? [r[0], r[1], r[2]] : [r[0], r[2], r[3]];
+}
+
+function quote(text, year, passed = true) {
+  const badge = passed ? `<span class="check">Found in the filing</span>` : `<span class="fail">Not found in the filing. Not counted as checked.</span>`;
+  return `<blockquote>"${esc(text)}"${badge}<span class="src">Item 1A · ${YEARS[year]} 10-K</span></blockquote>`;
+}
+
+function renderCompany(id) {
+  const c = C.find(x => x.id === id);
+  if (!c) { location.hash = "companies"; return; }
+  let year = 1;
+  const r = SECTOR_RISKS[c.sector] || [];
+  const draw = () => {
+    const ratioRows = RATIOS.map(rat => {
+      const pair = c.r[rat.key], x = pair[year];
+      const v = val(x) !== null ? rat.fmt(x) : status(x);
+      return `<div class="ratio-row"><span class="name">${rat.label}</span><span class="vals">${v}</span>
+        ${bars(pair, colMax(rat.key), 260)}
+        <details class="inputs"><summary>Inputs and formula</summary><p>${esc(rat.formula)}. In the live demo each input shows its XBRL concept, value, period end and filing.</p></details></div>`;
+    }).join("");
+    const themes = themesFor(c, year).map((t, i) => {
+      const extra = i === 2 ? quote("The model returned this sentence, but the check did not find it in the filing.", year, false) : "";
+      return `<details class="theme"${i === 0 ? " open" : ""}>
+        <summary><span class="theme-title">${esc(t[0])}</span><span class="count">${extra ? "2 quotes, 1 not found" : "1 quote"}</span></summary>
+        <div class="body"><p class="note">Short plain summary of what the filing says about this theme, in at most two sentences.</p>
+        ${quote(t[1], year)}${extra}</div></details>`;
+    }).join("");
+    const parties = PARTIES[c.id] || [];
+    app.innerHTML = `<section class="view stack">
+      <a class="back" href="#companies">&larr; All companies</a>
+      <div class="toolbar"><div class="stack tight"><span class="eyebrow">${c.tk} · ${esc(c.sector)}</span><h1>${esc(c.name)}</h1></div>
+        <div class="seg" role="group" aria-label="Fiscal year">${YEARS.map((y, i) => `<button type="button" data-year="${i}" aria-pressed="${i === year}">${y}</button>`).join("")}</div></div>
+      ${c.bank ? `<p class="limits">This is a bank. The five ratios are built for companies that sell goods and services, so each one does not apply here and shows "not applicable". The bank does report its figures.</p>` : ""}
+      <div class="file">
+        <div class="panel"><h2>Financial standing</h2>${ratioRows}</div>
+        <div class="stack">
+          <div class="panel"><h2>Main risk themes</h2><p class="note">From Item 1A of the ${YEARS[year]} 10-K. Open a theme to read its quotes.</p>${themes}</div>
+          <div class="panel"><h2>Suppliers and customers named</h2>${parties.length ? parties.map(([n, role]) => `<div class="change"><span class="tag">${role}</span><span>${esc(n)}</span></div>`).join("") : `<p class="note">The filing names none. Large companies rarely name their suppliers in a 10-K.</p>`}</div>
+          <div class="panel"><h2>Changed since last year</h2>
+            <div class="change"><span class="tag">Added</span><div>${quote(r[1][0], 1)}</div></div>
+            <div class="change"><span class="tag">Removed</span><div>${quote(r[3][0], 0)}</div></div>
+            <p class="note">Found by comparing the risk headings of the two filings. Each heading is checked against its filing. Where the headings cannot be found, the page says "not compared".</p></div>
+          <div class="panel"><h2>Ask a follow-up</h2><a class="btn ghost" href="#ask-${c.id}">Ask about ${esc(c.name)}</a></div>
+        </div>
+      </div></section>`;
+    app.querySelectorAll("[data-year]").forEach(b => b.addEventListener("click", () => { year = +b.dataset.year; draw(); }));
+  };
+  draw();
+}
+
+function renderAsk(id) {
+  const c = C.find(x => x.id === id);
+  app.innerHTML = `<section class="view stack narrow">
+    <span class="eyebrow">Question tool</span><h1>Ask a question</h1>
+    <p class="lede">The existing question page, moved to its own address and reached from a company. Answers quote the filing, and every quote is checked.</p>
+    <div class="panel">
+      <label for="co" class="note">Company</label>
+      <select id="co">${C.map(x => `<option value="${x.id}" ${c && x.id === c.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select>
+      <label for="q" class="note">Question</label>
+      <textarea id="q">What does the filing say about dependence on a few suppliers?</textarea>
+      <label for="code" class="note">Access code (from the owner)</label>
+      <input id="code" class="field" type="password" autocomplete="off">
+      <button class="btn" type="button" id="askbtn">Ask</button>
+      <p class="note" id="asknote">In this mockup the button sends nothing. In the live demo a question needs the access code and has a cost limit.</p>
+    </div></section>`;
+  app.querySelector("#askbtn").addEventListener("click", () => { app.querySelector("#asknote").textContent = "Mockup only: nothing was sent and no model was called."; });
+}
+
+function route() {
+  const h = location.hash.replace("#", "") || "story";
+  const view = h.startsWith("company-") ? "companies" : h.startsWith("ask") ? "ask" : h;
+  document.querySelectorAll("nav a").forEach(a => { if (a.dataset.view === view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  if (h.startsWith("company-")) renderCompany(h.slice(8));
+  else if (h.startsWith("ask")) renderAsk(h.slice(4));
+  else if (h === "companies") renderCompanies();
+  else app.replaceChildren(document.getElementById("tpl-story").content.cloneNode(true));
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+</script>

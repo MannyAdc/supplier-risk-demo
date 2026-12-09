@@ -1,0 +1,14 @@
+{
+  "file": "eval/sealed_m8/questions_m8.jsonl",
+  "sha256": "50987968c7473f816253e6f9712d90f43577a76c82ec4b0f89302e4a009c0430",
+  "total": 52,
+  "counts": {"C": {"terms": 14, "number": 13, "explain": 13}, "N": {"terms": 4, "number": 4, "explain": 4}},
+  "set_check": "pass on the final file, as reported by the separate session (the building session may not run it)",
+  "wording_check": "pass on the final file: 0 close, as reported by the separate session",
+  "key_check": "42 of 52 keys agreed with both blind teams, and the judges settled 10. 35 places were added to the keys, and 1 question was replaced. 21 questions changed after their last check, and all 21 were checked again by both blind teams, 20 of them only after the building session asked. That recheck added 9 more places in 3 questions, which both teams confirmed. As reported by the separate session",
+  "reviewer": "one fresh reviewer of the 20 open questions (eval/questions_m8_tune.jsonl): 10 findings, 10 fixed, as reported by the separate session",
+  "written_by": "a separate Claude Code session (not the building session), from local data only, following specs/007-search-tuning/writer-brief.md",
+  "sealed": "2026-12-03",
+  "unsealed": true,
+  "unsealed_on": "2026-12-04"
+}

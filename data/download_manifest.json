@@ -1,0 +1,322 @@
+[
+  {
+    "ticker": "AAPL",
+    "accession": "0000320193-26-000026",
+    "report_date": "2026-09-26",
+    "path": "AAPL/000032019326000026/aapl-20260926.htm",
+    "bytes": 1650119,
+    "sha256": "502cdd211c5335ef05b94f58e84bedb6cf5d58489c934feb92d77d194998cdbd"
+  },
+  {
+    "ticker": "AAPL",
+    "accession": "0000320193-25-000079",
+    "report_date": "2025-09-27",
+    "path": "AAPL/000032019325000079/aapl-20250927.htm",
+    "bytes": 1520324,
+    "sha256": "96d412db63c241eeae57639bf03e040d774ed991442733c9a140e89739abbe8d"
+  },
+  {
+    "ticker": "MSFT",
+    "accession": "0001193125-26-323660",
+    "report_date": "2026-06-30",
+    "path": "MSFT/000119312526323660/msft-20260630.htm",
+    "bytes": 8585617,
+    "sha256": "e4289989cfa36551f347a28312cb21ac4ca272816e03c90c11b0673862dc0a0d"
+  },
+  {
+    "ticker": "MSFT",
+    "accession": "0000950170-25-100235",
+    "report_date": "2025-06-30",
+    "path": "MSFT/000095017025100235/msft-20250630.htm",
+    "bytes": 8158183,
+    "sha256": "bd12d1d000a291b2169e28cfc9e56dc38a7f3a8ef0ff78706c3df7fe042e5698"
+  },
+  {
+    "ticker": "NVDA",
+    "accession": "0001045810-26-000021",
+    "report_date": "2026-01-25",
+    "path": "NVDA/000104581026000021/nvda-20260125.htm",
+    "bytes": 1967932,
+    "sha256": "f7b182a440ee1f9b52688accb1986ef5b9667932fd08145c535bbd719343db05"
+  },
+  {
+    "ticker": "NVDA",
+    "accession": "0001045810-25-000023",
+    "report_date": "2025-01-26",
+    "path": "NVDA/000104581025000023/nvda-20250126.htm",
+    "bytes": 2067636,
+    "sha256": "708cec986bd8f496fc8d83cdb04e992ab765f35cbe06cf97ca0bf4870e57a5c5"
+  },
+  {
+    "ticker": "AMD",
+    "accession": "0000002488-26-000018",
+    "report_date": "2025-12-27",
+    "path": "AMD/000000248826000018/amd-20251227.htm",
+    "bytes": 2174708,
+    "sha256": "5acddd2e9517f5c2c27050ecf8a8bb2d0881332cf9594de903fe8f5a1dbda15b"
+  },
+  {
+    "ticker": "AMD",
+    "accession": "0000002488-25-000012",
+    "report_date": "2024-12-28",
+    "path": "AMD/000000248825000012/amd-20241228.htm",
+    "bytes": 2091290,
+    "sha256": "5d0544ac8500bbdd86e8e0fb3ae18cc97bc2742e4c5dee670a1508f0f3f0e252"
+  },
+  {
+    "ticker": "INTC",
+    "accession": "0000050863-26-000011",
+    "report_date": "2025-12-27",
+    "path": "INTC/000005086326000011/intc-20251227.htm",
+    "bytes": 3320836,
+    "sha256": "7a4aadf82f9058ef9b85f8732f0b5fac3faddebf77c1df1968ad21aaabafafca"
+  },
+  {
+    "ticker": "INTC",
+    "accession": "0000050863-25-000009",
+    "report_date": "2024-12-28",
+    "path": "INTC/000005086325000009/intc-20241228.htm",
+    "bytes": 3334335,
+    "sha256": "180d68f905a518e7d6970bf824c96996cb452f059caf9f6dc80aec98bb6f341c"
+  },
+  {
+    "ticker": "AMZN",
+    "accession": "0001018724-26-000004",
+    "report_date": "2025-12-31",
+    "path": "AMZN/000101872426000004/amzn-20251231.htm",
+    "bytes": 1968458,
+    "sha256": "65a8db25470273a376b9362a87dc227de57554280d8daa95eed79afabcf8e8c6"
+  },
+  {
+    "ticker": "AMZN",
+    "accession": "0001018724-25-000004",
+    "report_date": "2024-12-31",
+    "path": "AMZN/000101872425000004/amzn-20241231.htm",
+    "bytes": 1922471,
+    "sha256": "5f1401d345b878c78900dd71cb1edafed1baae92fda0de60178f5c24b1929399"
+  },
+  {
+    "ticker": "GOOGL",
+    "accession": "0001652044-26-000018",
+    "report_date": "2025-12-31",
+    "path": "GOOGL/000165204426000018/goog-20251231.htm",
+    "bytes": 2616615,
+    "sha256": "46964d4f5b7b3fc7019b50782e4888f5cd676f6771d1d5342fd6e69c27cee56d"
+  },
+  {
+    "ticker": "GOOGL",
+    "accession": "0001652044-25-000014",
+    "report_date": "2024-12-31",
+    "path": "GOOGL/000165204425000014/goog-20241231.htm",
+    "bytes": 2528460,
+    "sha256": "1f30e9a9a5264f610bb55096c52d9730cdaba8bd5b7302149c679cf7c0bf7135"
+  },
+  {
+    "ticker": "TSLA",
+    "accession": "0001628280-26-003952",
+    "report_date": "2025-12-31",
+    "path": "TSLA/000162828026003952/tsla-20251231.htm",
+    "bytes": 2391645,
+    "sha256": "e98f3542876dc06392c54bb4d38a18af5a703887336b5a7d6198c3cd81fcdfa8"
+  },
+  {
+    "ticker": "TSLA",
+    "accession": "0001628280-25-003063",
+    "report_date": "2024-12-31",
+    "path": "TSLA/000162828025003063/tsla-20241231.htm",
+    "bytes": 2596575,
+    "sha256": "bc5a054733729aaa4745f7ffec7170769712ed6660aa0c5ea070c4b46e49c769"
+  },
+  {
+    "ticker": "WMT",
+    "accession": "0000104169-26-000055",
+    "report_date": "2026-01-31",
+    "path": "WMT/000010416926000055/wmt-20260131.htm",
+    "bytes": 2324097,
+    "sha256": "86c1c8c9c5db82a92dae058e3681f930e2ae0cff816ceb43098111746cea175e"
+  },
+  {
+    "ticker": "WMT",
+    "accession": "0000104169-25-000021",
+    "report_date": "2025-01-31",
+    "path": "WMT/000010416925000021/wmt-20250131.htm",
+    "bytes": 2335194,
+    "sha256": "ae63b93b794d6696585790a1c739d2f06874795bcc6422c68826269dbb304c99"
+  },
+  {
+    "ticker": "COST",
+    "accession": "0000909832-26-000093",
+    "report_date": "2026-08-30",
+    "path": "COST/000090983226000093/cost-20260830.htm",
+    "bytes": 1456600,
+    "sha256": "e5e9e2d79edd380aece838aa83537d067259936be9d2237d7ef75f454e9aa63d"
+  },
+  {
+    "ticker": "COST",
+    "accession": "0000909832-25-000101",
+    "report_date": "2025-08-31",
+    "path": "COST/000090983225000101/cost-20250831.htm",
+    "bytes": 1439078,
+    "sha256": "4394ab48e9946d060765d2d91fa1ceec0c4546588806490cc2eaa4463002c61e"
+  },
+  {
+    "ticker": "PG",
+    "accession": "0000080424-26-000103",
+    "report_date": "2026-06-30",
+    "path": "PG/000008042426000103/pg-20260630.htm",
+    "bytes": 2599601,
+    "sha256": "23879fcadd91949f6ec537e652d1f6fa78f55b19ec0b6fed691d5eb0ae001c54"
+  },
+  {
+    "ticker": "PG",
+    "accession": "0000080424-25-000076",
+    "report_date": "2025-06-30",
+    "path": "PG/000008042425000076/pg-20250630.htm",
+    "bytes": 2491403,
+    "sha256": "ffdff20d32c1a2722b79241d7011cb1d5ee45bb73214305869770b1e73ba8395"
+  },
+  {
+    "ticker": "JNJ",
+    "accession": "0000200406-26-000016",
+    "report_date": "2025-12-28",
+    "path": "JNJ/000020040626000016/jnj-20251228.htm",
+    "bytes": 3701703,
+    "sha256": "6246b0f7f73947e47e47b0a84f38fa89f0e6fdc81c2d9865b29cc1bbf59e4ceb"
+  },
+  {
+    "ticker": "JNJ",
+    "accession": "0000200406-25-000038",
+    "report_date": "2024-12-29",
+    "path": "JNJ/000020040625000038/jnj-20241229.htm",
+    "bytes": 3662437,
+    "sha256": "2a4669b22de1a8d653b71ed4d73d8c0ad4412467faa47a6a392a5079f7647963"
+  },
+  {
+    "ticker": "PFE",
+    "accession": "0000078003-26-000026",
+    "report_date": "2025-12-31",
+    "path": "PFE/000007800326000026/pfe-20251231.htm",
+    "bytes": 5222440,
+    "sha256": "e7d8b6813e6bd60f6f5fc688857c30debb79bf711867cab5de25ba1dba5e4a73"
+  },
+  {
+    "ticker": "PFE",
+    "accession": "0000078003-25-000054",
+    "report_date": "2024-12-31",
+    "path": "PFE/000007800325000054/pfe-20241231.htm",
+    "bytes": 5339077,
+    "sha256": "cc7a552884ef601f400bc77c82d00fea75e1c150d092664308eac3abf1d80d17"
+  },
+  {
+    "ticker": "JPM",
+    "accession": "0001628280-26-008131",
+    "report_date": "2025-12-31",
+    "path": "JPM/000162828026008131/jpm-20251231.htm",
+    "bytes": 12927441,
+    "sha256": "95eb9d7180001f377ddbcd03071bebe8e2ac3c1d3dadcaf8983267b633725edb"
+  },
+  {
+    "ticker": "JPM",
+    "accession": "0000019617-25-000270",
+    "report_date": "2024-12-31",
+    "path": "JPM/000001961725000270/jpm-20241231.htm",
+    "bytes": 12849296,
+    "sha256": "477e3136a6675b459efc31675f10a2e701289d404741babaf6631ea8be3d9f23"
+  },
+  {
+    "ticker": "XOM",
+    "accession": "0000034088-26-000045",
+    "report_date": "2025-12-31",
+    "path": "XOM/000003408826000045/xom-20251231.htm",
+    "bytes": 5591184,
+    "sha256": "5ff96e1537b02db5ccc4cffde243f447e21d9fe9a824eb4a11606b2d85d40546"
+  },
+  {
+    "ticker": "XOM",
+    "accession": "0000034088-25-000010",
+    "report_date": "2024-12-31",
+    "path": "XOM/000003408825000010/xom-20241231.htm",
+    "bytes": 5981016,
+    "sha256": "f46317d802cc064194dc8c2fd904ca63635c86d6cbc9bf90020da23b4faa7260"
+  },
+  {
+    "ticker": "CVX",
+    "accession": "0000093410-26-000078",
+    "report_date": "2025-12-31",
+    "path": "CVX/000009341026000078/cvx-20251231.htm",
+    "bytes": 6061432,
+    "sha256": "8b7d709889c70d83efe8c44916811a84dc788bb623df428e4eb73a5d8ed290cb"
+  },
+  {
+    "ticker": "CVX",
+    "accession": "0000093410-25-000009",
+    "report_date": "2024-12-31",
+    "path": "CVX/000009341025000009/cvx-20241231.htm",
+    "bytes": 5960751,
+    "sha256": "0306ffc28aae2c992799f0890e30f0610e6d23329805ee920a921a808371f07b"
+  },
+  {
+    "ticker": "BA",
+    "accession": "0001628280-26-004357",
+    "report_date": "2025-12-31",
+    "path": "BA/000162828026004357/ba-20251231.htm",
+    "bytes": 3439590,
+    "sha256": "4cdf6f3c9f1fd928972a05534b083d380308b792e22a922787a99e42ccd40df5"
+  },
+  {
+    "ticker": "BA",
+    "accession": "0000012927-25-000015",
+    "report_date": "2024-12-31",
+    "path": "BA/000001292725000015/ba-20241231.htm",
+    "bytes": 3336618,
+    "sha256": "5938c1ae1b52373de4f7e34d43770a38be519ac1d1b3a4720f436019002535e6"
+  },
+  {
+    "ticker": "LMT",
+    "accession": "0001628280-26-004195",
+    "report_date": "2025-12-31",
+    "path": "LMT/000162828026004195/lmt-20251231.htm",
+    "bytes": 2909295,
+    "sha256": "af4a6cb41ae255df4d182ddf73adaae0b3552105016fd876057ed9590126cac8"
+  },
+  {
+    "ticker": "LMT",
+    "accession": "0000936468-25-000009",
+    "report_date": "2024-12-31",
+    "path": "LMT/000093646825000009/lmt-20241231.htm",
+    "bytes": 2875076,
+    "sha256": "76e67aedb9548992ff039e636e57d33d2dca7f0229588cc95afe1a4b36b78420"
+  },
+  {
+    "ticker": "CAT",
+    "accession": "0000018230-26-000008",
+    "report_date": "2025-12-31",
+    "path": "CAT/000001823026000008/cat-20251231.htm",
+    "bytes": 6100585,
+    "sha256": "6a3a7d7f32a228c0c1293d98bd0fc8f2ee88899e2b1b86ad6f89905bed63d4c1"
+  },
+  {
+    "ticker": "CAT",
+    "accession": "0000018230-25-000008",
+    "report_date": "2024-12-31",
+    "path": "CAT/000001823025000008/cat-20241231.htm",
+    "bytes": 6101411,
+    "sha256": "77bf1117228bdab0a3c70c5d59c0eb48f0afdcc21c58502b3dd689274c91997a"
+  },
+  {
+    "ticker": "F",
+    "accession": "0000037996-26-000015",
+    "report_date": "2025-12-31",
+    "path": "F/000003799626000015/f-20251231.htm",
+    "bytes": 5281618,
+    "sha256": "d8f69a76a2f3d18d6bb77c8716f1d33e6cb69d551bc32729bfb609d7491421e3"
+  },
+  {
+    "ticker": "F",
+    "accession": "0000037996-25-000013",
+    "report_date": "2024-12-31",
+    "path": "F/000003799625000013/f-20241231.htm",
+    "bytes": 5505898,
+    "sha256": "7a1ed9dfe2058b12482b309f05b4d926e72cdc37b17fcbb7b298a143a477de5c"
+  }
+]

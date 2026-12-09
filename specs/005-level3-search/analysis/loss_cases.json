@@ -1,0 +1,688 @@
+[
+ {
+  "qid": "N-M-01",
+  "ticker": "CVX",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000093410-26-000078"
+ },
+ {
+  "qid": "N-M-01",
+  "ticker": "F",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000037996-26-000015"
+ },
+ {
+  "qid": "N-M-01",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-M-01",
+  "ticker": "TSLA",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-003952"
+ },
+ {
+  "qid": "N-M-01",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "AMD",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000002488-26-000018"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "COST",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000909832-25-000101"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "F",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000037996-26-000015"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "PFE",
+  "year": "2025",
+  "stage": "not retrieved (no research)",
+  "accession": "0000078003-26-000026"
+ },
+ {
+  "qid": "N-M-02",
+  "ticker": "WMT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000104169-25-000021"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "CAT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000018230-26-000008"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "CVX",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000093410-26-000078"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "LMT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-004195"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "PFE",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000078003-26-000026"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "WMT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000104169-26-000055"
+ },
+ {
+  "qid": "N-M-03",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-M-04",
+  "ticker": "CAT",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000018230-26-000008"
+ },
+ {
+  "qid": "N-M-04",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-M-04",
+  "ticker": "JPM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-008131"
+ },
+ {
+  "qid": "N-M-05",
+  "ticker": "TSLA",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0001628280-26-003952"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "AAPL",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000320193-26-000026"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "F",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000037996-26-000015"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "GOOGL",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001652044-26-000018"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "NVDA",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001045810-26-000021"
+ },
+ {
+  "qid": "N-M-06",
+  "ticker": "WMT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000104169-26-000055"
+ },
+ {
+  "qid": "N-M-07",
+  "ticker": "AMD",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000002488-26-000018"
+ },
+ {
+  "qid": "N-M-07",
+  "ticker": "MSFT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001193125-26-323660"
+ },
+ {
+  "qid": "N-M-07",
+  "ticker": "NVDA",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001045810-26-000021"
+ },
+ {
+  "qid": "N-M-08",
+  "ticker": "COST",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000909832-26-000093"
+ },
+ {
+  "qid": "N-M-08",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-M-08",
+  "ticker": "WMT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000104169-26-000055"
+ },
+ {
+  "qid": "N-M-09",
+  "ticker": "LMT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-004195"
+ },
+ {
+  "qid": "N-M-09",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-M-10",
+  "ticker": "CVX",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000093410-26-000078"
+ },
+ {
+  "qid": "N-M-10",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-M-10",
+  "ticker": "PG",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000080424-26-000103"
+ },
+ {
+  "qid": "N-M-10",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "not retrieved (no research)",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "AMD",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000002488-25-000012"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "CVX",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000093410-25-000009"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "F",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000037996-25-000013"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "GOOGL",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0001652044-25-000014"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "INTC",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000050863-25-000009"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "JNJ",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000200406-25-000038"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "JPM",
+  "year": "2024",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000019617-25-000270"
+ },
+ {
+  "qid": "N-M-11",
+  "ticker": "PFE",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000078003-25-000054"
+ },
+ {
+  "qid": "N-M-12",
+  "ticker": "MSFT",
+  "year": "2026",
+  "stage": "not retrieved (research ran)",
+  "accession": "0001193125-26-323660"
+ },
+ {
+  "qid": "N-M-12",
+  "ticker": "NVDA",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001045810-26-000021"
+ },
+ {
+  "qid": "N-M-13",
+  "ticker": "AAPL",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000320193-26-000026"
+ },
+ {
+  "qid": "N-M-13",
+  "ticker": "MSFT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001193125-26-323660"
+ },
+ {
+  "qid": "N-M-13",
+  "ticker": "GOOGL",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001652044-26-000018"
+ },
+ {
+  "qid": "N-M-14",
+  "ticker": "AAPL",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000320193-26-000026"
+ },
+ {
+  "qid": "N-M-14",
+  "ticker": "PFE",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000078003-26-000026"
+ },
+ {
+  "qid": "N-M-14",
+  "ticker": "JPM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-008131"
+ },
+ {
+  "qid": "N-M-15",
+  "ticker": "CVX",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000093410-26-000078"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "CAT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000018230-26-000008"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "COST",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000909832-26-000093"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "CVX",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000093410-26-000078"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "WMT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000104169-26-000055"
+ },
+ {
+  "qid": "N-M-16",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-T-01",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-T-01",
+  "ticker": "XOM",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000034088-25-000010"
+ },
+ {
+  "qid": "N-T-02",
+  "ticker": "LMT",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0001628280-26-004195"
+ },
+ {
+  "qid": "N-T-02",
+  "ticker": "LMT",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000936468-25-000009"
+ },
+ {
+  "qid": "N-T-03",
+  "ticker": "MSFT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000950170-25-100235"
+ },
+ {
+  "qid": "N-T-06",
+  "ticker": "PFE",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000078003-26-000026"
+ },
+ {
+  "qid": "N-T-07",
+  "ticker": "AAPL",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000320193-26-000026"
+ },
+ {
+  "qid": "N-T-08",
+  "ticker": "GOOGL",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0001652044-26-000018"
+ },
+ {
+  "qid": "N-T-09",
+  "ticker": "GOOGL",
+  "year": "2024",
+  "stage": "not retrieved (research ran)",
+  "accession": "0001652044-25-000014"
+ },
+ {
+  "qid": "N-T-10",
+  "ticker": "F",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0000037996-25-000013"
+ },
+ {
+  "qid": "N-T-11",
+  "ticker": "JNJ",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000200406-26-000016"
+ },
+ {
+  "qid": "N-T-11",
+  "ticker": "JNJ",
+  "year": "2024",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000200406-25-000038"
+ },
+ {
+  "qid": "N-T-12",
+  "ticker": "TSLA",
+  "year": "2024",
+  "stage": "judged yes",
+  "accession": "0001628280-25-003063"
+ },
+ {
+  "qid": "N-T-14",
+  "ticker": "WMT",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000104169-26-000055"
+ },
+ {
+  "qid": "N-T-14",
+  "ticker": "WMT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000104169-25-000021"
+ },
+ {
+  "qid": "N-T-15",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-T-16",
+  "ticker": "NVDA",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0001045810-26-000021"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "BA",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-004357"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "BA",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000012927-25-000015"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "INTC",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000050863-25-000009"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "JPM",
+  "year": "2025",
+  "stage": "retrieved, judged no",
+  "accession": "0001628280-26-008131"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "JPM",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000019617-25-000270"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "LMT",
+  "year": "2025",
+  "stage": "judged yes",
+  "accession": "0001628280-26-004195"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "LMT",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000936468-25-000009"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "XOM",
+  "year": "2025",
+  "stage": "retrieved, judged no",
+  "accession": "0000034088-26-000045"
+ },
+ {
+  "qid": "N-L-01",
+  "ticker": "XOM",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000034088-25-000010"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "AAPL",
+  "year": "2026",
+  "stage": "judged yes",
+  "accession": "0000320193-26-000026"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "AAPL",
+  "year": "2025",
+  "stage": "filing not searched",
+  "accession": "0000320193-25-000079"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "F",
+  "year": "2025",
+  "stage": "retrieved, judged no",
+  "accession": "0000037996-26-000015"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "F",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000037996-25-000013"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "INTC",
+  "year": "2025",
+  "stage": "not retrieved (research ran)",
+  "accession": "0000050863-26-000011"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "INTC",
+  "year": "2024",
+  "stage": "filing not searched",
+  "accession": "0000050863-25-000009"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "NVDA",
+  "year": "2026",
+  "stage": "not retrieved (no research)",
+  "accession": "0001045810-26-000021"
+ },
+ {
+  "qid": "N-L-15",
+  "ticker": "NVDA",
+  "year": "2025",
+  "stage": "filing not searched",
+  "accession": "0001045810-25-000023"
+ }
+]

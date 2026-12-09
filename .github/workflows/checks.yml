@@ -1,0 +1,182 @@
+# Checks on every ready pull request and on main (a draft runs no job, specs/008-ci-minutes): the test suite, the secret scan, and an arm64 build
+# of the API image. The tests make no AWS or SEC calls: database tests skip without a database,
+# and model calls are faked. Only the push-image job, on main, calls AWS (to push to ECR).
+#
+# Every action is pinned to a full-length commit SHA, as GitHub's "Secure use reference" asks
+# [read 26 Nov 2026]. The release is in the comment. SHAs read from GitHub's API on 26 Nov 2026
+# (the latest release of each action).
+name: checks
+
+on:
+  pull_request:
+    # The defaults are opened, synchronize and reopened, so "ready" must be listed: the checks run when a draft is
+    # marked ready [read 7 Dec 2026, GitHub Docs, "Events that trigger workflows"].
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+  workflow_dispatch:   # the owner runs the first push by hand (T019), from main
+
+permissions:
+  contents: read
+
+jobs:
+  # One job for the tests, the secret scans and the audit of the locked packages (the owner's choice,
+  # D116). GitHub very likely rounds each job up to a whole minute: its page does not say so, but
+  # the measured total fits (D116). On 5 Dec 2026 only 10 percent of December's 2,000 minutes was left. Each check runs even after an earlier one failed (`!cancelled()`), so a
+  # run still reports every problem at once.
+  tests-and-scans:
+    # A draft pull request runs no job (specs/008-ci-minutes), to save paid minutes. Before "ready", the agent runs these
+    # checks locally, except the scan of main's newest log (AGENTS.md). They run here when the pull request is marked
+    # ready, on every later push to it, and on main. The agent reads their results after marking ready.
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read   # only to read the newest log of main (the log scan below)
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false   # do not leave the token in .git/config
+          fetch-depth: 0   # the whole history, for the history scan
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      # The same locked, hashed packages as the image. The dev tools (the template linter, the lock
+      # tool, pip-audit) are not in the image, so they have their own lock, built against the image's.
+      - run: python -m pip install --require-hashes -r requirements.lock
+      - run: python -m pip install --require-hashes -r requirements-dev.lock
+      # The tests run before the scan below downloads gitleaks into the folder.
+      - if: ${{ !cancelled() }}
+        run: python -m pytest -q
+      # Every tracked file. The names list is local only, so here the scan
+      # covers keys and email addresses, not personal names.
+      - if: ${{ !cancelled() }}
+        run: python scripts/check_secrets.py --all
+      # gitleaks, pinned by the checksum that GitHub shows for this release [read 5 Dec 2026]. Rules: .gitleaks.toml.
+      - name: Scan the whole history
+        if: ${{ !cancelled() }}
+        run: |
+          curl -sSfL --retry 3 --retry-all-errors -o gitleaks.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks git --redact --verbose --no-banner .
+      # The AWS account number was in 107 logs, which no scan of files can see. A log can be read only after its run.
+      - name: Scan the newest log of main
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh run list --workflow checks.yml --branch main --status completed --created ">=$(date -d '89 days ago' +%F)" --limit 20 --json databaseId,conclusion --jq '[.[]|select(.conclusion != "cancelled")][].databaseId')   # the log of a cancelled run can be incomplete, which ends this step with an error
+          # A run that GitHub never started (the usage limit blocked it on 6 Dec 2026) has no log: try the next one
+          # (specs/008-ci-minutes, FR-009).
+          id=""
+          for candidate in $ids; do
+            if gh run view "$candidate" --log > "$RUNNER_TEMP/log.txt" 2>/dev/null && test -s "$RUNNER_TEMP/log.txt"; then
+              id=$candidate
+              break
+            fi
+            echo "run $candidate has no readable log"
+          done
+          [ -n "$id" ] || { echo "main has no readable log of the last 89 days to scan"; exit 0; }   # GitHub keeps logs 90 days
+          ./gitleaks stdin --redact --verbose --no-banner -c .gitleaks.toml < "$RUNNER_TEMP/log.txt"
+      # Known security holes in the exact locked packages (T009, security review 1 finding 8).
+      # --disable-pip audits the hashed pins without installing them, and --strict fails if a package
+      # cannot be checked [read: pip-audit --help, 2.10.1]. It asks the PyPI vulnerability data. A
+      # known hole fails this job: upgrade the package in the lock (docs/DECISIONS.md, D34). Use
+      # --ignore-vuln only with a written reason. Limits (D34): the Windows-only pins are skipped on
+      # this Linux runner, there is no scheduled run, and the base image is not checked.
+      - if: ${{ !cancelled() }}
+        run: pip-audit --strict --require-hashes --disable-pip --progress-spinner off -r requirements.lock -r requirements-dev.lock
+      # Each lock must still match its requirements file: rerun the exact command from its header
+      # and fail on any difference (PR #60 review). uv keeps the existing pins, so this changes
+      # nothing unless a requirements file changed. See docs/DECISIONS.md, D34. It runs last,
+      # because it rewrites the lock files when they differ.
+      - name: Check that the lock files match their requirements
+        if: ${{ !cancelled() }}
+        run: |
+          uv pip compile requirements.txt --universal --generate-hashes --python-version 3.13 --system-certs -o requirements.lock
+          uv pip compile requirements-dev.txt -c requirements.lock --universal --generate-hashes --python-version 3.13 --system-certs -o requirements-dev.lock
+          git diff --exit-code requirements.lock requirements-dev.lock
+
+  # The API image for the t4g.small (arm64), built on GitHub's native arm64 runner. Build only:
+  # nothing is pushed, and the job gets no secret and no AWS access (M3 task T009). The runner is
+  # listed for private repositories and draws from the account's included Actions usage, at
+  # USD 0.005 a minute after that [read: GitHub-hosted runners reference and Actions billing,
+  # 26 Nov 2026].
+  image-arm64:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft   # not on drafts (specs/008-ci-minutes)
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+        with:
+          # BuildKit v0.35.1 pinned by digest (security review 2, finding 8), read 27 Nov 2026.
+          # Update the digest on purpose, with a new pull request: nothing warns when it ages.
+          driver-opts: image=moby/buildkit:buildx-stable-1@sha256:baf6138eb8c37644800c7c913fba051e840ebb9ba13eaf92d92ef9a1712d0b4c
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        env:
+          # The build record artifact would hold the pull request text. [read: the action's README
+          # at v7.4.0]
+          DOCKER_BUILD_RECORD_UPLOAD: "false"
+        with:
+          context: .
+          platforms: linux/arm64
+          push: false
+          # On a pull request, github.sha is GitHub's temporary merge commit, so the head commit
+          # is used. A push to main has no pull request, so github.sha is that commit.
+          build-args: |
+            GIT_COMMIT=${{ github.event.pull_request.head.sha || github.sha }}
+
+  # Pushes the API image to ECR, tagged with the full commit SHA (FR-011), on main only, after the
+  # other two jobs pass, the audit included (M3 task T009). It is skipped until the owner sets
+  # the repository variable ECR_REPOSITORY (T019). It logs in with GitHub
+  # OIDC, so no access key is stored anywhere: GitHub's AWS OIDC page and the action's README
+  # recommend this [read 26 Nov 2026]. This is the only job that may ask for an OIDC token. The
+  # role's trust (T011) must allow only this repository's main branch: that trust is the real
+  # gate, because a pull request could edit this `if:`, but its token's subject is not main.
+  push-image:
+    needs: [tests-and-scans, image-arm64]
+    if: >-
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
+      vars.ECR_REPOSITORY != ''
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    concurrency:
+      group: push-image
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5  # v6.3.1
+        with:
+          role-to-assume: ${{ secrets.AWS_PUSH_ROLE_ARN }}   # a secret, because it holds the AWS account number and logs show variables
+          aws-region: ap-southeast-2
+          role-session-name: push-image-${{ github.run_id }}   # names the run in the AWS audit log
+          mask-aws-account-id: true
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783  # v2.2.0
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+        with:
+          # BuildKit v0.35.1 pinned by digest (security review 2, finding 8), read 27 Nov 2026.
+          # Update the digest on purpose, with a new pull request: nothing warns when it ages.
+          driver-opts: image=moby/buildkit:buildx-stable-1@sha256:baf6138eb8c37644800c7c913fba051e840ebb9ba13eaf92d92ef9a1712d0b4c
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        env:
+          DOCKER_BUILD_RECORD_UPLOAD: "false"
+        with:
+          context: .
+          platforms: linux/arm64
+          push: true
+          # A plain image: no provenance attestation, whose content would change if the repository
+          # went public [read: build-push-action src/context.ts at v7.4.0].
+          provenance: false
+          tags: ${{ steps.ecr.outputs.registry }}/${{ vars.ECR_REPOSITORY }}:${{ github.sha }}
+          build-args: |
+            GIT_COMMIT=${{ github.sha }}

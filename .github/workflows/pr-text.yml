@@ -1,0 +1,43 @@
+# The pull request text must hold the sections of .github/pull_request_template.md, and its commits
+# must back the Tests section (AGENTS.md, "What a pull request must be"). A draft runs no job (specs/008-ci-minutes). It runs on "edited" too,
+# because by default a pull_request workflow runs only on opened, synchronize and reopened
+# [read 3 Dec 2026, GitHub Docs, "Events that trigger workflows"; tested on PR #159].
+#
+# The text is untrusted input, so it reaches the script only through the PR_BODY environment
+# variable, as GitHub's security hardening guide asks [read 3 Dec 2026]. The SHAs go the same way.
+# Actions are pinned to the same commit SHAs as checks.yml. No concurrency group: a cancelled run stays
+# on the pull request, and the GitHub app showed "Checks failed" on PRs with every check green (#159 to
+# #163, D94). Every run now finishes, and every finished run stays on the commit, so a failure fixed by
+# a text edit alone stays listed: the newest pr-text run in statusCheckRollup is the one to read.
+name: pr-text
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-text:
+    # A draft runs no text check (specs/008-ci-minutes): the agent runs the same checker locally with --ready before
+    # marking ready (AGENTS.md). It runs here when the pull request is marked ready, and on every later change to it.
+    # The agent reads its result after marking ready.
+    if: '!github.event.pull_request.draft'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0               # the git check reads the pull request's commits
+          persist-credentials: false   # do not leave the token in .git/config
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Check the pull request text and commits
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_DRAFT: ${{ github.event.pull_request.draft }}   # a ready one needs its finished audit loop
+        run: python scripts/check_pr_body.py --git

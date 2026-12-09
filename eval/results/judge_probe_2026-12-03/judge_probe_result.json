@@ -1,0 +1,182 @@
+[
+ {
+  "qid": "M6-B-01",
+  "ticker": "TSLA",
+  "year": 2024,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "factory shutdowns at Gigafactory Berlin-Brandenburg resulting from shipping diversions caused by the Red Sea conflict and an arson attack.",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-01",
+  "ticker": "TSLA",
+  "year": 2025,
+  "group": "control",
+  "logged": "no",
+  "phrase_in_chunks": null,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-06",
+  "ticker": "NVDA",
+  "year": 2025,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "For example, in response to the war in Ukraine, the United States and other jurisdictions imposed economic sanctions and export control measures which blocked the passage of our products, services and support into Russia, Belarus, and certain regions of Ukraine.",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "For example, in response to the war in Ukraine, the United States and other jurisdictions imposed economic sanctions and export control measures which blocked the passage of our products, services and support into Russia, Belarus, and certain regions of Ukraine.",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-04",
+  "ticker": "INTC",
+  "year": 2024,
+  "group": "control",
+  "logged": "no",
+  "phrase_in_chunks": null,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-03",
+  "ticker": "LMT",
+  "year": 2025,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "The higher effective income tax rate in 2025 was attributable to the One Big Beautiful Bill Act (the Tax Act) primarily driven by lower tax deductions for foreign derived intangible income partially offset by the favorable resolution of certain federal income tax audit items with the Internal Revenue Service (IRS).",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-02",
+  "ticker": "F",
+  "year": 2025,
+  "group": "control",
+  "logged": "no",
+  "phrase_in_chunks": null,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-02",
+  "ticker": "LMT",
+  "year": 2024,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "On April 24, 2024, the President signed a bill providing a total of $95 billion in additional supplemental funding for Ukraine, Israel and Taiwan, including funding for the restock of U.S. munitions capacity.",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-05",
+  "ticker": "INTC",
+  "year": 2024,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "Global climate change can result in certain natural disasters occurring more frequently or with greater intensity, such as drought, wildfires, storms, sea-level rise, and flooding, and could disrupt the availability of water necessary for the operation of our fabrication facilities, including our facilities located in water-sensitive regions such as Arizona and Israel.",
+   "reason": ""
+  }
+ },
+ {
+  "qid": "M6-B-04",
+  "ticker": "F",
+  "year": 2025,
+  "group": "lost",
+  "logged": "no",
+  "phrase_in_chunks": true,
+  "A": {
+   "verdict": "no",
+   "note": "",
+   "quote": "",
+   "reason": ""
+  },
+  "B": {
+   "verdict": "yes",
+   "note": "",
+   "quote": "These materials include base metals (e.g., steel and aluminum), precious metals (e.g., palladium), energy (e.g., natural gas), plastics/resins (e.g., polypropylene), battery raw materials (e.g., lithium, cobalt, nickel), and rare earth minerals (e.g., magnets, neodymium, dysprosium).",
+   "reason": ""
+  }
+ }
+]

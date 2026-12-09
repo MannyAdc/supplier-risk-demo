@@ -1,0 +1,311 @@
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-NVDA", "usd": 0.0012281205, "text": "{\"passages\": [12, 4]}", "stop": "end_turn", "input_tokens": 6949, "output_tokens": 250}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-JNJ", "usd": 0.0015167265, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8613, "output_tokens": 301}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-PFE", "usd": 0.0018091950000000002, "text": "{\"passages\": [2, 9]}", "stop": "end_turn", "input_tokens": 10098, "output_tokens": 403}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-JPM", "usd": 0.0015346484999999997, "text": "{\"passages\": [8]}", "stop": "end_turn", "input_tokens": 9073, "output_tokens": 215}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-PG", "usd": 0.001569102, "text": "{\"passages\": [21]}", "stop": "end_turn", "input_tokens": 8712, "output_tokens": 361}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-F", "usd": 0.0016338375000000001, "text": "{\"passages\": [14]}", "stop": "end_turn", "input_tokens": 9243, "output_tokens": 333}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-TSLA-optimus", "usd": 0.0007374285, "text": "{\"passages\": [23]}", "stop": "end_turn", "input_tokens": 4185, "output_tokens": 147}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-AAPL-artificial-intelligence", "usd": 0.0012145245, "text": "{\"passages\": [1,2,3,4,6,7,8,9,10,13,15,18,19,24,25,17]}", "stop": "end_turn", "input_tokens": 6377, "output_tokens": 371}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-03", "usd": 0.001400697, "text": "{\"passages\": [17, 10]}", "stop": "end_turn", "input_tokens": 7778, "output_tokens": 322}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-09", "usd": 0.0012784875, "text": "{\"passages\": [9, 14, 18]}", "stop": "end_turn", "input_tokens": 6703, "output_tokens": 393}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-20", "usd": 0.001533567, "text": "{\"passages\": [3, 1, 6]}", "stop": "end_turn", "input_tokens": 7030, "output_tokens": 724}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-AAPL", "usd": 0.0011539605, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7049, "output_tokens": 105}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-AAPL", "usd": 0.0010210904999999998, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 5849, "output_tokens": 190}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-MSFT", "usd": 0.0010609515, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6343, "output_tokens": 131}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-MSFT", "usd": 0.0014305155, "text": "{\"passages\": [12, 2]}", "stop": "end_turn", "input_tokens": 8055, "output_tokens": 301}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-NVDA", "usd": 0.0012982635, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7791, "output_tokens": 153}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-AMZN", "usd": 0.001430979, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 8126, "output_tokens": 284}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-TSLA", "usd": 0.0012210135000000001, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 6263, "output_tokens": 410}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-WMT", "usd": 0.0014971049999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8934, "output_tokens": 189}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-PG", "usd": 0.0014434934999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8883, "output_tokens": 115}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-PG", "usd": 0.0012998085000000001, "text": "{\"passages\": [10]}", "stop": "end_turn", "input_tokens": 6929, "output_tokens": 371}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-JNJ", "usd": 0.0015060659999999997, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9020, "output_tokens": 182}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-JNJ", "usd": 0.0013248375, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 7339, "output_tokens": 309}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-PFE", "usd": 0.0011128635, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6843, "output_tokens": 90}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-JPM", "usd": 0.0015437640000000002, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 8984, "output_tokens": 252}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-CVX", "usd": 0.001181616, "text": "{\"passages\": [9, 6]}", "stop": "end_turn", "input_tokens": 6332, "output_tokens": 329}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-BA", "usd": 0.0012584025000000002, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 7297, "output_tokens": 212}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-LMT", "usd": 0.001302126, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 7804, "output_tokens": 156}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-LMT", "usd": 0.001376595, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 8310, "output_tokens": 150}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-F", "usd": 0.0012571665, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 7345, "output_tokens": 198}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-AAPL", "usd": 0.0017447685000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10489, "output_tokens": 201}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-AAPL", "usd": 0.001661802, "text": "{\"passages\": [1,2]}", "stop": "end_turn", "input_tokens": 9712, "output_tokens": 261}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-MSFT", "usd": 0.001583316, "text": "{\"passages\": [7]}", "stop": "end_turn", "input_tokens": 9356, "output_tokens": 223}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-MSFT", "usd": 0.001726692, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9636, "output_tokens": 385}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-NVDA", "usd": 0.0016835865, "text": "{\"passages\": [7]}", "stop": "end_turn", "input_tokens": 10077, "output_tokens": 205}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-NVDA", "usd": 0.0014376225, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 8461, "output_tokens": 211}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-AMZN", "usd": 0.0016017015, "text": "{\"passages\": [2, 8]}", "stop": "end_turn", "input_tokens": 9723, "output_tokens": 161}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-AMZN", "usd": 0.0016480515, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 10035, "output_tokens": 158}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-TSLA", "usd": 0.0015694110000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9026, "output_tokens": 283}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-TSLA", "usd": 0.001583316, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9172, "output_tokens": 269}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-WMT", "usd": 0.001558287, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9294, "output_tokens": 198}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-WMT", "usd": 0.0017039805, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9889, "output_tokens": 285}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-PG", "usd": 0.0017481675, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 10207, "output_tokens": 277}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-PG", "usd": 0.0016279665, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9981, "output_tokens": 139}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-JNJ", "usd": 0.001744305, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 10598, "output_tokens": 173}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-JNJ", "usd": 0.0019246064999999999, "text": "{\"passages\": [2, 16]}", "stop": "end_turn", "input_tokens": 11441, "output_tokens": 254}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-PFE", "usd": 0.0019009679999999998, "text": "{\"passages\": [1, 8]}", "stop": "end_turn", "input_tokens": 10988, "output_tokens": 329}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-PFE", "usd": 0.0017098515, "text": "{\"passages\": [1, 3]}", "stop": "end_turn", "input_tokens": 9727, "output_tokens": 335}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-JPM", "usd": 0.0018637335, "text": "{\"passages\": [10, 3]}", "stop": "end_turn", "input_tokens": 10819, "output_tokens": 311}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-CVX", "usd": 0.00203322, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 12244, "output_tokens": 229}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-BA", "usd": 0.0016177695, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9615, "output_tokens": 214}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-BA", "usd": 0.001610199, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9458, "output_tokens": 241}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-LMT", "usd": 0.001585479, "text": "{\"passages\": [6, 1]}", "stop": "end_turn", "input_tokens": 9194, "output_tokens": 267}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-LMT", "usd": 0.001647279, "text": "{\"passages\": [1, 5]}", "stop": "end_turn", "input_tokens": 9878, "output_tokens": 196}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-F", "usd": 0.001556433, "text": "{\"passages\": [14]}", "stop": "end_turn", "input_tokens": 9054, "output_tokens": 255}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-AAPL", "usd": 0.0014095035, "text": "{\"passages\": [5, 2]}", "stop": "end_turn", "input_tokens": 7795, "output_tokens": 332}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-AAPL", "usd": 0.0019842435, "text": "{\"passages\": [2, 9]}", "stop": "end_turn", "input_tokens": 11707, "output_tokens": 284}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-MSFT", "usd": 0.0012644280000000002, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 7160, "output_tokens": 256}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-MSFT", "usd": 0.0012605655, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 7515, "output_tokens": 161}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-NVDA", "usd": 0.0013909634999999998, "text": "{\"passages\": [4, 7]}", "stop": "end_turn", "input_tokens": 8187, "output_tokens": 204}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-NVDA", "usd": 0.0018095040000000002, "text": "{\"passages\": [4, 3]}", "stop": "end_turn", "input_tokens": 9480, "output_tokens": 558}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-AMZN", "usd": 0.0013854015, "text": "{\"passages\": [2, 23]}", "stop": "end_turn", "input_tokens": 7851, "output_tokens": 279}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-TSLA", "usd": 0.0017368890000000001, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9582, "output_tokens": 415}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-WMT", "usd": 0.0015120915, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 8727, "output_tokens": 265}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-PG", "usd": 0.0012809594999999999, "text": "{\"passages\": [2, 1]}", "stop": "end_turn", "input_tokens": 7315, "output_tokens": 244}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-PG", "usd": 0.0015752820000000001, "text": "{\"passages\": [3, 4]}", "stop": "end_turn", "input_tokens": 9144, "output_tokens": 263}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-JNJ", "usd": 0.001849674, "text": "{\"passages\": [11, 1]}", "stop": "end_turn", "input_tokens": 10672, "output_tokens": 325}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-PFE", "usd": 0.001287603, "text": "{\"passages\": [3, 1]}", "stop": "end_turn", "input_tokens": 7386, "output_tokens": 237}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-JPM", "usd": 0.0013001175, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 7599, "output_tokens": 204}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-CVX", "usd": 0.0020401725, "text": "{\"passages\": [1, 4]}", "stop": "end_turn", "input_tokens": 11849, "output_tokens": 339}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-BA", "usd": 0.0017724239999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10192, "output_tokens": 320}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-LMT", "usd": 0.0012472784999999998, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 7337, "output_tokens": 184}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-LMT", "usd": 0.0015819254999999998, "text": "{\"passages\": [5, 3]}", "stop": "end_turn", "input_tokens": 8691, "output_tokens": 387}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-AAPL", "usd": 0.0020702999999999997, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 11272, "output_tokens": 532}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-AAPL", "usd": 0.0021197399999999997, "text": "{\"passages\": [13]}", "stop": "end_turn", "input_tokens": 11488, "output_tokens": 558}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-MSFT", "usd": 0.0019899600000000003, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 11068, "output_tokens": 453}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-MSFT", "usd": 0.001637391, "text": "{\"passages\": [7]}", "stop": "end_turn", "input_tokens": 9730, "output_tokens": 217}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-NVDA", "usd": 0.001380921, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7282, "output_tokens": 414}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-NVDA", "usd": 0.0017279279999999999, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 10164, "output_tokens": 255}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-AMZN", "usd": 0.0015103919999999997, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8020, "output_tokens": 439}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-AMZN", "usd": 0.0017807670000000002, "text": "{\"passages\": [8]}", "stop": "end_turn", "input_tokens": 9774, "output_tokens": 438}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-TSLA", "usd": 0.0017623814999999999, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 8763, "output_tokens": 661}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-TSLA", "usd": 0.001572501, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9266, "output_tokens": 228}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-WMT", "usd": 0.0018147569999999997, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10478, "output_tokens": 317}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-WMT", "usd": 0.0014929335, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 7551, "output_tokens": 528}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-PG", "usd": 0.0018031695, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9731, "output_tokens": 485}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-JNJ", "usd": 0.001784166, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9344, "output_tokens": 551}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-PFE", "usd": 0.001534494, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8368, "output_tokens": 391}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-CVX", "usd": 0.0015340304999999998, "text": "{\"passages\": [1, 6]}", "stop": "end_turn", "input_tokens": 8793, "output_tokens": 284}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-BA", "usd": 0.0015877965, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9497, "output_tokens": 195}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-LMT", "usd": 0.001544691, "text": "{\"passages\": [1, 3]}", "stop": "end_turn", "input_tokens": 8130, "output_tokens": 467}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-LMT", "usd": 0.001605255, "text": "{\"passages\": [1, 5]}", "stop": "end_turn", "input_tokens": 8718, "output_tokens": 418}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-F", "usd": 0.0019408290000000003, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 8554, "output_tokens": 1002}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-JNJ-the-separation-of-its-or", "usd": 0.0012040184999999998, "text": "{\"passages\": [1, 7, 19]}", "stop": "end_turn", "input_tokens": 6017, "output_tokens": 444}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-NVDA-openai", "usd": 0.0010730025000000002, "text": "{\"passages\": [\"only fiscal 2026\"]}", "stop": "end_turn", "input_tokens": 5041, "output_tokens": 476}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-PG-the-middle-east", "usd": 0.0010798005, "text": "{\"passages\": [3,9]}", "stop": "end_turn", "input_tokens": 5693, "output_tokens": 324}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-WMT-climate-change", "usd": 0.0012593295, "text": "{\"passages\": [\"both\"]}", "stop": "end_turn", "input_tokens": 5935, "output_tokens": 554}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-F-tariffs", "usd": 0.0008316735, "text": "{\"passages\": [\"both\"]}", "stop": "end_turn", "input_tokens": 4339, "output_tokens": 261}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-TSLA-gigafactory-new-york-buf", "usd": 0.001503903, "text": "{\"passages\": [\"only fiscal 2024\"]}", "stop": "end_turn", "input_tokens": 6686, "output_tokens": 762}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-read-BA", "usd": 0.0012605655000000001, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 7063, "output_tokens": 274}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-read-TSLA", "usd": 0.00102897, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 5688, "output_tokens": 243}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-04", "usd": 0.0017833934999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10279, "output_tokens": 316}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-07", "usd": 0.001256394, "text": "{\"passages\": [2, 4]}", "stop": "end_turn", "input_tokens": 7304, "output_tokens": 207}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-09", "usd": 0.0017755140000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9940, "output_tokens": 388}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-10", "usd": 0.001006413, "text": "{\"passages\": [8]}", "stop": "end_turn", "input_tokens": 5134, "output_tokens": 345}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-13", "usd": 0.0010702215, "text": "{\"passages\": [2, 25]}", "stop": "end_turn", "input_tokens": 6199, "output_tokens": 182}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-16", "usd": 0.0014051775, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 8327, "output_tokens": 192}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-02", "usd": 0.0020117445, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 11453, "output_tokens": 392}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-03", "usd": 0.0018176925, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 10109, "output_tokens": 414}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-04", "usd": 0.001334571, "text": "{\"passages\": [3, 16]}", "stop": "end_turn", "input_tokens": 7186, "output_tokens": 363}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-05", "usd": 0.001527078, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 8764, "output_tokens": 280}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-10", "usd": 0.0013566645, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7549, "output_tokens": 308}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-01", "usd": 0.0018816554999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 11027, "output_tokens": 288}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-02", "usd": 0.0015989205, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9273, "output_tokens": 269}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-03", "usd": 0.0014317515000000002, "text": "{\"passages\": [2, 7, 12, 9]}", "stop": "end_turn", "input_tokens": 7787, "output_tokens": 370}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-04", "usd": 0.001339206, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 7268, "output_tokens": 350}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-05", "usd": 0.001399152, "text": "{\"passages\": [1, 5]}", "stop": "end_turn", "input_tokens": 8048, "output_tokens": 252}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-06", "usd": 0.001174818, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6752, "output_tokens": 213}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-07", "usd": 0.001586715, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9318, "output_tokens": 238}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-08", "usd": 0.001165548, "text": "{\"passages\": [2, 3, 4, 22]}", "stop": "end_turn", "input_tokens": 6512, "output_tokens": 258}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-09", "usd": 0.0012682905, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7533, "output_tokens": 169}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-10", "usd": 0.0011681745, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6601, "output_tokens": 240}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-11", "usd": 0.0014598705, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 8693, "output_tokens": 189}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-12", "usd": 0.001091697, "text": "{\"passages\": [11, 16]}", "stop": "end_turn", "input_tokens": 6422, "output_tokens": 161}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-13", "usd": 0.001386792, "text": "{\"passages\": [4, 5]}", "stop": "end_turn", "input_tokens": 7888, "output_tokens": 272}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-14", "usd": 0.0013112415, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7859, "output_tokens": 157}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-15", "usd": 0.0016214775, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9311, "output_tokens": 296}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-16", "usd": 0.0011938215, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 6547, "output_tokens": 295}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-17", "usd": 0.001546854, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9320, "output_tokens": 173}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-18", "usd": 0.0011199704999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6657, "output_tokens": 148}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M8-T-19", "usd": 0.0013679430000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8126, "output_tokens": 182}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-AMD", "usd": 0.0017444595, "text": "{\"passages\": [22, 18]}", "stop": "end_turn", "input_tokens": 9691, "output_tokens": 400}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-XOM-pioneer-pioneer-natural-", "usd": 0.001147626, "text": "{\"passages\": [\"neither\"]}", "stop": "end_turn", "input_tokens": 5420, "output_tokens": 502}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-fcf-XOM", "usd": 0.0018742395000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10799, "output_tokens": 333}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-GOOGL", "usd": 0.0007993830000000001, "text": "{\"passages\": [\"neither\"]}", "stop": "end_turn", "input_tokens": 4758, "output_tokens": 104}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-INTC", "usd": 0.0009461580000000001, "text": "{\"passages\": [\"neither\"]}", "stop": "end_turn", "input_tokens": 4144, "output_tokens": 495}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-AMD", "usd": 0.0014163015, "text": "{\"passages\": [13, 18]}", "stop": "end_turn", "input_tokens": 6947, "output_tokens": 555}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-capex-MSFT", "usd": 0.0018421034999999998, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 10843, "output_tokens": 270}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-equity-AMZN", "usd": 0.001801779, "text": "{\"passages\": [1, 18]}", "stop": "end_turn", "input_tokens": 10466, "output_tokens": 299}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-ocf-BA", "usd": 0.0016851315, "text": "{\"passages\": [20]}", "stop": "end_turn", "input_tokens": 9039, "output_tokens": 467}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-MSFT", "usd": 0.0012095805, "text": "{\"passages\": [\"neither\"]}", "stop": "end_turn", "input_tokens": 6469, "output_tokens": 340}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-JNJ", "usd": 0.0011826975, "text": "{\"passages\": [5, 7]}", "stop": "end_turn", "input_tokens": 6035, "output_tokens": 405}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-F", "usd": 0.001017228, "text": "{\"passages\": [6, 15]}", "stop": "end_turn", "input_tokens": 4148, "output_tokens": 609}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-AMD", "usd": 0.001188105, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7222, "output_tokens": 117}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-AMD", "usd": 0.0012601020000000001, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7420, "output_tokens": 184}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-INTC", "usd": 0.0012265755, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 6899, "output_tokens": 260}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-GOOGL", "usd": 0.0015012765, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8813, "output_tokens": 226}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-GOOGL", "usd": 0.0016163789999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9518, "output_tokens": 236}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-emp-COST", "usd": 0.001525533, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 9242, "output_tokens": 158}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-COST", "usd": 0.0014391675, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8367, "output_tokens": 237}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-XOM", "usd": 0.0011514885, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6677, "output_tokens": 194}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "A-aud-CAT", "usd": 0.0014139839999999999, "text": "{\"passages\": [1, 5]}", "stop": "end_turn", "input_tokens": 8120, "output_tokens": 258}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-AMD", "usd": 0.0018907709999999999, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 11558, "output_tokens": 170}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-AMD", "usd": 0.0016849769999999998, "text": "{\"passages\": [5, 1]}", "stop": "end_turn", "input_tokens": 9358, "output_tokens": 387}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-INTC", "usd": 0.0015983025, "text": "{\"passages\": [20]}", "stop": "end_turn", "input_tokens": 9513, "output_tokens": 208}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-GOOGL", "usd": 0.0016786425, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10145, "output_tokens": 180}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-GOOGL", "usd": 0.0018305160000000001, "text": "{\"passages\": [8, 1]}", "stop": "end_turn", "input_tokens": 10408, "output_tokens": 360}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-COST", "usd": 0.0016891485, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9733, "output_tokens": 300}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-COST", "usd": 0.001525533, "text": "{\"passages\": [4, 3]}", "stop": "end_turn", "input_tokens": 9058, "output_tokens": 204}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-ni-XOM", "usd": 0.00197142, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 11304, "output_tokens": 364}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "B-rev-CAT", "usd": 0.0018726944999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10953, "output_tokens": 292}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-AMD", "usd": 0.001333644, "text": "{\"passages\": [4, 5]}", "stop": "end_turn", "input_tokens": 7468, "output_tokens": 291}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-GOOGL", "usd": 0.0013149494999999999, "text": "{\"passages\": [4, 7]}", "stop": "end_turn", "input_tokens": 7051, "output_tokens": 365}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-GOOGL", "usd": 0.0014668230000000001, "text": "{\"passages\": [6, 8]}", "stop": "end_turn", "input_tokens": 8202, "output_tokens": 323}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-emp-COST", "usd": 0.001629357, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8782, "output_tokens": 441}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-COST", "usd": 0.00152955, "text": "{\"passages\": [9]}", "stop": "end_turn", "input_tokens": 8396, "output_tokens": 376}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "C-ni-XOM", "usd": 0.0017711880000000001, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 8928, "output_tokens": 634}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-AMD", "usd": 0.001403169, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7434, "output_tokens": 412}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-AMD", "usd": 0.0017636174999999998, "text": "{\"passages\": [11]}", "stop": "end_turn", "input_tokens": 10087, "output_tokens": 332}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-INTC", "usd": 0.0016625745, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7889, "output_tokens": 718}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-INTC", "usd": 0.0016282755, "text": "{\"passages\": [18]}", "stop": "end_turn", "input_tokens": 9423, "output_tokens": 279}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-GOOGL", "usd": 0.001455081, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 8854, "output_tokens": 141}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-COST", "usd": 0.0015896505, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8449, "output_tokens": 460}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-COST", "usd": 0.001757283, "text": "{\"passages\": [6, 3]}", "stop": "end_turn", "input_tokens": 9954, "output_tokens": 355}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-acid-CAT", "usd": 0.002060103, "text": "{\"passages\": [4, 1]}", "stop": "end_turn", "input_tokens": 9810, "output_tokens": 881}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "P-margin-CAT", "usd": 0.0016205505, "text": "{\"passages\": [2, 1, 7]}", "stop": "end_turn", "input_tokens": 9433, "output_tokens": 264}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-INTC-intel-14a", "usd": 0.0009093869999999999, "text": "{\"passages\": [\"only fiscal 2025\"]}", "stop": "end_turn", "input_tokens": 4582, "output_tokens": 326}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-INTC-the-u-s-government-acqui", "usd": 0.0014121300000000002, "text": "{\"passages\": [2,1,4,6]}", "stop": "end_turn", "input_tokens": 6340, "output_tokens": 700}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-AMD-a-guarantee-or-guarantee", "usd": 0.001133103, "text": "{\"passages\": [\"both\"]}", "stop": "end_turn", "input_tokens": 5430, "output_tokens": 476}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-mention-GOOGL-indebtedness", "usd": 0.0012440340000000002, "text": "{\"passages\": [\"both\"]}", "stop": "end_turn", "input_tokens": 4968, "output_tokens": 771}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "R-read-INTC", "usd": 0.001225494, "text": "{\"passages\": [1, 3]}", "stop": "end_turn", "input_tokens": 6364, "output_tokens": 392}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-holders-COST", "usd": 0.0013637715, "text": "{\"passages\": [10, 13]}", "stop": "end_turn", "input_tokens": 8219, "output_tokens": 152}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-audsince-CAT", "usd": 0.0013260735000000003, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8075, "output_tokens": 127}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-rd-INTC", "usd": 0.001652223, "text": "{\"passages\": [2, 4]}", "stop": "end_turn", "input_tokens": 9094, "output_tokens": 400}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-assets-COST", "usd": 0.001546854, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9076, "output_tokens": 234}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-capex-GOOGL", "usd": 0.0018329879999999998, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9404, "output_tokens": 615}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-nav-CAT", "usd": 0.0018484380000000002, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 10692, "output_tokens": 318}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-fcf-COST", "usd": 0.0015568965, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9093, "output_tokens": 246}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-02", "usd": 0.0011185799999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6604, "output_tokens": 159}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-06", "usd": 0.001327773, "text": "{\"passages\": [1, 15]}", "stop": "end_turn", "input_tokens": 7386, "output_tokens": 302}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-08", "usd": 0.0012964095, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7779, "output_tokens": 153}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "N-L-11", "usd": 0.001758519, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 10906, "output_tokens": 119}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-01", "usd": 0.0016631925000000001, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9625, "output_tokens": 285}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-11", "usd": 0.0013283910000000002, "text": "{\"passages\": [3, 5, 8]}", "stop": "end_turn", "input_tokens": 7086, "output_tokens": 378}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "M6-L-12", "usd": 0.0013004265, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7601, "output_tokens": 204}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-holders-AAPL", "usd": 0.0015989205, "text": "{\"passages\": [8]}", "stop": "end_turn", "input_tokens": 9889, "output_tokens": 115}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-holders-TSLA", "usd": 0.001567866, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9352, "output_tokens": 199}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-holders-LMT", "usd": 0.0014394765, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8789, "output_tokens": 132}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-holders-PFE", "usd": 0.001481655, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9074, "output_tokens": 129}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-audsince-PG", "usd": 0.0011292405, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 6565, "output_tokens": 186}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-A-audsince-MSFT", "usd": 0.001248669, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 7670, "output_tokens": 103}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-ocf-NVDA", "usd": 0.0017385884999999998, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 9853, "output_tokens": 350}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-tax-JPM", "usd": 0.0016486695, "text": "{\"passages\": [4, 7, 14]}", "stop": "end_turn", "input_tokens": 9807, "output_tokens": 216}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-sbc-AAPL", "usd": 0.00155427, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 8956, "output_tokens": 276}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-assets-CVX", "usd": 0.0017350349999999998, "text": "{\"passages\": [1, 4, 6]}", "stop": "end_turn", "input_tokens": 10310, "output_tokens": 230}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-B-goodwill-JNJ", "usd": 0.0017680979999999998, "text": "{\"passages\": [3, 2]}", "stop": "end_turn", "input_tokens": 10624, "output_tokens": 205}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-holders-JPM", "usd": 0.001644807, "text": "{\"passages\": [4, 1]}", "stop": "end_turn", "input_tokens": 9562, "output_tokens": 271}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-holders-JNJ", "usd": 0.0016165335, "text": "{\"passages\": [2, 1]}", "stop": "end_turn", "input_tokens": 8987, "output_tokens": 369}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-C-rd-MSFT", "usd": 0.0015069929999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8646, "output_tokens": 277}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-nav-NVDA", "usd": 0.0017257650000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9882, "output_tokens": 322}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-nav-PG", "usd": 0.0017920454999999999, "text": "{\"passages\": [1, 25]}", "stop": "end_turn", "input_tokens": 10579, "output_tokens": 255}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-nav-F", "usd": 0.001851219, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 11010, "output_tokens": 243}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-fcf-WMT", "usd": 0.0018229455, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 10255, "output_tokens": 386}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-P-fcf-JNJ", "usd": 0.0018689865, "text": "{\"passages\": [3, 1]}", "stop": "end_turn", "input_tokens": 10493, "output_tokens": 401}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-NVDA", "usd": 0.001296564, "text": "{\"passages\": [\"both\"]}", "stop": "end_turn", "input_tokens": 6920, "output_tokens": 368}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-AAPL", "usd": 0.001427271, "text": "{\"passages\": [17, 14]}", "stop": "end_turn", "input_tokens": 5782, "output_tokens": 864}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-mention-CVX", "usd": 0.001386792, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 5996, "output_tokens": 745}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-read-BA", "usd": 0.001435923, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 7826, "output_tokens": 367}
+{"model": "openai.gpt-oss-120b-1:0", "qid": "T-R-read-PFE", "usd": 0.0014722304999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6881, "output_tokens": 662}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-NVDA-openai", "usd": 0.0011785259999999998, "text": "{\"passages\": [4, 3]}", "stop": "end_turn", "input_tokens": 5060, "output_tokens": 642}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-WMT-climate-change", "usd": 0.001421091, "text": "{\"passages\": [1, 10, 2]}", "stop": "end_turn", "input_tokens": 5954, "output_tokens": 811}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-F-tariffs", "usd": 0.001119507, "text": "{\"passages\": [1, 10]}", "stop": "end_turn", "input_tokens": 4358, "output_tokens": 722}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-TSLA-gigafactory-new-york-buf", "usd": 0.0016687545000000001, "text": "{\"passages\": [1, 11, 5]}", "stop": "end_turn", "input_tokens": 6705, "output_tokens": 1024}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-ni-AMD", "usd": 0.001712169, "text": "{\"passages\": [22, 18]}", "stop": "end_turn", "input_tokens": 9710, "output_tokens": 343}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-XOM-pioneer-pioneer-natural-", "usd": 0.0013001175000000001, "text": "{\"passages\": [1, 3]}", "stop": "end_turn", "input_tokens": 5439, "output_tokens": 744}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-fcf-XOM", "usd": 0.001913019, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10818, "output_tokens": 391}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-GOOGL", "usd": 0.0010204725, "text": "{\"passages\": [6, 4]}", "stop": "end_turn", "input_tokens": 4777, "output_tokens": 457}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-INTC", "usd": 0.0007698735, "text": "{\"passages\": []}", "stop": "end_turn", "input_tokens": 4163, "output_tokens": 205}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-AMD", "usd": 0.001602783, "text": "{\"passages\": [13, 4]}", "stop": "end_turn", "input_tokens": 6966, "output_tokens": 852}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-capex-MSFT", "usd": 0.001858635, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 10862, "output_tokens": 292}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-equity-AMZN", "usd": 0.0017392064999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10485, "output_tokens": 193}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-ocf-BA", "usd": 0.0017770589999999999, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 9058, "output_tokens": 611}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-MSFT", "usd": 0.00156045, "text": "{\"passages\": [3, 6]}", "stop": "end_turn", "input_tokens": 6488, "output_tokens": 903}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-JNJ", "usd": 0.001147317, "text": "{\"passages\": [5, 7]}", "stop": "end_turn", "input_tokens": 6054, "output_tokens": 343}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-F", "usd": 0.0009033614999999999, "text": "{\"passages\": [6, 3]}", "stop": "end_turn", "input_tokens": 4167, "output_tokens": 420}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-emp-AMD", "usd": 0.0012015465, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7241, "output_tokens": 134}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-AMD", "usd": 0.0013483215, "text": "{\"passages\": [1, 6]}", "stop": "end_turn", "input_tokens": 7439, "output_tokens": 322}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-INTC", "usd": 0.001273389, "text": "{\"passages\": [2,5]}", "stop": "end_turn", "input_tokens": 6918, "output_tokens": 331}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-emp-GOOGL", "usd": 0.0015641580000000002, "text": "{\"passages\": [1, 4, 8]}", "stop": "end_turn", "input_tokens": 8832, "output_tokens": 323}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-GOOGL", "usd": 0.0016514505, "text": "{\"passages\": [1, 6]}", "stop": "end_turn", "input_tokens": 9537, "output_tokens": 288}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-emp-COST", "usd": 0.0015556605, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9261, "output_tokens": 202}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-COST", "usd": 0.0014896889999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8386, "output_tokens": 314}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-XOM", "usd": 0.001193358, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6696, "output_tokens": 257}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "A-aud-CAT", "usd": 0.0015343395, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8139, "output_tokens": 448}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-ni-AMD", "usd": 0.0019425285000000002, "text": "{\"passages\": [5]}", "stop": "end_turn", "input_tokens": 11577, "output_tokens": 249}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-rev-AMD", "usd": 0.0016724625000000002, "text": "{\"passages\": [5, 1]}", "stop": "end_turn", "input_tokens": 9377, "output_tokens": 362}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-rev-INTC", "usd": 0.00166551, "text": "{\"passages\": [1, 14]}", "stop": "end_turn", "input_tokens": 9532, "output_tokens": 312}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-ni-GOOGL", "usd": 0.001850292, "text": "{\"passages\": [1, 5]}", "stop": "end_turn", "input_tokens": 10164, "output_tokens": 453}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-rev-GOOGL", "usd": 0.0017537294999999998, "text": "{\"passages\": [1, 8]}", "stop": "end_turn", "input_tokens": 10427, "output_tokens": 231}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-ni-COST", "usd": 0.0016642739999999999, "text": "{\"passages\": [2, 3, 4, 8, 9, 11, 16]}", "stop": "end_turn", "input_tokens": 9752, "output_tokens": 255}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-rev-COST", "usd": 0.0015253785, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 9077, "output_tokens": 199}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-ni-XOM", "usd": 0.0020905395, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 11323, "output_tokens": 552}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "B-rev-CAT", "usd": 0.00189726, "text": "{\"passages\": [1, 2, 5]}", "stop": "end_turn", "input_tokens": 10972, "output_tokens": 327}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-emp-AMD", "usd": 0.0013446135, "text": "{\"passages\": [4, 5]}", "stop": "end_turn", "input_tokens": 7487, "output_tokens": 304}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-emp-GOOGL", "usd": 0.0013197390000000001, "text": "{\"passages\": [4, 7]}", "stop": "end_turn", "input_tokens": 7070, "output_tokens": 368}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-ni-GOOGL", "usd": 0.0015488625, "text": "{\"passages\": [6, 8]}", "stop": "end_turn", "input_tokens": 8221, "output_tokens": 451}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-emp-COST", "usd": 0.0015371205, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8801, "output_tokens": 287}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-ni-COST", "usd": 0.0015157995000000001, "text": "{\"passages\": [9, 19, 20]}", "stop": "end_turn", "input_tokens": 8415, "output_tokens": 349}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "C-ni-XOM", "usd": 0.0015615315, "text": "{\"passages\": [3, 7]}", "stop": "end_turn", "input_tokens": 8947, "output_tokens": 290}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-acid-AMD", "usd": 0.0013443045, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7453, "output_tokens": 312}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-margin-AMD", "usd": 0.001751721, "text": "{\"passages\": [11]}", "stop": "end_turn", "input_tokens": 10106, "output_tokens": 308}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-acid-INTC", "usd": 0.0014665140000000001, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7908, "output_tokens": 396}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-margin-INTC", "usd": 0.001674471, "text": "{\"passages\": [18, 14]}", "stop": "end_turn", "input_tokens": 9442, "output_tokens": 349}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-margin-GOOGL", "usd": 0.0015167265, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 8873, "output_tokens": 236}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-acid-COST", "usd": 0.001511628, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8468, "output_tokens": 329}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-margin-COST", "usd": 0.0017200485, "text": "{\"passages\": [6]}", "stop": "end_turn", "input_tokens": 9973, "output_tokens": 290}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-acid-CAT", "usd": 0.0017824665, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9829, "output_tokens": 427}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "P-margin-CAT", "usd": 0.0017755140000000002, "text": "{\"passages\": [3, 1]}", "stop": "end_turn", "input_tokens": 9452, "output_tokens": 510}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-INTC-intel-14a", "usd": 0.0015952125, "text": "{\"passages\": [1, 4, 2, 6, 9, 15, 19, 3]}", "stop": "end_turn", "input_tokens": 4601, "output_tokens": 1431}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-INTC-the-u-s-government-acqui", "usd": 0.0016190055, "text": "{\"passages\": [1, 3]}", "stop": "end_turn", "input_tokens": 6359, "output_tokens": 1030}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-AMD-a-guarantee-or-guarantee", "usd": 0.0012639645, "text": "{\"passages\": [21, 25]}", "stop": "end_turn", "input_tokens": 5449, "output_tokens": 683}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-mention-GOOGL-indebtedness", "usd": 0.0012729254999999998, "text": "{\"passages\": [3, 2, 11]}", "stop": "end_turn", "input_tokens": 4987, "output_tokens": 813}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "R-read-INTC", "usd": 0.0012414075, "text": "{\"passages\": [1, 3, 7]}", "stop": "end_turn", "input_tokens": 6383, "output_tokens": 413}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-holders-COST", "usd": 0.001388337, "text": "{\"passages\": [10, 13]}", "stop": "end_turn", "input_tokens": 8238, "output_tokens": 187}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-audsince-CAT", "usd": 0.0013376609999999998, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8094, "output_tokens": 141}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-rd-INTC", "usd": 0.0015939765, "text": "{\"passages\": [2,5]}", "stop": "end_turn", "input_tokens": 9113, "output_tokens": 301}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-assets-COST", "usd": 0.0015368115, "text": "{\"passages\": [4, 9]}", "stop": "end_turn", "input_tokens": 9095, "output_tokens": 213}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-capex-GOOGL", "usd": 0.0017481675, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9423, "output_tokens": 473}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-nav-CAT", "usd": 0.0018835095000000002, "text": "{\"passages\": [8, 5]}", "stop": "end_turn", "input_tokens": 10711, "output_tokens": 370}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-fcf-COST", "usd": 0.0016068000000000002, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 9112, "output_tokens": 322}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "N-L-02", "usd": 0.0011035934999999999, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6623, "output_tokens": 130}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "N-L-06", "usd": 0.0014815005000000001, "text": "{\"passages\": [15, 1, 2]}", "stop": "end_turn", "input_tokens": 7405, "output_tokens": 546}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "N-L-08", "usd": 0.0013308629999999998, "text": "{\"passages\": [1, 17]}", "stop": "end_turn", "input_tokens": 7798, "output_tokens": 204}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "N-L-11", "usd": 0.0017676344999999999, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 10925, "output_tokens": 129}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "M6-L-01", "usd": 0.001744614, "text": "{\"passages\": [1, 16, 3, 5, 19]}", "stop": "end_turn", "input_tokens": 9644, "output_tokens": 412}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "M6-L-11", "usd": 0.0014957145, "text": "{\"passages\": [3, 8, 1]}", "stop": "end_turn", "input_tokens": 7105, "output_tokens": 644}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "M6-L-12", "usd": 0.001343532, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 7620, "output_tokens": 269}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-holders-AAPL", "usd": 0.0016142160000000001, "text": "{\"passages\": [8]}", "stop": "end_turn", "input_tokens": 9908, "output_tokens": 135}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-holders-TSLA", "usd": 0.0015405195000000001, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9371, "output_tokens": 150}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-holders-LMT", "usd": 0.00144921, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8808, "output_tokens": 143}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-holders-PFE", "usd": 0.0014858265000000002, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 9093, "output_tokens": 131}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-audsince-PG", "usd": 0.0011124, "text": "{\"passages\": [2, 3]}", "stop": "end_turn", "input_tokens": 6584, "output_tokens": 154}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-A-audsince-MSFT", "usd": 0.0012417165, "text": "{\"passages\": [2]}", "stop": "end_turn", "input_tokens": 7689, "output_tokens": 87}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-ocf-NVDA", "usd": 0.0017056799999999998, "text": "{\"passages\": [1, 2]}", "stop": "end_turn", "input_tokens": 9872, "output_tokens": 292}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-tax-JPM", "usd": 0.0017467770000000001, "text": "{\"passages\": [4, 14, 7]}", "stop": "end_turn", "input_tokens": 9826, "output_tokens": 370}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-sbc-AAPL", "usd": 0.0015108555000000001, "text": "{\"passages\": [4]}", "stop": "end_turn", "input_tokens": 8975, "output_tokens": 201}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-assets-CVX", "usd": 0.0017552745, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10329, "output_tokens": 258}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-B-goodwill-JNJ", "usd": 0.0017889555, "text": "{\"passages\": [3, 2]}", "stop": "end_turn", "input_tokens": 10643, "output_tokens": 234}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-holders-JPM", "usd": 0.0017336444999999999, "text": "{\"passages\": [4, 1]}", "stop": "end_turn", "input_tokens": 9581, "output_tokens": 410}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-holders-JNJ", "usd": 0.001579299, "text": "{\"passages\": [2, 1]}", "stop": "end_turn", "input_tokens": 9006, "output_tokens": 304}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-C-rd-MSFT", "usd": 0.0014407125000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 8665, "output_tokens": 165}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-nav-NVDA", "usd": 0.0016724625000000002, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 9901, "output_tokens": 231}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-nav-PG", "usd": 0.001748631, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 10598, "output_tokens": 180}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-nav-F", "usd": 0.0019332585, "text": "{\"passages\": [1, 6]}", "stop": "end_turn", "input_tokens": 11029, "output_tokens": 371}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-fcf-WMT", "usd": 0.0018988050000000002, "text": "{\"passages\": [1, 6]}", "stop": "end_turn", "input_tokens": 10274, "output_tokens": 504}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-P-fcf-JNJ", "usd": 0.001846584, "text": "{\"passages\": [3, 1]}", "stop": "end_turn", "input_tokens": 10512, "output_tokens": 360}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-NVDA", "usd": 0.0013545014999999999, "text": "{\"passages\": [18, 6]}", "stop": "end_turn", "input_tokens": 6939, "output_tokens": 457}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-AAPL", "usd": 0.0012231765, "text": "{\"passages\": [17, 14]}", "stop": "end_turn", "input_tokens": 5801, "output_tokens": 529}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-mention-CVX", "usd": 0.0015386655, "text": "{\"passages\": [6, 14, 1]}", "stop": "end_turn", "input_tokens": 6015, "output_tokens": 986}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-read-BA", "usd": 0.0014302065, "text": "{\"passages\": [3]}", "stop": "end_turn", "input_tokens": 7845, "output_tokens": 353}
+{"model": "openai.gpt-oss-120b-1:0", "prompt": 2, "qid": "T-R-read-PFE", "usd": 0.001394826, "text": "{\"passages\": [1]}", "stop": "end_turn", "input_tokens": 6900, "output_tokens": 532}

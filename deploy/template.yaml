@@ -1,0 +1,477 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  proc-risk-assess-demo on AWS (M3, research R14). One t4g.small instance, switched on by the
+  owner when needed and stopped after 4 hours. The owner deploys this template; no
+  agent runs it. Facts and sources: docs/DECISIONS.md, D35.
+
+# Everything the owner types at "Create stack". None of these values is written in the
+# repository (AGENTS.md rules 1 and 2).
+Parameters:
+  AlertEmail:
+    Type: String
+    NoEcho: true
+    Description: Email address for the Budget alert and stop action. Hidden in the console.
+    AllowedPattern: "^[^@\\s]+[@][^@\\s]+[.][^@\\s]+$"
+  DomainName:
+    Type: String
+    Description: The demo's address, a subdomain of the domain bought at Porkbun, for example riskfilings.demo-name.com
+    AllowedPattern: "^([a-z0-9-]+[.])+[a-z]{2,}$"
+  HostedZoneId:
+    Type: AWS::Route53::HostedZone::Id
+    Description: The hosted zone of that domain (made by hand in deploy/DOMAIN_STEPS.md, not by this stack).
+  GitHubOwner:
+    Type: String
+    Description: The GitHub account that owns the repository.
+    AllowedPattern: "^[A-Za-z0-9-]+$"
+  GitHubOwnerId:
+    Type: String
+    Description: The numeric ID of that account (gh api repos/OWNER/proc-risk-assess-demo, owner.id).
+    AllowedPattern: "^[0-9]+$"
+  GitHubRepoId:
+    Type: String
+    Description: The numeric ID of the repository (the same call, id).
+    AllowedPattern: "^[0-9]+$"
+  ExistingOidcProviderArn:
+    Type: String
+    Default: ""
+    Description: Leave empty to create the GitHub OIDC provider. Fill in only if the account has one.
+  AnswerModel:
+    Type: String
+    Default: deepseek.v3.2
+    Description: ANSWER_MODEL, the same value as in .env.example.
+  EmbedModel:
+    Type: String
+    Default: amazon.titan-embed-text-v2:0
+    Description: EMBED_MODEL, the same value as in .env.example.
+  LatestAmiId:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-arm64
+    Description: The latest Amazon Linux 2023 image for arm64, from the AWS public parameter.
+
+Conditions:
+  CreateOidcProvider: !Equals [!Ref ExistingOidcProviderArn, ""]
+
+Resources:
+  # GitHub Actions pushes the API image from main (the push-image job in checks.yml).
+  GitHubOidcProvider:
+    Type: AWS::IAM::OIDCProvider
+    Condition: CreateOidcProvider
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList:
+        - sts.amazonaws.com
+
+  # The trust is the real gate: a pull request could edit the workflow, but its token's
+  # subject is not main. Repositories created after 15 Jul 2026 get the subject with owner
+  # and repository IDs (GitHub OIDC reference).
+  PushRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: GitHub Actions pushes the API image from main only.
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: sts:AssumeRoleWithWebIdentity
+            Principal:
+              Federated: !If
+                - CreateOidcProvider
+                - !GetAtt GitHubOidcProvider.Arn
+                - !Ref ExistingOidcProviderArn
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: !Sub "repo:${GitHubOwner}@${GitHubOwnerId}/proc-risk-assess-demo@${GitHubRepoId}:ref:refs/heads/main"
+      Policies:
+        - PolicyName: push-image
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                Resource: "*"
+              - Effect: Allow
+                Action:
+                  - ecr:BatchCheckLayerAvailability
+                  - ecr:InitiateLayerUpload
+                  - ecr:UploadLayerPart
+                  - ecr:CompleteLayerUpload
+                  - ecr:PutImage
+                  - ecr:BatchGetImage
+                Resource: !GetAtt ImageRepository.Arn
+
+  # Tags are commit SHAs, so a tag never moves. Only the newest 5 images are kept.
+  ImageRepository:
+    Type: AWS::ECR::Repository
+    Properties:
+      ImageTagMutability: IMMUTABLE
+      LifecyclePolicy:
+        LifecyclePolicyText: >-
+          {"rules":[{"rulePriority":1,"description":"Keep only the newest 5 images",
+          "selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":5},
+          "action":{"type":"expire"}}]}
+
+  # The database dump, uploaded once by the owner and restored by restore_db.sh (T013).
+  DumpBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+
+  # The instance role (research R5). The two SecureString parameters use the AWS managed key
+  # aws/ssm, whose key policy already lets every role in the account decrypt, so no kms
+  # statement is needed. The third, the chosen image tag, is a String and needs no key. Note: AmazonSSMManagedInstanceCore also allows ssm:GetParameter on
+  # every parameter (D35).
+  InstanceRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: The demo instance reads its settings, the dump and the image, and calls two models.
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub "arn:${AWS::Partition}:iam::aws:policy/AmazonSSMManagedInstanceCore"
+      Policies:
+        - PolicyName: demo-instance
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/${AnswerModel}"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/${EmbedModel}"
+              - Effect: Allow
+                Action: ssm:GetParameter
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/proc-risk-assess/access-code"
+                  - !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/proc-risk-assess/db-password"
+                  - !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/proc-risk-assess/image-tag"
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub "${DumpBucket.Arn}/*"
+              - Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                Resource: "*"
+              - Effect: Allow
+                Action:
+                  - ecr:BatchGetImage
+                  - ecr:GetDownloadUrlForLayer
+                  - ecr:BatchCheckLayerAvailability
+                Resource: !GetAtt ImageRepository.Arn
+
+  InstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles:
+        - !Ref InstanceRole
+
+  # Caddy answers on 80 (certificate check and redirect) and 443. No SSH: Session Manager only.
+  SecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: HTTP and HTTPS only
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+
+  # Shutdown from the operating system stops the instance (the 4-hour stop unit, R7, D37). The
+  # containers reach the role through the metadata service, which needs a hop limit of 2.
+  # No VPC or subnet is named: the instance uses the region's default VPC, which must exist.
+  # The user data runs once, at the first boot [read: EC2 user data]. It enables the 4-hour
+  # stop unit first, then installs Docker, a checked Compose release and a systemd unit that
+  # runs procrisk-start on every boot (T013, D37). The scripts use $name, never the braced
+  # form, because Fn::Sub replaces every one. A later change to the user data reaches only a
+  # new instance: on a restart, "user data scripts are not run" [read: EC2 user guide].
+  Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: t4g.small
+      # T4g starts in "unlimited" mode by default ("Default: ... unlimited (T3/T3a/T4g)" [read:
+      # CFN AWS::EC2::Instance]), which bills surplus CPU credits. Standard mode slows the CPU
+      # instead (security review 2, finding 4).
+      CreditSpecification:
+        CPUCredits: standard
+      ImageId: !Ref LatestAmiId
+      IamInstanceProfile: !Ref InstanceProfile
+      SecurityGroupIds:
+        - !GetAtt SecurityGroup.GroupId
+      InstanceInitiatedShutdownBehavior: stop
+      MetadataOptions:
+        HttpEndpoint: enabled
+        HttpTokens: required
+        HttpPutResponseHopLimit: 2
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs:
+            VolumeType: gp3
+            VolumeSize: 16
+            Encrypted: true
+            DeleteOnTermination: true
+      Tags:
+        - Key: Name
+          Value: proc-risk-assess-demo
+      UserData:
+        Fn::Base64: !Sub |
+          #cloud-config
+          write_files:
+            - path: /etc/procrisk/stack.env
+              permissions: "0644"
+              content: |
+                AWS_REGION=${AWS::Region}
+                ECR_REGISTRY=${AWS::AccountId}.dkr.ecr.${AWS::Region}.amazonaws.com
+                ECR_REPOSITORY=${ImageRepository}
+                DUMP_BUCKET=${DumpBucket}
+                DOMAIN=${DomainName}
+            - path: /usr/local/bin/procrisk-install
+              permissions: "0755"
+              content: |
+                #!/bin/bash
+                set -euo pipefail
+                # First boot only: Docker, a checked Compose release, and the start unit.
+                dnf install -y docker
+                tmp=$(mktemp)
+                curl -fsSL -o "$tmp" https://github.com/docker/compose/releases/download/v5.8.0/docker-compose-linux-aarch64
+                echo "1a9c918b2fb49b9c87f0018c64b5abd0d30715155e98dc939779fbaee6c414d3  $tmp" | sha256sum -c -
+                mkdir -p /usr/local/lib/docker/cli-plugins
+                install -m 0755 "$tmp" /usr/local/lib/docker/cli-plugins/docker-compose
+                rm -f "$tmp"
+                systemctl daemon-reload
+                systemctl enable docker procrisk.service
+                systemctl start --no-block procrisk.service
+            - path: /usr/local/bin/procrisk-start
+              permissions: "0755"
+              content: |
+                #!/bin/bash
+                set -euo pipefail
+                # Every boot (procrisk.service). The 4-hour stop is procrisk-stop.service,
+                # which does not depend on Docker or on this script (research R7).
+                stack_env=/etc/procrisk/stack.env
+                deploy_dir=/opt/procrisk
+                if [ $# -ge 2 ]; then stack_env=$1; deploy_dir=$2; fi
+                set -a
+                . "$stack_env"
+                set +a
+                # Only the commit the owner chose runs, not simply the newest push to main
+                # (security review 2, finding 1). The push job tags each image with its commit.
+                # Only ParameterNotFound means "not chosen yet". Any other error (access denied
+                # on a replaced instance before the Elastic IP moves, throttling, no network)
+                # is reported, and nothing starts (PR #71 and #72 reviews).
+                err=$(mktemp)
+                if tag=$(aws ssm get-parameter --region "$AWS_REGION" --name /proc-risk-assess/image-tag --query Parameter.Value --output text 2>"$err"); then
+                  rm -f "$err"
+                elif grep -q ParameterNotFound "$err"; then
+                  rm -f "$err"
+                  echo "procrisk: no image tag chosen yet; the 4-hour stop still applies"
+                  exit 0
+                else
+                  cat "$err" >&2
+                  rm -f "$err"
+                  echo "procrisk: could not read the image tag; nothing started. After an instance replacement, restart it once" >&2
+                  exit 1
+                fi
+                if ! [[ "$tag" =~ ^[0-9a-f]{40}$ ]]; then
+                  echo "procrisk: the image tag is not a commit hash (check that the parameter is type String); nothing started" >&2
+                  exit 1
+                fi
+                aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS --password-stdin "$ECR_REGISTRY"
+                image="$ECR_REGISTRY/$ECR_REPOSITORY:$tag"
+                docker pull "$image"
+                cid=""
+                trap 'docker rm "$cid" >/dev/null 2>&1 || true' EXIT
+                cid=$(docker create "$image")
+                rm -rf "$deploy_dir"
+                mkdir -p "$deploy_dir"
+                docker cp "$cid:/app/deploy/." "$deploy_dir"
+                docker rm "$cid"
+                cid=""
+                API_IMAGE="$image" bash "$deploy_dir/boot.sh"
+            - path: /etc/systemd/system/procrisk.service
+              permissions: "0644"
+              content: |
+                [Unit]
+                Description=Start the proc-risk-assess demo on every boot
+                Wants=network-online.target
+                Requires=docker.service
+                After=network-online.target docker.service
+                # Tries again after a failure, about 10 seconds apart, at most 12 starts per
+                # boot: the window is the instance's 4-hour life. The network may not be
+                # usable yet at boot (D48).
+                StartLimitIntervalSec=14400
+                StartLimitBurst=12
+
+                [Service]
+                Type=oneshot
+                Environment=HOME=/root
+                ExecStart=/usr/local/bin/procrisk-start
+                Restart=on-failure
+                RestartSec=10s
+
+                [Install]
+                WantedBy=multi-user.target
+            - path: /etc/systemd/system/procrisk-stop.service
+              permissions: "0644"
+              content: |
+                [Unit]
+                Description=Stop the instance 4 hours after every boot
+                After=systemd-logind.service
+
+                [Service]
+                Type=oneshot
+                ExecStart=/usr/sbin/shutdown -h +240
+
+                [Install]
+                WantedBy=multi-user.target
+          runcmd:
+            - [shutdown, -h, "+240"]
+            - [systemctl, daemon-reload]
+            - [systemctl, enable, procrisk-stop.service]
+            - [/usr/local/bin/procrisk-install]
+
+  ElasticIp:
+    Type: AWS::EC2::EIP
+    Properties:
+      Domain: vpc
+      InstanceId: !Ref Instance
+
+  # Stolen instance credentials must not work from anywhere but the instance's own address
+  # (security review 2, finding 2). The shape follows AWS's example, which does not deny
+  # requests made through forward access sessions (for example KMS for a SecureString), because
+  # they keep the original address [read: IAM "Deny access to AWS based on the source IP",
+  # 27 Nov 2026]. A separate policy, not inline on the role:
+  # the Elastic IP refers to the Instance, which needs the role, so inline would be a loop.
+  InstanceRoleSourceIp:
+    Type: AWS::IAM::RolePolicy
+    Properties:
+      RoleName: !Ref InstanceRole
+      PolicyName: only-from-the-elastic-ip
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Deny
+            Action: "*"
+            Resource: "*"
+            Condition:
+              NotIpAddress:
+                aws:SourceIp: !Sub "${ElasticIp.PublicIp}/32"
+
+  DnsRecord:
+    Type: AWS::Route53::RecordSet
+    Properties:
+      HostedZoneId: !Ref HostedZoneId
+      Name: !Ref DomainName
+      Type: A
+      TTL: "300"
+      ResourceRecords:
+        - !GetAtt ElasticIp.PublicIp
+
+  # A backstop only: billing data lags, so the 4-hour stop is the main control (R7). It counts
+  # usage before Free plan credits and refunds: both are included by default, which would keep
+  # the net cost near zero while credits last. It needs no domain filter: the domain is bought at
+  # Porkbun, outside AWS, so its charge never reaches this Budget (D39).
+  Budget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget:
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit:
+          Amount: 12
+          Unit: USD
+        CostTypes:
+          IncludeCredit: false
+          IncludeRefund: false
+      NotificationsWithSubscribers:
+        - Notification:
+            NotificationType: ACTUAL
+            ComparisonOperator: GREATER_THAN
+            Threshold: 50
+            ThresholdType: PERCENTAGE
+          Subscribers:
+            - SubscriptionType: EMAIL
+              Address: !Ref AlertEmail
+
+  # The managed policy allows starting and stopping any EC2 or RDS instance in the account, but
+  # only through Systems Manager, with the AWS start and stop documents.
+  BudgetActionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: AWS Budgets stops the demo instance when the month passes USD 12.
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: budgets.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:budgets::${AWS::AccountId}:budget/*"
+      ManagedPolicyArns:
+        - !Sub "arn:${AWS::Partition}:iam::aws:policy/AWSBudgetsActions_RolePolicyForResourceAdministrationWithSSM"
+
+  StopAction:
+    Type: AWS::Budgets::BudgetsAction
+    Properties:
+      BudgetName: !Ref Budget
+      ActionType: RUN_SSM_DOCUMENTS
+      ApprovalModel: AUTOMATIC
+      NotificationType: ACTUAL
+      ActionThreshold:
+        Type: PERCENTAGE
+        Value: 100
+      Definition:
+        SsmActionDefinition:
+          Subtype: STOP_EC2_INSTANCES
+          Region: !Ref AWS::Region
+          InstanceIds:
+            - !Ref Instance
+      ExecutionRoleArn: !GetAtt BudgetActionRole.Arn
+      Subscribers:
+        - Type: EMAIL
+          Address: !Ref AlertEmail
+
+Outputs:
+  InstanceId:
+    Description: Start and stop this instance in the EC2 console.
+    Value: !Ref Instance
+  PublicIp:
+    Description: The fixed address the domain points at.
+    Value: !GetAtt ElasticIp.PublicIp
+  PushRoleArn:
+    Description: Set as the repository secret AWS_PUSH_ROLE_ARN (T019).
+    Value: !GetAtt PushRole.Arn
+  ImageRepositoryName:
+    Description: Set as the repository variable ECR_REPOSITORY (T019).
+    Value: !Ref ImageRepository
+  DumpBucketName:
+    Description: Upload the database dump here (T019).
+    Value: !Ref DumpBucket
+  AccessCodeParameter:
+    Description: Create this SecureString parameter by hand before the first start.
+    Value: /proc-risk-assess/access-code
+  DbPasswordParameter:
+    Description: Create this SecureString parameter by hand before the first start.
+    Value: /proc-risk-assess/db-password

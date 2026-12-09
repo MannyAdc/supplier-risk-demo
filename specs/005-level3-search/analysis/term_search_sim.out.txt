@@ -1,0 +1,21 @@
+﻿N-M-01 JNJ 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-02 F 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-02 INTC 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-02 PFE 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-04 CAT 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-04 INTC 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-05 TSLA 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-M-10 XOM 2025: 5 matching chunks, the key's passage is number 3 by rank
+N-M-11 JPM 2024: 2 matching chunks, the key's passage is number 1 by rank
+N-M-12 MSFT 2026: 1 matching chunks, the key's passage is number 1 by rank
+N-M-15 CVX 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-T-02 LMT 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-T-08 GOOGL 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-T-09 GOOGL 2024: 1 matching chunks, the key's passage is number 1 by rank
+N-T-11 JNJ 2024: 24 matching chunks, the key's passage is number 13 by rank
+N-T-15 INTC 2025: 1 matching chunks, the key's passage is number 1 by rank
+N-L-15 INTC 2025: 3 matching chunks, the key's passage is number 1 by rank
+N-L-15 NVDA 2026: 2 matching chunks, the key's passage is number 1 by rank
+
+found by exact term search: 18 of 18 missed filings; hits per filing: min 1, median 1, max 24
+evidence chunk within the first 4: 17 of 18

@@ -1,0 +1,66 @@
+== T018: Level 3 on the 148 development questions, run 20261125_1858_level3 (main at d6d7a05)
+== python scripts/score_answers.py eval/runs/20261125_0923_level1_deepseek.v3.2.jsonl
+type     n  correct  refused  format  quotes  found  in chunk
+A       29     0.90        3       0      40   0.82      0.72
+B       34     0.97        1       0      50   0.94      0.66
+C       28     0.93        0       0      53   0.98      0.94
+D        8     0.00        0       1      12   1.00      0.75
+P       31     0.81        0       0      78   0.86      0.71
+R       18     0.67        0       0      33   0.88      0.85
+Tokens in/out: 616825 24867
+D: company recall 0.24, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 3 supported, 3 unsupported, 1 named nothing, 1 skipped (refused or malformed), of 8 questions
+R: quote from its own filing for every named company or filing: 9 supported, 0 unsupported, 6 named nothing, 0 skipped (refused or malformed), of 15 questions
+== python scripts/score_answers.py eval/runs/20261125_0932_level2_deepseek.v3.2.jsonl
+type     n  correct  refused  format  quotes  found  in chunk
+A       29     0.97        1       0      47   0.81      0.77
+B       34     1.00        0       0      52   0.98      0.90
+C       28     1.00        0       0      55   1.00      0.84
+D        8     0.00        0       0      18   1.00      1.00
+P       31     0.87        0       0      76   0.72      0.66
+R       18     0.61        0       1      28   1.00      0.86
+Tokens in/out: 626137 24191
+D: company recall 0.35, wrong companies per question 0.00 (8 questions)
+D: quote from its own filing for every named company or filing: 4 supported, 2 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 8 questions
+R: quote from its own filing for every named company or filing: 11 supported, 0 unsupported, 3 named nothing, 1 skipped (refused or malformed), of 15 questions
+== python scripts/score_answers.py eval/runs/20261125_1858_level3_deepseek.v3.2.jsonl
+type     n  correct  refused  format  quotes  found  in chunk
+A       29     0.97        1       0      46   0.80      0.74
+B       34     1.00        0       0      47   0.91      0.85
+C       28     1.00        0       0      53   1.00      0.91
+D        8     0.88        0       0      45   1.00      1.00
+P       31     0.87        0       0      79   0.70      0.63
+R       18     0.94        0       0      22   1.00      1.00
+Tokens in/out: 1298167 28405
+D: company recall 1.00, wrong companies per question 0.12 (8 questions)
+D: quote from its own filing for every named company or filing: 8 supported, 0 unsupported, 0 named nothing, 0 skipped (refused or malformed), of 8 questions
+R: quote from its own filing for every named company or filing: 13 supported, 0 unsupported, 2 named nothing, 0 skipped (refused or malformed), of 15 questions
+== python scripts/compare_runs.py eval/runs/20261125_1858_level3_deepseek.v3.2.jsonl eval/runs/20261125_0932_level2_deepseek.v3.2.jsonl
+Paths: {'level2': 125, 'many': 8, 'two_years': 15}
+Correct per type (Level 3): A 28 of 29, B 34 of 34, C 28 of 28, D 7 of 8, P 27 of 31, R 17 of 18
+SC-001: both 5 of 5, only newer year 6 of 6
+Questions whose result changed against Level 2:
+  D-tsmc: Level 2 wrong, Level 3 right
+  D-ira: Level 2 wrong, Level 3 right
+  D-rare-earth: Level 2 wrong, Level 3 right
+  D-ukraine: Level 2 wrong, Level 3 right
+  D-israel: Level 2 wrong, Level 3 right
+  D-nuclear: Level 2 wrong, Level 3 right
+  D-quantum: Level 2 wrong, Level 3 right
+  P-acid-WMT: Level 2 wrong, Level 3 right
+  P-acid-JNJ: Level 2 right, Level 3 wrong
+  R-mention-NVDA-openai: Level 2 wrong, Level 3 right
+  R-mention-AAPL-artificial-intelligence: Level 2 wrong, Level 3 right
+  R-mention-GOOGL-indebtedness: Level 2 wrong, Level 3 right
+  R-mention-WMT-climate-change: Level 2 wrong, Level 3 right
+  R-mention-F-tariffs: Level 2 wrong, Level 3 right
+  R-mention-XOM-pioneer-pioneer-natural-: Level 2 wrong, Level 3 right
+Judge steps with a cleaned chunk id: 7. Rejected judge replies: 0.
+Cost per type in USD, from tokens (Level 2 / Level 3, Level 3 model calls):
+  A: 0.0711 / 0.0709 (29 calls)
+  B: 0.1173 / 0.1166 (34 calls)
+  C: 0.0919 / 0.0915 (28 calls)
+  D: 0.0202 / 0.4149 (215 calls)
+  P: 0.1017 / 0.1015 (31 calls)
+  R: 0.0438 / 0.0876 (47 calls)
+Total: Level 2 USD 0.4459, Level 3 USD 0.8831 (384 calls)

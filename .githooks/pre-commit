@@ -1,0 +1,58 @@
+#!/bin/sh
+# Before every commit: scan the staged changes for keys and personal data,
+# then run the tests. Activate once per checkout (the owner does this):
+#   git config core.hooksPath .githooks
+
+top=$(git rev-parse --show-toplevel)
+if [ -x "$top/.venv/Scripts/python.exe" ]; then
+    py="$top/.venv/Scripts/python.exe"
+elif [ -x "$top/.venv/bin/python" ]; then
+    py="$top/.venv/bin/python"
+else
+    py=python3
+fi
+"$py" -c "" 2>/dev/null || {
+    echo "pre-commit: refused, no working Python found (tried $py). Create .venv first." >&2
+    exit 1
+}
+
+"$py" "$top/scripts/check_secrets.py" --staged || {
+    echo "pre-commit: refused, see check_secrets findings above." >&2
+    exit 1
+}
+# The commit's author and committer addresses (specs/012-commit-identity-guard). The message is checked by commit-msg.
+"$py" "$top/scripts/check_secrets.py" --identity || {
+    echo "pre-commit: refused, the commit's address is not allowed (see above)." >&2
+    exit 1
+}
+# gitleaks knows many more kinds of secrets. Its rules are in .gitleaks.toml, and it hides the value it finds.
+command -v gitleaks >/dev/null 2>&1 || {
+    echo "pre-commit: refused, gitleaks is not installed. Run: winget install --id Gitleaks.Gitleaks --exact" >&2
+    exit 1
+}
+gitleaks git --pre-commit --staged --redact --verbose --no-banner . >&2 || {
+    echo "pre-commit: refused, gitleaks found a possible secret (see above)." >&2
+    exit 1
+}
+# A red commit (AGENTS.md, "Red, then green") holds only test files and is
+# expected to fail, so the test run is skipped for it. The scan above still ran.
+# Deletions and moves count as changes outside tests/ (see check_secrets.py).
+if "$py" "$top/scripts/check_secrets.py" --only-tests-staged; then
+    echo "pre-commit: only test files staged (red commit), tests not run." >&2
+    exit 0
+fi
+# Git exports variables such as GIT_DIR to hooks, and a hook that runs git
+# elsewhere should clear them (githooks manual). From a linked worktree they
+# are absolute, so a test that runs git in a temporary folder changed the real
+# repository (BUILD_LOG.md, 28 Nov 2026). The scan above needs them. The tests
+# run without any GIT_ variable.
+for name in $(env | sed -n 's/^\(GIT_[A-Za-z0-9_]*\)=.*/\1/p'); do
+    unset "$name"
+done
+# Git already starts hooks in the root of the working tree. Change to it again,
+# so that without GIT_DIR the tests find the repository from the folder alone.
+cd "$top" || exit 1
+"$py" -m pytest -q -p no:cacheprovider "$top/tests" >/dev/null 2>&1 || {
+    echo "pre-commit: refused, tests fail. Run: $py -m pytest -q" >&2
+    exit 1
+}

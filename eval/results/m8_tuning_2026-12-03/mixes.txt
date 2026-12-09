@@ -1,0 +1,36 @@
+131 tuning questions, versions today, p1000, p500. The same text as today's search.
+equal weights: 109 -> 115 of 131, wins 13, losses 7, p = 0.26, new
+vector weight 2: 109 -> 115 of 131, wins 13, losses 7, p = 0.26, new
+vectors only: 109 -> 112 of 131, wins 10, losses 7, p = 0.63, new
+vector weight 2, 200 candidates: 109 -> 117 of 131, wins 13, losses 5, p = 0.096, new
+
+131 tuning questions, versions today, tables. The same text as today's search.
+equal weights: 109 -> 113 of 131, wins 10, losses 6, p = 0.45, new
+vector weight 2: 109 -> 112 of 131, wins 11, losses 8, p = 0.65, new
+vectors only: 109 -> 109 of 131, wins 8, losses 8, p = 1, keep old
+vector weight 2, 200 candidates: 109 -> 113 of 131, wins 11, losses 7, p = 0.48, new
+
+131 tuning questions, versions today, tables, p500. The same text as today's search.
+equal weights: 109 -> 119 of 131, wins 14, losses 4, p = 0.031, new
+vector weight 2: 109 -> 119 of 131, wins 15, losses 5, p = 0.041, new
+vectors only: 109 -> 115 of 131, wins 12, losses 6, p = 0.24, new
+vector weight 2, 200 candidates: 109 -> 120 of 131, wins 15, losses 4, p = 0.019, new
+
+131 tuning questions, versions today, p1000. The same text as today's search.
+equal weights: 109 -> 111 of 131, wins 12, losses 10, p = 0.83, keep old
+vector weight 2: 109 -> 112 of 131, wins 10, losses 7, p = 0.63, new
+vectors only: 109 -> 110 of 131, wins 9, losses 8, p = 1, keep old
+vector weight 2, 200 candidates: 109 -> 113 of 131, wins 10, losses 6, p = 0.45, new
+
+131 tuning questions, versions today, p500. The same text as today's search.
+equal weights: 109 -> 115 of 131, wins 12, losses 6, p = 0.24, new
+vector weight 2: 109 -> 116 of 131, wins 13, losses 6, p = 0.17, new
+vectors only: 109 -> 115 of 131, wins 11, losses 5, p = 0.21, new
+vector weight 2, 200 candidates: 109 -> 117 of 131, wins 13, losses 5, p = 0.096, new
+
+131 tuning questions, versions tables, p500. The same text as today's search.
+equal weights: 109 -> 114 of 131, wins 18, losses 13, p = 0.47, new
+vector weight 2: 109 -> 115 of 131, wins 19, losses 13, p = 0.38, new
+vectors only: 109 -> 111 of 131, wins 18, losses 16, p = 0.86, keep old
+vector weight 2, 200 candidates: 109 -> 117 of 131, wins 19, losses 11, p = 0.2, new
+

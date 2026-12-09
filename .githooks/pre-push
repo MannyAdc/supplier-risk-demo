@@ -1,0 +1,58 @@
+#!/bin/sh
+# Refuse any push to main and any branch deletion from this checkout, and scan
+# the commits a push would send. Git runs this before every push, whatever tool
+# or agent started it.
+# Activate once per checkout:  git config core.hooksPath .githooks
+#
+# main changes only through pull requests, merged by the owner on GitHub
+# (AGENTS.md, "Branches, commits and pull requests").
+#
+# Git passes the remote's name as $1 (the URL itself for a push to a URL), the URL
+# of this push as $2 (it runs the hook once for each push URL) and one line per ref
+# on stdin:
+#   <local ref> <local sha> <remote ref> <remote sha>
+# The fields are read from the right, because a source such as
+# "feat@{0 seconds ago}" holds spaces.
+
+zero="0000000000000000000000000000000000000000"
+input=$(cat)
+status=0
+while read -r line; do
+    [ -z "$line" ] && continue
+    rest=${line% *}
+    remote_ref=${rest##* }
+    rest=${rest% *}
+    local_sha=${rest##* }
+    if [ "$remote_ref" = "refs/heads/main" ]; then
+        echo "pre-push: refused, '$remote_ref' changes only through a pull request merged on GitHub." >&2
+        status=1
+    elif [ "$local_sha" = "$zero" ]; then
+        echo "pre-push: refused, deleting '$remote_ref' is the owner's decision." >&2
+        status=1
+    fi
+done <<EOF
+$input
+EOF
+[ $status -ne 0 ] && exit $status
+
+# Every commit the push would send that the URL does not have yet: its stored
+# message, author and committer, with the rules of --last-commit. It reads what
+# git stored, so git's cleanup, settings and HOME do not change it
+# (specs/015-pre-push-message-scan).
+top=$(git rev-parse --show-toplevel)
+if [ -x "$top/.venv/Scripts/python.exe" ]; then
+    py="$top/.venv/Scripts/python.exe"
+elif [ -x "$top/.venv/bin/python" ]; then
+    py="$top/.venv/bin/python"
+else
+    py=python3
+fi
+"$py" -c "" 2>/dev/null || {
+    echo "pre-push: refused, no working Python found (tried $py). Create .venv first." >&2
+    exit 1
+}
+printf '%s\n' "$input" | "$py" "$top/scripts/check_secrets.py" --push "$2" || {
+    echo "pre-push: refused, see check_secrets findings above." >&2
+    exit 1
+}
+exit 0

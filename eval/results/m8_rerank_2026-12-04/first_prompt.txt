@@ -1,0 +1,16 @@
+The re-ranking test (specs/007-search-tuning/rerank.md), first prompt, 4 Dec 2026. Output of scripts/m8_rerank.py.
+
+Tuning questions:
+openai.gpt-oss-120b-1:0: 131 questions, found 120 -> 125, wins 5, losses 0, p = 0.062
+  replies that could not be used: 4
+  wins and losses by source: draft +4 -0; m5 +1 -0
+Spent in all: USD 0.1958 of 0.50
+
+Confirmation, INVALID (8 of 88 replies could not be used, more than 5%):
+openai.gpt-oss-120b-1:0, step 1 questions, against the fixed setting without re-ranking, same text per question:
+A: 58 questions, found 52 -> 54, wins 2, losses 0, p = 0.5
+D: 30 questions, found 24 -> 25, wins 1, losses 0, p = 1
+all: 88 questions, found 76 -> 79, wins 3, losses 0, p = 0.25
+replies that could not be used: 8
+The re-ranker decides nothing (missing or unusable replies).
+Spent in all: USD 0.3292 of 0.50

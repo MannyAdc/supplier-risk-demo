@@ -1,0 +1,1226 @@
+{
+ "audits": [
+  {
+   "id": "N-M-05",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Carmakers in the index are F and TSLA only. Latest filings are F_FY2025 and TSLA_FY2025. Searched case-insensitive: GDPR, General Data Protection, data protection regulation, data protection law, privacy regulation, European Union near privacy. Also searched Ford FY2025 for privacy, personal data, personal information, Data Act. Checked Ford FY2024 for contrast.",
+   "reason": "Tesla's latest 10-K names the GDPR. Ford's latest (FY2025) 10-K does not. Its privacy risk factor at line 445 speaks only of laws 'in the United States and other countries' with no named regulation. Ford's FY2024 10-K did name the EU and UK GDPR (line 441), so a key built on the older filing would differ, but the question says latest. The set {TSLA} is right.",
+   "evidence": [
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 368,
+     "quote": "the General Data Protection Regulation applies to the processing of personal information"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 445,
+     "quote": "regulations in the United States and other countries relating to the collection, use, transfer"
+    },
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 441,
+     "quote": "such as the EU\u2019s and the U.K.\u2019s General Data Protection Regulations"
+    }
+   ]
+  },
+  {
+   "id": "N-M-13",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Newest 10-K of each: AAPL_FY2026, MSFT_FY2026, GOOGL_FY2025, AMZN_FY2025 (and AMZN_FY2024). Searched case-insensitive: Digital Markets, \\bDMA\\b, gatekeeper, Digital Services Act, European Commission, digital market, competition law, antitrust.",
+   "reason": "All three evidence passages exist and name the EU Digital Markets Act. Apple also uses the abbreviation DMA many times (lines 253 to 296). Amazon never names the Act or the DMA. Its closest wording is a general reference to regulators targeting online 'gatekeepers' (line 304), which is the DMA's concept but names no law and no EU. That is not a reference to the Act, so AMZN is correctly left out.",
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 253,
+     "quote": "as it seeks to comply with the Digital Markets Act (\u201cDMA\u201d)"
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 261,
+     "quote": "required by the European Union (\u201cEU\u201d) Digital Markets Act and the EU Digital Services Act"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 301,
+     "quote": "including the Digital Markets Act in the European Union (EU)"
+    },
+    {
+     "file": "AMZN_FY2025_0001018724-26-000004.txt",
+     "line": 304,
+     "quote": "companies they have characterized to be online \u201cgatekeepers\u201d"
+    }
+   ]
+  },
+  {
+   "id": "N-T-05",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "XOM_FY2025 and XOM_FY2024 (the two highest fiscal years). Searched case-insensitive: ransom, malware, extortion, cyber attack / cyber-attack, cybersecurity incident, cyber threat, hack, unauthorized access, and all lines with 'cyber' (11 per filing).",
+   "reason": "Neither filing uses 'ransom' in any form, nor malware or extortion. Both cybersecurity risk factors speak only in general terms of 'attempted cybersecurity disruptions' from state-sponsored actors and of data being altered, lost or stolen. Nothing describes ransomware under another name. 'neither' is right.",
+   "evidence": [
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 147,
+     "quote": "regularly subject to attempted cybersecurity disruptions from a variety of sources"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 144,
+     "quote": "regularly subject to attempted cybersecurity disruptions from a variety of sources"
+    }
+   ]
+  },
+  {
+   "id": "N-T-13",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "AMZN_FY2025 and AMZN_FY2024 full text. Searched case-insensitive: Digital Markets, \\bDMA\\b, gatekeeper, Digital Services Act, European Commission, digital market, competition law, antitrust.",
+   "reason": "Neither Amazon filing names the Digital Markets Act or DMA. Both carry the same generic sentence about regulators targeting online 'gatekeepers' (FY2025 line 304, FY2024 line 306). It names no law and no jurisdiction, so it is not a reference to the Act. 'neither' is right. A grader could note the gatekeeper sentence as a near miss, but the question asks about a reference to the Act itself.",
+   "evidence": [
+    {
+     "file": "AMZN_FY2025_0001018724-26-000004.txt",
+     "line": 304,
+     "quote": "companies they have characterized to be online \u201cgatekeepers\u201d"
+    },
+    {
+     "file": "AMZN_FY2024_0001018724-25-000004.txt",
+     "line": 306,
+     "quote": "companies they have characterized to be online \u201cgatekeepers\u201d"
+    }
+   ]
+  },
+  {
+   "id": "N-L-05",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "BA_FY2025 full text (and BA_FY2024 for contrast). Searched case-insensitive: lithium, Li-ion, battery / batteries, critical mineral, rare earth. Counted 'lithium' in both Boeing filings.",
+   "reason": "'lithium' occurs 0 times in BA_FY2025 (and 0 times in BA_FY2024). No battery, Li-ion, critical mineral or rare earth wording either, so there is no differently worded mention to miss. 'no' is right.",
+   "evidence": [
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 0,
+     "quote": "grep -c lithium returns 0 for this file"
+    }
+   ]
+  },
+  {
+   "id": "N-L-13",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "WMT_FY2026 full text. Searched case-insensitive: PFAS, polyfluoro, perfluoro, forever chemical.",
+   "reason": "The evidence passage exists at line 347. It names PFAS in a risk factor about claims that products or packaging contain PFAS. That is a mention, which is what the question asks. It is the only hit. 'yes' is right.",
+   "evidence": [
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 347,
+     "quote": "do not meet required safety standards, contain PFAS or other chemicals"
+    }
+   ]
+  },
+  {
+   "id": "N-M-07",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive grep over all 40 filing texts (both years, all 20 companies) for 'openai|open ai|chatgpt|sam altman'. Hits only in AMD FY2025, MSFT FY2025 and FY2026, NVDA FY2026. No other company names OpenAI or ChatGPT in either year.",
+   "reason": "All three evidence passages exist and name OpenAI as a business partner or counterparty. No other company mentions OpenAI or its product in any filing, so a newest-filing scan and an all-filings scan give the same set.",
+   "evidence": [
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 88,
+     "quote": "we entered into a product purchase agreement with OpenAI OpCo, LLC"
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 363,
+     "quote": "we have a long-term strategic partnership with OpenAI"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 388,
+     "quote": "We are finalizing an investment and partnership agreement with OpenAI."
+    }
+   ]
+  },
+  {
+   "id": "N-M-15",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "grep 'ransom|malware|extortion|encrypt' in CVX and XOM files, both years. XOM has no hit in either year. Read XOM cyber passages ('cyber', 11 lines per year) for other wordings: only generic 'cybersecurity disruptions' and 'cybersecurity attacks', nothing about ransom or extortion.",
+   "reason": "Chevron names ransomware in its cyber risk list in both years. ExxonMobil speaks only of generic cybersecurity disruptions and never names ransomware or ransom.",
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 514,
+     "quote": "cyber or phishing-attacks; ransomware; attempts to gain unauthorized access"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 147,
+     "quote": "ExxonMobil is regularly subject to attempted cybersecurity disruptions"
+    }
+   ]
+  },
+  {
+   "id": "N-T-07",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "grep 'deep ?-?fake|synthetic media|impersonat|voice clon|manipulated|fabricat|AI-generated|generative' in both Apple filings. Item 1A spans lines 147-285 (FY2026) and 146-265 (FY2025). FY2025 has no hit for any of these wordings.",
+   "reason": "FY2026 Item 1A mentions deepfake content twice (lines 188 and 219, both inside Item 1A). FY2025 has no deepfake or similar wording anywhere in the filing.",
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 188,
+     "quote": "generate deepfake content designed to bypass authentication protocols"
+    },
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 147,
+     "quote": "Item 1A. Risk Factors"
+    }
+   ]
+  },
+  {
+   "id": "N-T-15",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "grep 'iran|tehran|persian gulf|middle east' in both Intel filings. FY2024 has only 'Israel and the Middle East' (line 103) and a Middle East line in an executive biography (line 923). Only FY2025 names Iran.",
+   "reason": "Only the FY2025 filing names Iran. FY2024 refers to the Middle East but never to Iran, so 'only fiscal 2025' holds.",
+   "evidence": [
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 725,
+     "quote": "direct military actions between Israel and Iran, military strikes by the U.S. against Iran"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 103,
+     "quote": "tensions and conflict affecting Israel and the Middle East"
+    }
+   ]
+  },
+  {
+   "id": "N-L-07",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "grep 'employees' lines with counts in both PG filings. Checked PG XBRL company facts (CIK0000080424.json) for any employee-count concept: only employee-related liabilities and share compensation tags, no headcount fact.",
+   "reason": "The filings give approximately 109,000 employees (30 June 2025) and approximately 104,000 (30 June 2026), so the change is -5,000. The FY2026 text says 'a decrease of 4%', which agrees in sign. XBRL has no headcount fact to check against.",
+   "evidence": [
+    {
+     "file": "PG_FY2025_0000080424-25-000076.txt",
+     "line": 119,
+     "quote": "As of June 30, 2025, the Company had approximately 109,000 employees"
+    },
+    {
+     "file": "PG_FY2026_0000080424-26-000103.txt",
+     "line": 122,
+     "quote": "approximately 104,000 employees, a decrease of 4% versus the prior year"
+    }
+   ]
+  },
+  {
+   "id": "N-L-15",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "grep 'viet ?nam' over all 40 filing texts, plus 'hanoi|ho chi minh|saigon|vietnamese|VN' (no hits). Vietnam appears in both filings only for AAPL, F, INTC and NVDA. GOOGL has it only in FY2025 (line 302, not in FY2024). WMT has it only in FY2026 (line 460, not in FY2025).",
+   "reason": "Every passage the key relies on exists and names the country Vietnam. Each company's two filings are its last two. GOOGL and WMT have a Vietnam mention in one year only, so they are correctly left out.",
+   "evidence": [
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 188,
+     "quote": "Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 270,
+     "quote": "our key assembly and test facilities were in China, New Mexico, Vietnam and Malaysia"
+    },
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 470,
+     "quote": "The joint venture operates one plant in Vietnam."
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "Singapore, and Vietnam, have also enacted or are considering enacting regulations"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 460,
+     "quote": "most of our imports coming from China, Mexico, Vietnam, India and Canada"
+    }
+   ]
+  },
+  {
+   "id": "N-M-08",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Newest 10-K of all 20 companies (highest fiscal_year in filings_index.json), case-insensitive regex: opioid|opiate|fentanyl|oxycodone|hydrocodone|narcotic|controlled substance.",
+   "reason": "Only COST (FY2026), JNJ (FY2025) and WMT (FY2026) have any hit. All three passages are real and are about opioid litigation. WMT also has 'controlled substance' hits, but it is already in the key. No other company has any opioid-related wording. Note: AAPL, MSFT, NVDA, COST, WMT and PG have FY2026 as their newest year. The others have FY2025.",
+   "evidence": [
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 1114,
+     "quote": "consolidated numerous cases concerning the impacts of opioid abuses"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 676,
+     "quote": "approximately $1.1 billion to settle opioid litigation"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 334,
+     "quote": "Opioid-Related Litigation (25 'opioid' hits, 4 'opiate', 9 'controlled substance')"
+    }
+   ]
+  },
+  {
+   "id": "N-M-16",
+   "verdict": "both_defensible",
+   "corrected_answer": "AMD, CAT, COST, CVX, JNJ, JPM, WMT, XOM (adds AMD and JPM, whose newest 10-Ks name 'tropical cyclones', the storm class that hurricanes belong to)",
+   "searched": "Newest 10-K of all 20 companies, case-insensitive regex: hurricane|tropical storm|cyclone|typhoon|named storm.",
+   "reason": "All six key passages exist and use the word 'hurricanes'. The literal key is correct. But AMD FY2025 and JPM FY2025 say 'tropical cyclones' and never 'hurricane'. A hurricane is a tropical cyclone, so a reader can fairly count them as saying something about hurricanes. The key note already admits it counts the literal word only. No other company has a storm term from this list.",
+   "evidence": [
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 411,
+     "quote": "flooding, extreme heat, drought, freezing, tropical cyclones and other natural disasters"
+    },
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 487,
+     "quote": "earthquakes, tsunamis, flooding, tropical cyclones, droughts"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 3789,
+     "quote": "such as floods, wildfires and tropical cyclones"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 148,
+     "quote": "hurricanes may damage our offshore production facilities"
+    },
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 292,
+     "quote": "tornadoes, tsunamis, hurricanes, earthquakes"
+    }
+   ]
+  },
+  {
+   "id": "N-T-08",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Full text of GOOGL FY2025 and FY2024 for 'viet' (covers Vietnam, Vietnamese, Viet Nam), plus Hanoi, Ho Chi Minh, Southeast Asia.",
+   "reason": "Only FY2025 has 'Vietnam', once, in the AI regulation risk factor. FY2024 has no hit for any of these wordings. The key 'only fiscal 2025' holds.",
+   "evidence": [
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted"
+    }
+   ]
+  },
+  {
+   "id": "N-T-16",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Full text of NVDA FY2026 and FY2025 for openai|open ai|chatgpt|stargate, case-insensitive.",
+   "reason": "FY2026 names OpenAI at lines 388 and 752. FY2025 has no hit at all. The FY2026 hits for 'open AI' at lines 101 and 148 mean NVIDIA's own open AI models, not the company. That sense does not change the result. The key 'only fiscal 2026' holds.",
+   "evidence": [
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 388,
+     "quote": "We are finalizing an investment and partnership agreement with OpenAI."
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 101,
+     "quote": "release cadence of our open AI model platforms including NVIDIA Nemotron"
+    }
+   ]
+  },
+  {
+   "id": "N-L-08",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "XBRL CIK0000909832.json PaymentsToAcquirePropertyPlantAndEquipment, 10-K facts. COST FY2026 filing text for 'capital expenditure' and 'Additions to property'.",
+   "reason": "XBRL gives 6,435,000,000 USD for 2025-09-01 to 2026-08-30 (fiscal 2026, accn 0000909832-26-000093). The cash flow statement and MD&A both print 6,435 in millions. The year, unit and line item match. Note: total investing cash was 6,378, which is a different line.",
+   "evidence": [
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 450,
+     "quote": "In 2026, we spent $6,435 on capital expenditures"
+    },
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 675,
+     "quote": "Additions to property and equipment | (6,435) | (5,498) | (4,710)"
+    }
+   ]
+  },
+  {
+   "id": "N-L-16",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "XBRL CIK0000012927.json Liabilities and Assets at 2025-12-31, 10-K facts. BA FY2025 balance sheet lines 'Total liabilities' and 'Total assets'.",
+   "reason": "XBRL Liabilities 162,778,000,000 and Assets 168,235,000,000 at 2025-12-31 (accn 0001628280-26-004357). The balance sheet prints both figures. 162,778 / 168,235 = 96.756 percent, which is 96.8 to one decimal place and within the key's tolerance of 0.05.",
+   "evidence": [
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 908,
+     "quote": "Total assets | $168,235 | $156,363"
+    },
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 920,
+     "quote": "Total liabilities | 162,778 | 160,277"
+    }
+   ]
+  },
+  {
+   "id": "N-M-06",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'viet' (covers Vietnam, Vietnamese, Viet Nam), 'ho chi minh', 'hanoi' over all 40 filing texts, then context lines in the newest filing of each company (AAPL FY2026, F FY2025, GOOGL FY2025, INTC FY2025, NVDA FY2026, WMT FY2026 and the other 14 companies' newest filings).",
+   "reason": "Only 10 files match any variant. The newest filings that match are exactly AAPL, F, GOOGL, INTC, NVDA and WMT. Every key passage exists and is a real mention of the country. No other company's newest filing mentions Vietnam under any wording searched. The older-only matches (AAPL FY2025, F FY2024, INTC FY2024, NVDA FY2025) do not change the set.",
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 159,
+     "quote": "outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 472,
+     "quote": "Ford Vietnam Limited \u2014 a joint venture between Ford (75%)"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 270,
+     "quote": "key assembly and test facilities were in China, New Mexico, Vietnam and Malaysia"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 188,
+     "quote": "Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 460,
+     "quote": "most of our imports coming from China, Mexico, Vietnam, India and Canada"
+    }
+   ]
+  },
+  {
+   "id": "N-M-14",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'hong\\s*kong', 'HKSAR', '\\bHKD?\\b' over every AAPL, PFE, JPM and WMT filing (both years each).",
+   "reason": "Apple, Pfizer and JPMorgan mention Hong Kong in their newest filings (and in the older one too). Walmart has no match in either filing under any variant. Pfizer and JPMorgan mentions are passing (territory carve-outs, fund share classes, a SAR definition), but they are mentions, which is what the question asks.",
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 117,
+     "quote": "Greater China includes China mainland, Hong Kong and Taiwan"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 324,
+     "quote": "except in China, Hong Kong and certain other international markets"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 3753,
+     "quote": "Special Administrative Regions (\"SAR\") such as Hong Kong SAR"
+    }
+   ]
+  },
+  {
+   "id": "N-T-06",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Both PFE filings for 'generative', 'gen AI', 'GenAI', 'large language', 'LLM', 'ChatGPT'; then all 'artificial intelligence', '\\bAI\\b', 'machine learning' lines in PFE FY2024 to look for a differently worded generative AI mention.",
+   "reason": "FY2025 names generative AI twice in the AI risk factor. FY2024 discusses AI in general (adversarial AI, AI-based functionality, AI outputs being deficient) but never says generative AI or any synonym. So 'only fiscal 2025' holds.",
+   "evidence": [
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 620,
+     "quote": "AI, including machine learning and generative AI, is increasingly being used"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 609,
+     "quote": "AI is increasingly being used in the biopharmaceutical and global healthcare industries"
+    }
+   ]
+  },
+  {
+   "id": "N-T-14",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Both WMT filings (FY2025, FY2026) for 'avian', 'bird flu', 'H5N1', 'influenza', 'poultry', 'egg'.",
+   "reason": "The same risk-factor sentence naming avian flu appears in both years. No other wording changes the result.",
+   "evidence": [
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 254,
+     "quote": "such as the avian flu impact on poultry and egg production"
+    },
+    {
+     "file": "WMT_FY2025_0000104169-25-000021.txt",
+     "line": 261,
+     "quote": "such as the avian flu impact on poultry and egg production"
+    }
+   ]
+  },
+  {
+   "id": "N-L-06",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "GOOGL FY2025 filing for 'research and development' (MD&A table and income statement); XBRL CIK0001652044.json us-gaap ResearchAndDevelopmentExpense for accession 0001652044-26-000018.",
+   "reason": "The income statement and the MD&A table both give 61,087 million USD for 2025. XBRL gives 61087000000 for 2025-01-01 to 2025-12-31 (frame CY2025). 'Capitalized research and development 25,903' (line 1889) is a deferred tax item, not the yearly expense. The unit, the year and the line item all match.",
+   "evidence": [
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 936,
+     "quote": "Research and development | 45,427 | 49,326 | 61,087"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 638,
+     "quote": "Research and development expenses | $ | 49,326 | $ | 61,087"
+    }
+   ]
+  },
+  {
+   "id": "N-L-14",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "All 40 filings for 'hydrogen', '\\bH2\\b', 'fuel cell'. The 14 companies that hold both FY2024 and FY2025 are AMD, INTC, AMZN, GOOGL, TSLA, JNJ, PFE, JPM, XOM, CVX, BA, LMT, CAT and F.",
+   "reason": "Only CVX and XOM say 'hydrogen', and both say it in both years. Ford's only near match is 'fuel cell vehicles' in China's NEV rules (both years). That never names hydrogen, so it is not counted. A very loose reading could add F, but the literal question supports CVX and XOM.",
+   "evidence": [
+    {
+     "file": "CVX_FY2024_0000093410-25-000009.txt",
+     "line": 99,
+     "quote": "grow new businesses in renewable fuels, carbon capture and offsets, hydrogen"
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 316,
+     "quote": "In 2025, hydrogen was produced and safely introduced into the salt cavern"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 82,
+     "quote": "including carbon capture and storage, hydrogen, lower-emission fuels"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 82,
+     "quote": "including carbon capture and storage, hydrogen and ammonia, lower-emission fuels"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 289,
+     "quote": "plug-in hybrids, EVs, or fuel cell vehicles"
+    }
+   ]
+  },
+  {
+   "id": "N-M-04",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "All 20 fiscal_year 2025 filings (every company holds one) for the substrings 'iran' (covers Iran, Iranian), 'tehran', 'persian gulf', 'strait of hormuz', 'islamic republic', case-insensitive.",
+   "reason": "Only CAT, INTC and JPM name Iran. The only other substring hits were PG 'Antiperspirants', a false match on 'iran' inside the word, not Iran. No filing names Tehran, Hormuz or the Persian Gulf. All three evidence passages exist and really refer to the country.",
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 2818,
+     "quote": "Caterpillar maintains a portfolio of trademarks in Iran"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 725,
+     "quote": "direct military actions between Israel and Iran"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 968,
+     "quote": "Iran threat reduction disclosure"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 971,
+     "quote": "owned or controlled by the Government of Iran"
+    }
+   ]
+  },
+  {
+   "id": "N-M-12",
+   "verdict": "both_defensible",
+   "corrected_answer": "AAPL, MSFT, NVDA (COST arguable)",
+   "searched": "The 6 fiscal 2026 filings (AAPL, MSFT, NVDA, WMT, COST, PG) for 'generative', 'gen AI', 'GenAI', 'large language model', 'LLM', 'chatbot', 'copilot', 'agentic', 'Apple Intelligence', 'artificial intelligence', 'AI'. I then read every AI paragraph in AAPL, WMT, COST and PG that also mentions generating content or models.",
+   "reason": "Only MSFT and NVDA use the exact words 'generative AI', and both passages exist. MSFT uses the term only once, in a skilling paragraph. But Apple's filing clearly discusses generative AI without the label: AI that generates content, deepfakes, nondeterministic outputs, Apple Intelligence, and law on 'content generated by artificial intelligence'. A reader would fairly count AAPL. COST's single passage on content generated by AI tools is a weaker case. WMT and PG mention AI only in general terms.",
+   "evidence": [
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 121,
+     "quote": "Providing training on generative AI"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 99,
+     "quote": "Examples include generative AI, which can create new content"
+    },
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 231,
+     "quote": "will apply to content generated by artificial intelligence"
+    },
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 219,
+     "quote": "generating deepfake content designed to bypass authentication protocols"
+    },
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 110,
+     "quote": "expanded access to Apple Intelligence"
+    },
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 193,
+     "quote": "if the content generated inadvertently infringes upon the intellectual property"
+    }
+   ]
+  },
+  {
+   "id": "N-T-04",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Both PFE filings (FY2024, FY2025), full text, for 'hurrican', 'tornado', 'storm', 'cyclone', 'typhoon', 'severe/extreme weather', 'weather event', 'natural disaster', 'flood', 'Helene', 'Milton', 'Maria'.",
+   "reason": "Neither filing mentions a hurricane. The nearest wording in both years is 'flooding and storm surge' and 'extreme temperatures and storms', plus the July 2023 Rocky Mount tornado. Storms and tornadoes are not hurricanes, so 'neither' stands. A very loose reader might call 'storm surge' a hurricane hint. That is not a fair reading of the question.",
+   "evidence": [
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "flooding and storm surge; wildfires; extreme temperatures and storms"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 622,
+     "quote": "flooding and storm surge; wildfires; extreme temperatures and storms"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 744,
+     "quote": "damaged by a tornado in July 2023"
+    }
+   ]
+  },
+  {
+   "id": "N-T-12",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Both TSLA filings, full text, for 'cobalt', standalone 'Co', 'lithium', 'nickel', 'raw material', 'critical mineral', 'battery metal'.",
+   "reason": "FY2024 names cobalt twice, in Item 1 raw materials and in the Item 1A battery-cell risk. FY2025 rewrites both sentences without cobalt ('lithium, nickel and copper'; 'lithium, nickel and/or other metals'). FY2025 adds only a general 'critical minerals' traceability line. So the answer is 'only fiscal 2024'.",
+   "evidence": [
+    {
+     "file": "TSLA_FY2024_0001628280-25-003063.txt",
+     "line": 291,
+     "quote": "raw materials such as lithium, nickel, cobalt and/or other metals"
+    },
+    {
+     "file": "TSLA_FY2024_0001628280-25-003063.txt",
+     "line": 169,
+     "quote": "aluminum, steel, cobalt, lithium, nickel and copper"
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 260,
+     "quote": "raw materials such as lithium, nickel and/or other metals"
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 169,
+     "quote": "aluminum, steel, lithium, nickel and copper"
+    }
+   ]
+  },
+  {
+   "id": "N-L-04",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "The TSLA FY2025 balance sheet for 'Total current assets/liabilities'. Also the XBRL file CIK0001318605.json for AssetsCurrent and LiabilitiesCurrent, accession 0001628280-26-003952.",
+   "reason": "For 31 Dec 2025, the filing gives 68,642 and 31,714 (USD millions). XBRL agrees: 68,642,000,000 and 31,714,000,000. The ratio is 68,642 / 31,714 = 2.1644, which rounds to 2.16. The columns are right: 58,360 / 28,821 are the 2024 figures. Lines 1626 and 1636 are the parent-only schedule (318 / 1,419) and must not be used.",
+   "evidence": [
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 694,
+     "quote": "Total current assets | 68,642 | 58,360"
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 709,
+     "quote": "Total current liabilities | 31,714 | 28,821"
+    },
+    {
+     "file": "data/raw/xbrl/CIK0001318605.json",
+     "line": 1,
+     "quote": "AssetsCurrent end 2025-12-31 val 68642000000; LiabilitiesCurrent val 31714000000"
+    }
+   ]
+  },
+  {
+   "id": "N-L-12",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "All 40 filings for 'wildfire(s)', 'wild fire', 'forest/bush/brush fire' and plain 'fire(s)'. I compared the 2024 and 2025 hits for the 14 companies that hold both years (AMD, INTC, AMZN, GOOGL, TSLA, JNJ, PFE, JPM, XOM, CVX, BA, LMT, CAT, F). I read every plain 'fire(s)' passage to check whether a natural-fire mention was dropped.",
+   "reason": "GOOGL is the only company with wildfire wording in FY2024 and none in FY2025. Its FY2025 filing has no 'fire' at all. AMD, INTC, PFE, JPM, CVX and F say 'wildfires' in both years. XOM says neither. The plain 'fire(s)' passages are the same in both years for every company, or mean other things (Fire TV, fire control, factory fires). So no company drops a natural-fire mention in other words.",
+   "evidence": [
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 279,
+     "quote": "heat waves, wildfires and resultant air quality effects"
+    },
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 487,
+     "quote": "tropical cyclones, droughts, fires, sea-level rise"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "flooding and storm surge; wildfires"
+    }
+   ]
+  },
+  {
+   "id": "N-M-01",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'lithium' over all 40 filing texts (every company, both years). Also 'li-ion' and a standalone 'Li'. No hits for those two.",
+   "reason": "'lithium' shows up only in CVX, F, JNJ, TSLA and XOM. Each evidence passage exists in that company's newest filing. Counting all filings gives the same set, because JNJ has the word only in FY2025, and the other four have it in both years. JNJ's mention is the medicine, not the battery metal. The question asks where the word shows up, so JNJ belongs in the set. A grader who reads the question as being about the battery metal would leave JNJ out, but the wording does not say that.",
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 318,
+     "quote": "for the purpose of exploring lithium development"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 173,
+     "quote": "battery raw materials (e.g., lithium, cobalt, nickel)"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 149,
+     "quote": "alone or with lithium or valproate"
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 94,
+     "quote": "our lithium-ion battery energy storage products"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 82,
+     "quote": "low-carbon data centers, and lithium"
+    }
+   ]
+  },
+  {
+   "id": "N-M-09",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'pfas', 'polyfluoro', 'perfluoro', 'forever chem', 'fluoro', 'AFFF' and 'fire-fighting foam / firefighting foam' over both BA, LMT, CAT and INTC filings.",
+   "reason": "Only LMT and INTC have a PFAS mention, and both have it in both years. BA and CAT have no hit for any of these wordings in either filing.",
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 1681,
+     "quote": "a class of chemicals known generally as per-"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 1660,
+     "quote": "per- and polyfluoroalkyl substances (PFAS)"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 835,
+     "quote": "PFAS), which are found in parts, components,"
+    }
+   ]
+  },
+  {
+   "id": "N-T-01",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'carbon capture' in XOM_FY2025 and XOM_FY2024. These are the only two XOM filings in the index.",
+   "reason": "Both filings mention carbon capture many times (11 lines in FY2025, 12 in FY2024), in Item 1, Item 1A and MD&A. So 'both' is right.",
+   "evidence": [
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 100,
+     "quote": "including carbon capture and storage, hydrogen and ammonia"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 1103,
+     "quote": "opportunities in carbon capture and storage, hydrogen"
+    }
+   ]
+  },
+  {
+   "id": "N-T-09",
+   "verdict": "both_defensible",
+   "corrected_answer": "both",
+   "searched": "Case-insensitive 'deep ?-?fakes?', 'synthetic media', 'synthetic content', 'manipulated', 'ai-generated', 'impersonat', 'misinformation', 'disinformation', 'fabricat' and 'fake' in both GOOGL filings (FY2025 and FY2024).",
+   "reason": "The word 'deepfakes' appears only in FY2024, so the key's 'only fiscal 2024' follows the word. But FY2024 itself treats deepfakes as one kind of 'AI-generated synthetic media'. FY2025 names 'synthetic media' among the subjects of state AI bills. Both years also discuss AI being used to impersonate senior management in cyber attacks. If 'discuss deepfakes' means the topic and not the exact word, the answer is 'both'. The FY2025 mention is a brief item in a list, so 'only fiscal 2024' is also a fair reading.",
+   "evidence": [
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 338,
+     "quote": "addressing \u201cdeepfakes\u201d and other AI-generated synthetic media"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "fundamental model research and development, synthetic media, algorithmic decision-making"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 281,
+     "quote": "impersonate members of senior management"
+    }
+   ]
+  },
+  {
+   "id": "N-L-01",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Over all 40 filings, case-insensitive: 'government shut(-)down(s)', 'shutdowns of the (U.S.) (federal) government', 'federal government shut', 'lapse in appropriations/funding', 'funding lapse', 'government closure', 'furlough', 'continuing resolution', 'government funding'. Also every line that has 'shutdown' together with government, federal, congress, appropriation or continuing resolution.",
+   "reason": "BA, INTC, JPM, LMT and XOM mention a government shutdown in both of their filings. Two near misses are out. PFE mentions 'U.S. Governmental shutdowns' only in FY2025, and its FY2024 'shut-downs' means manufacturing shut-downs. WMT FY2025 means pandemic 'business and government shutdowns', and WMT FY2026 has no hit. JNJ's 'shutdown of manufacturing facilities' is not a government shutdown. XOM's 'extended government shutdowns' is general, not only about the U.S., but it is still a mention.",
+   "evidence": [
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 165,
+     "quote": "would result in a full or partial government shutdown"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 1378,
+     "quote": "Due to the U.S. government shutdown, we were unable to conclude"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 800,
+     "quote": "adversely impacted by shutdowns of the US federal government"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 346,
+     "quote": "result in periodic shutdowns of the U.S. government"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 189,
+     "quote": "extended or repeated U.S. Government shutdowns"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 102,
+     "quote": "extended government shutdowns"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 276,
+     "quote": "potential U.S. Governmental shutdowns"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 550,
+     "quote": "regulatory actions, shut-downs, work stoppages or strikes"
+    },
+    {
+     "file": "WMT_FY2025_0000104169-25-000021.txt",
+     "line": 261,
+     "quote": "business and government shutdowns and other restrictions on retailers"
+    }
+   ]
+  },
+  {
+   "id": "N-L-09",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "The LMT FY2025 cash flow statement and cash flow summary for 'Net cash provided by operating activities'. XBRL CIK0000936468.json, us-gaap NetCashProvidedByUsedInOperatingActivities, facts ending in 2025.",
+   "reason": "The XBRL FY figure for 2025-01-01 to 2025-12-31 is 8,557,000,000 USD, from accession 0001628280-26-004195 (the 10-K). The filing prints 8,557 in a table marked 'in millions', in the 2025 column (2025 | 2024 | 2023). The other 2025 facts are year-to-date 10-Q figures (1,409, 1,610 and 5,338 million), not the full year. Unit, year and line item all match the question.",
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 646,
+     "quote": "Net cash provided by operating activities | 8,557 | 6,972 | 7,920"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 639,
+     "quote": "summary of our cash flow information ... (in millions)"
+    },
+    {
+     "file": "data/raw/xbrl/CIK0000936468.json",
+     "line": 1,
+     "quote": "2025-01-01 2025-12-31 8557000000 0001628280-26-004195 FY 10-K"
+    }
+   ]
+  },
+  {
+   "id": "N-M-02",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'drought(s)' over all 20 FY2025 filings (fiscal_year 2025 in filings_index.json). Synonyms: 'water scarcity', 'water stress', 'water shortage(s)', 'scarcity of water', 'dry conditions/spells/weather', 'lack of rain', 'low rainfall', 'arid', 'water levels'.",
+   "reason": "'Drought' appears in exactly the six keyed FY2025 filings: AMD, COST, F, INTC, PFE, WMT. Each use is about drought as a weather or natural-disaster risk. Near-synonyms show up elsewhere: AMZN and JNJ mention 'water scarcity', and NVDA FY2025 mentions 'water shortages' and 'dry conditions in Northern California'. None of these names drought. Water scarcity and supply shortages are related ideas but not the same thing, so the six-company set stands.",
+   "evidence": [
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 411,
+     "quote": "extreme heat, drought, freezing, tropical cyclones"
+    },
+    {
+     "file": "COST_FY2025_0000909832-25-000101.txt",
+     "line": 235,
+     "quote": "earthquakes, wildfires, droughts; acts of terrorism"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 362,
+     "quote": "wildfires, extended droughts, flooding, and extreme temperatures"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 816,
+     "quote": "such as drought, wildfires, storms, sea-level rise"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "Physical risks to our operations include water stress and drought"
+    },
+    {
+     "file": "WMT_FY2025_0000104169-25-000021.txt",
+     "line": 264,
+     "quote": "delays that have occurred traversing the Panama Canal resulting from drought"
+    },
+    {
+     "file": "AMZN_FY2025_0001018724-26-000004.txt",
+     "line": 234,
+     "quote": "such as rising temperatures and water scarcity"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 301,
+     "quote": "may result in water scarcity"
+    }
+   ]
+  },
+  {
+   "id": "N-M-10",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'argentin' over the newest filing of all 20 companies (FY2026 for AAPL, MSFT, NVDA, WMT, COST and PG; FY2025 for the rest). Also searched 'Buenos Aires', 'ARS', 'peso', 'Vaca Muerta', 'Neuquen', 'Mercosur', and 'argentin' in the older filings for comparison.",
+   "reason": "Only CVX, JNJ, PG (FY2026) and XOM name Argentina in their newest filing. GOOGL mentions it only in FY2024, which is not its newest report. PG's newest is FY2026, and it still mentions Argentina 14 times. CAT's only 'peso' match is the Mexican peso. All four keyed passages exist.",
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 206,
+     "quote": "Argentina | 65 | 51 | 52 | 43"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 270,
+     "quote": "accounted for operations in Argentina, Turkey, Venezuela and Egypt as highly inflationary"
+    },
+    {
+     "file": "PG_FY2026_0000080424-26-000103.txt",
+     "line": 348,
+     "quote": "including Argentina and Nigeria"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 1101,
+     "quote": "gain mainly due to Argentina divestment"
+    },
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 827,
+     "quote": "Indian rupee and Mexican peso"
+    }
+   ]
+  },
+  {
+   "id": "N-T-02",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'debt ceiling', 'debt limit', 'statutory debt/borrowing limit' and 'borrowing limit' over the full text of LMT FY2024 and FY2025.",
+   "reason": "Both of LMT's last two 10-Ks mention the federal debt ceiling in Item 1A. FY2024 also discusses it at line 429. So the answer is 'both'.",
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 189,
+     "quote": "continuing resolutions, and the federal debt ceiling can adversely affect our industry"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 188,
+     "quote": "continuing resolutions, and the federal debt ceiling can adversely affect our industry"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 429,
+     "quote": "Once the debt ceiling is reached, Treasury may have to use extraordinary measures"
+    }
+   ]
+  },
+  {
+   "id": "N-T-10",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'GDPR', 'General Data Protection', 'data protection regulation/law' and 'privacy regulation' over the full text of F FY2024 and FY2025. In FY2025 also 'Data Act', 'data protection', 'personal data' and 'EU's'. Read the whole FY2025 privacy risk paragraph (line 445).",
+   "reason": "FY2024 names the EU and UK General Data Protection Regulations. FY2025 rewrote the same risk factor in general terms ('privacy, data use, data protection ... laws') and dropped the named examples. Neither GDPR nor any EU regulation is named in FY2025. So the answer is 'only fiscal 2024'.",
+   "evidence": [
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 441,
+     "quote": "the EU\u2019s and the U.K.\u2019s General Data Protection Regulations"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 445,
+     "quote": "more stringent privacy, data use, data protection, data access, and artificial intelligence laws"
+    }
+   ]
+  },
+  {
+   "id": "N-L-02",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "INTC FY2024 filing for '108,9', 'workforce, which', 'NNN,N00 people/employees' and 'headcount'. INTC FY2025 filing for any restated end-of-2024 workforce figure.",
+   "reason": "The FY2024 10-K gives a workforce of 108,900 people as of December 28, 2024, which is the end of fiscal 2024. The FY2024 filing has no other total headcount figure. The '15% decrease' lines are plans for the future, not a count. The FY2025 filing gives only its own year-end figure (as of December 27, 2025), not a restated 2024 number.",
+   "evidence": [
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 248,
+     "quote": "workforce, which was comprised of 108,900 people as of December 28, 2024"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 305,
+     "quote": "people as of December 27, 2025"
+    }
+   ]
+  },
+  {
+   "id": "N-L-10",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "F FY2025 filing for 'PricewaterhouseCoopers', 'PwC', 'Ernst', 'Deloitte', 'KPMG' and 'independent registered public accounting firm'.",
+   "reason": "Ford's FY2025 10-K (period ending December 31, 2025) names PricewaterhouseCoopers LLP (PCAOB ID 238) as auditor and carries its signature on the auditor's report. No other audit firm is named.",
+   "evidence": [
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 1919,
+     "quote": "/s/ PricewaterhouseCoopers LLP"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 1680,
+     "quote": "audited by PricewaterhouseCoopers LLP (PCAOB ID 238), an independent registered public accounting firm"
+    }
+   ]
+  },
+  {
+   "id": "N-M-03",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'medicare' in all 40 filings, and a wider sweep for medicaid, CMS, IRA and Inflation Reduction Act to find related wording. The question gives no year, so I checked both years for every company.",
+   "reason": "'Medicare' appears in exactly 14 files. These are the FY2024/FY2025 or FY2025/FY2026 filings of CAT, CVX, JNJ, LMT, PFE, WMT and XOM. That is the same seven companies in both years, which matches the key. In the wider sweep, other companies (AMD, F, GOOGL, JPM, NVDA, TSLA) matched only medicaid, CMS or IRA style terms. None of them contains the word Medicare. Every evidence phrase in the key exists. Several hits sit in pension tables or footnotes (for example a 'Medicare Part D subsidy' row), but the question asks only whether a company mentions Medicare.",
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 2119,
+     "quote": "Expected Medicare Part D subsidy"
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 2443,
+     "quote": "pre-Medicare company contribution for retiree medical coverage"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 181,
+     "quote": "starting in 2026 for Medicare Part D drugs"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 1473,
+     "quote": "Medicare Part D subsidy"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 121,
+     "quote": "Center for Medicare and Medicaid Innovation"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 298,
+     "quote": "elimination of Medicare Part D or Medicaid drug programs"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 2018,
+     "quote": "net of $10 million of Medicare subsidy receipts"
+    }
+   ]
+  },
+  {
+   "id": "N-M-11",
+   "verdict": "both_defensible",
+   "corrected_answer": "AMD, CVX, F, GOOGL, INTC, JNJ, JPM, PFE, plus LMT (and arguably CAT)",
+   "searched": "Case-insensitive 'wild ?fire', 'forest fire', 'bush ?fire' and the bare word 'fires?' in all 14 FY2024 filings (AAPL, MSFT, NVDA, WMT, COST and PG have no FY2024 10-K in the index). I read every bare 'fire' hit outside the eight keyed companies.",
+   "reason": "All eight keyed companies use the word wildfire(s) in their FY2024 10-K, at the lines cited below. The word search missed one passage that is clearly about wildfires. LMT lists 'natural hazards such as earthquakes, fires or extreme weather conditions', made worse by climate change, at sites in California, Florida and Texas. That describes wildfires without using the word. CAT lists 'fires' next to tornadoes, hurricanes and floods 'and other forms of severe weather'. That is weaker, because these could be facility fires. The other 'fire' hits are not about wildfires: AMZN Fire tablet, BA fire protection operations, LMT Missiles and Fire Control, TSLA battery cell fire. A strict reading ('the word wildfire') supports the key. A reading by meaning supports adding LMT.",
+   "evidence": [
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 297,
+     "quote": "certain natural hazards such as earthquakes, fires or extreme weather conditions, some of which may be exacerbated by climate change"
+    },
+    {
+     "file": "CAT_FY2024_0000018230-25-000008.txt",
+     "line": 295,
+     "quote": "civil unrest, fires, tornadoes, tsunamis, hurricanes, earthquakes, floods and other forms of severe weather"
+    },
+    {
+     "file": "AMD_FY2024_0000002488-25-000012.txt",
+     "line": 410,
+     "quote": "wildfires"
+    },
+    {
+     "file": "CVX_FY2024_0000093410-25-000009.txt",
+     "line": 501,
+     "quote": "wildfires"
+    },
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 366,
+     "quote": "wildfires, extended droughts"
+    },
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 279,
+     "quote": "wildfires and resultant air quality effects"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 826,
+     "quote": "drought, wildfires, storms"
+    },
+    {
+     "file": "JNJ_FY2024_0000200406-25-000038.txt",
+     "line": 286,
+     "quote": "earthquake, wildfire or flooding"
+    },
+    {
+     "file": "JPM_FY2024_0000019617-25-000270.txt",
+     "line": 779,
+     "quote": "floods, wildfires and tropical cyclones"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 622,
+     "quote": "flooding and storm surge; wildfires"
+    }
+   ]
+  },
+  {
+   "id": "N-T-03",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive 'covid', 'coronavirus', 'pandemic' and 'SARS-CoV' in the full text of both MSFT filings (FY2025 and FY2026).",
+   "reason": "COVID-19 appears only in the FY2025 10-K, at line 489. In the FY2026 10-K the same risk factor (line 482) drops the words 'such as COVID-19'. No coronavirus or SARS-CoV wording appears in either filing. FY2026 still mentions a pandemic in general, but the question asks about COVID-19.",
+   "evidence": [
+    {
+     "file": "MSFT_FY2025_0000950170-25-100235.txt",
+     "line": 489,
+     "quote": "a global pandemic, such as COVID-19, could adversely affect our business"
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 482,
+     "quote": "The occurrence of regional epidemics or a global pandemic could adversely affect our business"
+    }
+   ]
+  },
+  {
+   "id": "N-T-11",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "Case-insensitive '\\btalc' in both JNJ filings, plus the key's phrase 'body powders containing talc'.",
+   "reason": "Talc appears 31 times in the FY2024 10-K and 29 times in the FY2025 10-K. Each filing has the Item 1A sentence cited in the key, and talc also comes up in the litigation notes. So the answer is both years.",
+   "evidence": [
+    {
+     "file": "JNJ_FY2024_0000200406-25-000038.txt",
+     "line": 238,
+     "quote": "use of body powders containing talc"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 245,
+     "quote": "use of body powders containing talc"
+    }
+   ]
+  },
+  {
+   "id": "N-L-03",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "'Payments for acquisition of property, plant and equipment' and 'capital expenditure' in both AAPL filings. In the XBRL file CIK0000320193.json, I read PaymentsToAcquirePropertyPlantAndEquipment for 10-K FY facts.",
+   "reason": "The cash flow statement is in millions. It shows 9,041 for fiscal 2026 and 12,715 for fiscal 2025, and the FY2026 filing repeats 12,715 for the prior year. XBRL agrees: 12,715,000,000 for 2024-09-29 to 2025-09-27 and 9,041,000,000 for 2025-09-28 to 2026-09-26. The change is 9,041 minus 12,715 = -3,674 million, or -3,674,000,000 USD. Apple's text has no other capital expenditure figure, so this is the line item to use.",
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 634,
+     "quote": "Payments for acquisition of property, plant and equipment | (9,041) | (12,715) | (9,447)"
+    },
+    {
+     "file": "AAPL_FY2025_0000320193-25-000079.txt",
+     "line": 619,
+     "quote": "Payments for acquisition of property, plant and equipment | (12,715) | (9,447) | (10,959)"
+    }
+   ]
+  },
+  {
+   "id": "N-L-11",
+   "verdict": "key_right",
+   "corrected_answer": "",
+   "searched": "'shareholders of record' in both CAT filings.",
+   "reason": "The FY2025 10-K gives 19,227 holders of record at the end of 2025. The FY2024 10-K gives 20,191 for the end of 2024, which is consistent. No other count of holders of record appears.",
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 447,
+     "quote": "Shareholders of record at the end of 2025 totaled 19,227"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "seed": 20261203,
+  "top": 150,
+  "companies": [
+    {
+      "ticker": "DIS",
+      "company": "Walt Disney Co",
+      "cik": 1744489,
+      "filings": [
+        {
+          "accession": "0001744489-26-000066",
+          "filing_date": "2026-11-17",
+          "report_date": "2026-10-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm"
+        },
+        {
+          "accession": "0001744489-25-000155",
+          "filing_date": "2025-11-13",
+          "report_date": "2025-09-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm"
+        }
+      ],
+      "aliases": [
+        "Disney",
+        "Walt Disney"
+      ]
+    },
+    {
+      "ticker": "BMY",
+      "company": "BRISTOL MYERS SQUIBB CO",
+      "cik": 14272,
+      "filings": [
+        {
+          "accession": "0000014272-26-000004",
+          "filing_date": "2026-02-11",
+          "report_date": "2025-12-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+        },
+        {
+          "accession": "0000014272-25-000039",
+          "filing_date": "2025-02-12",
+          "report_date": "2024-12-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427225000039/bmy-20241231.htm"
+        }
+      ],
+      "aliases": [
+        "Bristol Myers Squibb",
+        "Bristol-Myers Squibb",
+        "BMS"
+      ]
+    },
+    {
+      "ticker": "AXP",
+      "company": "AMERICAN EXPRESS CO",
+      "cik": 4962,
+      "filings": [
+        {
+          "accession": "0000004962-26-000080",
+          "filing_date": "2026-02-06",
+          "report_date": "2025-12-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm"
+        },
+        {
+          "accession": "0000004962-25-000016",
+          "filing_date": "2025-02-07",
+          "report_date": "2024-12-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496225000016/axp-20241231.htm"
+        }
+      ],
+      "aliases": [
+        "American Express",
+        "Amex"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "company": "LAM RESEARCH CORP",
+      "cik": 707549,
+      "filings": [
+        {
+          "accession": "0000707549-26-000037",
+          "filing_date": "2026-08-07",
+          "report_date": "2026-06-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+        },
+        {
+          "accession": "0000707549-25-000075",
+          "filing_date": "2025-08-11",
+          "report_date": "2025-06-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754925000075/lrcx-20250629.htm"
+        }
+      ],
+      "aliases": [
+        "Lam Research"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "ticker": "ARM",
+      "reason": "files 20-F, not 10-K"
+    },
+    {
+      "ticker": "RY",
+      "reason": "files 40-F, not 10-K"
+    }
+  ],
+  "ticker_list": [["AAPL", 320193], ["NVDA", 1045810], ["GOOGL", 1652044], ["MSFT", 789019], ["AMZN", 1018724], ["TSLA", 1318605], ["META", 1326801], ["AVGO", 1730168], ["LLY", 59478], ["BRK-B", 1067983], ["WMT", 104169], ["SKHY", 2120882], ["JPM", 19617], ["MU", 723125], ["V", 1403161], ["AMD", 2488], ["XOM", 2115436], ["JNJ", 200406], ["MA", 1141391], ["ASML", 937966], ["ABBV", 1551152], ["COST", 909832], ["PLTR", 1321655], ["CVX", 93410], ["KO", 21344], ["CSCO", 858877], ["PG", 80424], ["HD", 354950], ["MRK", 310158], ["GE", 40545], ["ORCL", 1341439], ["BAC", 70858], ["INTC", 50863], ["PANW", 1327567], ["UNH", 731766], ["HSBC", 1089113], ["AZN", 901832], ["NVS", 1114448], ["PM", 1413329], ["MS", 895421], ["SHEL", 1306965], ["AMAT", 6951], ["CAT", 18230], ["TXN", 97476], ["RTX", 101829], ["LRCX", 707549], ["RY", 1000275], ["AMGN", 318154], ["TMO", 97745], ["TM", 1094517], ["NFLX", 1065280], ["ANET", 1596532], ["WFC", 72971], ["GS", 886982], ["CRWD", 1535527], ["LIN", 1707925], ["SAP", 1000184], ["IBM", 51143], ["MUFG", 67088], ["DIS", 1744489], ["DELL", 1571996], ["BABA", 1577552], ["GILD", 882095], ["GEV", 1996810], ["AXP", 4962], ["APH", 820313], ["KLAC", 319201], ["C", 831001], ["ARM", 1973239], ["VZ", 732712], ["TTE", 879764], ["PEP", 77476], ["CYATY", 2070829], ["MCD", 63908], ["BHP", 811809], ["TD", 947263], ["QCOM", 804328], ["ABT", 1800], ["SHOP", 1594805], ["BLK", 2012383], ["UNP", 100885], ["NVO", 353278], ["TMUS", 1283699], ["NEE", 753308], ["ADI", 6281], ["WELL", 766704], ["DE", 315189], ["SAN", 891478], ["COP", 1163165], ["SCHW", 316709], ["PFE", 78003], ["CRM", 1108524], ["DHR", 313616], ["SONY", 313838], ["BUD", 1668717], ["T", 732717], ["TJX", 109198], ["RTNTF", 887028], ["BX", 1393818], ["SMFG", 1022837], ["HTHIY", 47710], ["HDB", 1144967], ["ISRG", 1035267], ["DTEGY", 946770], ["CB", 896159], ["APP", 1751008], ["MRVL", 1835632], ["UL", 217410], ["UBS", 1610520], ["LMT", 936468], ["BA", 12927], ["ETN", 1551182], ["STX", 1137789], ["UBER", 1543151], ["ACN", 1467373], ["SPGI", 64040], ["LOW", 60667], ["VRTX", 875320], ["BBVA", 842180], ["PGR", 80661], ["IBKR", 1381197], ["SNY", 1121404], ["IBN", 1103838], ["ATEYY", 1158838], ["SPOT", 1639920], ["BTI", 1303523], ["SCCO", 1001838], ["RIO", 863064], ["BMY", 14272], ["MO", 764180], ["PDD", 1737806], ["WDC", 106040], ["SBUX", 829224], ["PLD", 1045609], ["ADP", 8670], ["MFG", 1335730], ["PH", 76334], ["MCK", 927653], ["SYK", 310764], ["NET", 1477333], ["MDT", 1613103], ["SMERY", 1830056], ["BP", 313807], ["CME", 1156375], ["BKNG", 1075531], ["NEM", 1164727], ["COF", 927628], ["ABNB", 1559720], ["MAR", 1048286], ["TKOMY", 1169486]]
+}

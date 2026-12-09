@@ -1,0 +1,3 @@
+at least 6 questions won and none lost: p below 0.05
+as on the 88 older questions (7 won of 88): 98 questions for an 80% chance, and 9% with 40 questions
+as on the 40 hidden questions (1 won of 40): 315 questions for an 80% chance, and 0% with 40 questions

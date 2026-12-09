@@ -1,0 +1,5 @@
+scripts/compare_m7_runs.py allowance
+
+Noise: 1 of 36 M6 questions on a per-filing path changed between right and wrong between the M6 judge's run of today and eval/runs/20261203_0629_level4_deepseek.v3.2_m6.jsonl (counted as at least 1: rate 0.028).
+Groups: m5 level2 2, m5 many 16, m5 two_years 16, test D 6, test R 12.
+Allowance: 2 (a harmless change passes 0.98 of 20000 trials, seed 20261206). Written to eval/results/m7_allowance.json. Commit it before the unseal.

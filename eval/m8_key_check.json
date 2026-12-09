@@ -1,0 +1,22 @@
+{
+ "file": "data/processed/m8_keys/fixes_final.json",
+ "sha256": "58f717e674b5b42056653265291c2e94a7b576265dd264c0511ecf7e0f9da3ad",
+ "keys_with_a_mistake_per_round": [
+  6,
+  4,
+  1,
+  0,
+  2
+ ],
+ "corrected": [
+  "M8-C-06",
+  "M8-C-13",
+  "M8-C-19",
+  "M8-C-27",
+  "M8-C-33",
+  "M8-C-34",
+  "M8-C-39",
+  "M8-N-03"
+ ],
+ "left_out": []
+}

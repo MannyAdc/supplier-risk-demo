@@ -1,0 +1,16 @@
+scripts/harm_check_m6.py --m7
+
+SC-B on 54 questions that both judges sent to a per-filing path (allowance 2):
+  m5 level2: 4 questions, M6 judge minus M7 judge -3
+  m5 many: 16 questions, M6 judge minus M7 judge 2
+  m5 two_years: 16 questions, M6 judge minus M7 judge -2
+  test D: 6 questions, M6 judge minus M7 judge 1
+  test R: 12 questions, M6 judge minus M7 judge -1
+  Total: M6 judge minus M7 judge -3: passed
+  Lost with the M7 judge: 4 ['m5:N-M-02', 'm5:N-M-05', 'm5:N-M-16', 'test:T-D-shutdown']
+  Won with the M7 judge: 7 ['m5:N-L-01', 'm5:N-L-14', 'm5:N-L-15', 'm5:N-M-01', 'm5:N-T-04', 'm5:N-T-09', 'test:T-R-mention-F']
+  What a pass shows: no harm seen, not no harm. A judge that loses 5 percent of its answers would still pass about 5 to 7 times in 10 (rules, section 3).
+Shown apart, decides nothing: 44 questions with another path; right with M7 judge 33, M6 judge 34
+Level 3, shown, decides nothing: 35 of the 54 deciding questions right
+Shown next to the scorer, decides nothing: right_or_stated takes m5 L4-m7 40, m5 L4-m6 37, test L4-m7 43, test L4-m6 43
+SC-C on the harm-check runs: the most one question cost, USD: m5 L4-m7 0.1043, m5 L4-m6 0.1024, test L4-m7 0.0499, test L4-m6 0.0494 (limit 0.25): passed

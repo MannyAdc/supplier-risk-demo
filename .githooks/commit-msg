@@ -1,0 +1,70 @@
+#!/bin/sh
+# Before every commit: check the commit message for personal data, with the
+# same email and name rules as the files (specs/012-commit-identity-guard).
+# Activate once per checkout (the owner does this):
+#   git config core.hooksPath .githooks
+
+# Git for Windows runs hooks in an MSYS sh, which rewrites environment values that look like
+# POSIX paths ("/" becomes "C:/Program Files/Git/") before a Windows program such as Python sees
+# them. Then the check would read other git settings than git itself, such as a comment
+# character or a GIT_CONFIG_GLOBAL file. So ordinary values are not rewritten (PR #235,
+# twenty-seventh review).
+export MSYS_NO_PATHCONV=1
+# MSYS still always rewrites HOME, PATH, TMP, TEMP, TMPDIR, SHELL and LD_LIBRARY_PATH. Of these,
+# git reads its settings only through HOME. (In a hook, git puts its own folder first in PATH,
+# so the check runs the same git.) A HOME set outside Git Bash to a path from the drive root,
+# such as "/Users/name", reaches git as C:\Users\name but the check as a folder inside the
+# Git for Windows folder, without git's global config. So a HOME that sh maps into that folder
+# is refused, also a Windows HOME inside that folder, which sh shows the same way. A Windows
+# HOME outside it, also one under the temp folder or a UNC path, maps to itself and passes.
+# An empty HOME makes git read the drive root's config, while sh hands the check a folder
+# named "=", so it is refused too, and so is a HOME whose last folder is really named "=",
+# which sh shows the same way (PR #235, thirtieth to thirty-third reviews). A HOME set
+# outside Git Bash to another MSYS path, such as "/c/...", "/tmp/..." or
+# "/proc/cygdrive/c/...", still differs (a known limit, PR #235, thirty-fourth review).
+case "$(uname -s 2>/dev/null)" in
+MINGW* | MSYS* | CYGWIN*)
+    case "$HOME" in
+    */=)
+        echo "commit-msg: refused, HOME is empty, or its last folder is named \"=\", which is how sh shows an empty HOME. Then git may read the drive root's config, which the check cannot see. Unset HOME or set it to another folder." >&2
+        exit 1
+        ;;
+    esac
+    if [ -n "$HOME" ]; then
+        git_root=$(cygpath -w / 2>/dev/null) && home_win=$(cygpath -w "$HOME" 2>/dev/null) || {
+            echo "commit-msg: refused, cygpath could not read HOME, so the check could not read the same git settings as git." >&2
+            exit 1
+        }
+        case "$home_win" in
+        "$git_root"*)
+            echo "commit-msg: refused, HOME points into the Git for Windows folder as the check would see it, so the check could not read the same git settings as git. Set HOME to a folder outside the Git for Windows folder, such as C:\\Users\\name." >&2
+            exit 1
+            ;;
+        esac
+    fi
+    ;;
+esac
+
+top=$(git rev-parse --show-toplevel)
+if [ -x "$top/.venv/Scripts/python.exe" ]; then
+    py="$top/.venv/Scripts/python.exe"
+elif [ -x "$top/.venv/bin/python" ]; then
+    py="$top/.venv/bin/python"
+else
+    py=python3
+fi
+"$py" -c "" 2>/dev/null || {
+    echo "commit-msg: refused, no working Python found (tried $py). Create .venv first." >&2
+    exit 1
+}
+
+"$py" "$top/scripts/check_secrets.py" --message "$1" || {
+    echo "commit-msg: refused, see check_secrets findings above." >&2
+    exit 1
+}
+# A merge runs this hook but not pre-commit, so the addresses are checked here too (PR #229 review).
+# Cherry-pick, revert, am and most rebases run neither hook (a known limit, AGENTS.md).
+"$py" "$top/scripts/check_secrets.py" --identity || {
+    echo "commit-msg: refused, the commit's address is not allowed (see above)." >&2
+    exit 1
+}

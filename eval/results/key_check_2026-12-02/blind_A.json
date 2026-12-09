@@ -1,0 +1,1926 @@
+{
+ "answers": [
+  {
+   "id": "N-M-05",
+   "companies": [
+    "TSLA"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "TSLA_FY2025_0001628280-26-003952.txt",
+    "F_FY2025_0000037996-26-000015.txt"
+   ],
+   "evidence": [
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 368,
+     "quote": "For example, the General Data Protection Regulation applies to the processing of personal information collected from individuals located in the European Union"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 445,
+     "quote": "We are subject to laws, rules, guidelines from privacy and other regulators, and regulations in the United States and other countries relating to the collection, use, transfer, and security of data"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "F",
+     "reason": "Ford's FY2024 10-K (line 441) named the EU and UK General Data Protection Regulations, but the same paragraph in the latest FY2025 10-K (line 445) dropped the parenthetical list. No GDPR or General Data Protection hit in F FY2025."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Carmakers covered: TSLA and F. Latest filing is FY2025 for both. Searched GDPR and 'General Data Protection' in all carmaker files. A key that includes F would be using the FY2024 filing.",
+   "value_unit": ""
+  },
+  {
+   "id": "N-M-10",
+   "companies": [
+    "CVX",
+    "JNJ",
+    "PG",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "PG_FY2026_0000080424-26-000103.txt",
+    "XOM_FY2025_0000034088-26-000045.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 321,
+     "quote": "Argentina Chevron has a 50 percent nonoperated interest in the Loma Campana and Narambuena concessions in the Vaca Muerta shale."
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 270,
+     "quote": "Specifically, the Company has accounted for operations in Argentina, Turkey, Venezuela and Egypt as highly inflationary"
+    },
+    {
+     "file": "PG_FY2026_0000080424-26-000103.txt",
+     "line": 348,
+     "quote": "the Company completed this limited market portfolio restructuring with the substantial liquidation of its operations in Argentina"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 2730,
+     "quote": "This included the sale of the Singapore retail fuels business, Mobil Argentina S.A., Product Solutions affiliates in France"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "GOOGL",
+     "reason": "Only the FY2024 10-K (not the newest) mentions the Argentine peso (line 691). The newest FY2025 10-K has no Argentina/Argentine hit."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Searched 'Argentin' (covers Argentina/Argentine), Buenos Aires and Vaca Muerta across all 40 files, then kept only each company's newest filing. Hits in newest filings: CVX, JNJ, PG (FY2026), XOM. All are substantive references to the country."
+  },
+  {
+   "id": "N-M-15",
+   "companies": [
+    "CVX"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "CVX_FY2024_0000093410-25-000009.txt",
+    "XOM_FY2025_0000034088-26-000045.txt",
+    "XOM_FY2024_0000034088-25-000010.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 514,
+     "quote": "data breaches by employees, insiders or others with authorized access; cyber or phishing-attacks; ransomware; attempts to gain unauthorized access to our data and systems"
+    },
+    {
+     "file": "CVX_FY2024_0000093410-25-000009.txt",
+     "line": 503,
+     "quote": "cyber or phishing-attacks; ransomware; attempts to gain unauthorized access to our data and systems"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Oil majors: XOM and CVX. Chevron mentions ransomware in both years. ExxonMobil has zero hits for 'ransom' or 'extortion' in either filing. Same answer whichever year is meant."
+  },
+  {
+   "id": "N-T-04",
+   "companies": [],
+   "choice": "neither",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "PFE_FY2024_0000078003-25-000054.txt",
+    "PFE_FY2025_0000078003-26-000026.txt"
+   ],
+   "evidence": [
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "Physical risks to our operations include water stress and drought; flooding and storm surge; wildfires; extreme temperatures and storms"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 622,
+     "quote": "our manufacturing facility in Rocky Mount, NC was damaged by a tornado in July 2023."
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "PFE",
+     "reason": "Neither filing uses the word hurricane (zero hits for 'hurricane' and 'cyclone'). Both mention storms, storm surge, extreme weather and a 2023 tornado at Rocky Mount, NC. These are related weather events but are not hurricanes."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Searched hurricane, cyclone, tropical, storm, weather, natural disaster and Helene in both Pfizer files. A key of 'both' would be counting storms or the tornado as hurricanes."
+  },
+  {
+   "id": "N-T-09",
+   "companies": [],
+   "choice": "only fiscal 2024",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "GOOGL_FY2024_0001652044-25-000014.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt"
+   ],
+   "evidence": [
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 338,
+     "quote": "there have been various proposals (and in some cases laws enacted) addressing \u201cdeepfakes\u201d and other AI-generated synthetic media."
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "state legislatures considered more than 1,000 AI-related bills, including on fundamental model research and development, synthetic media, algorithmic decision-making"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "GOOGL",
+     "reason": "FY2025 has no 'deepfake' hit. It mentions 'synthetic media' only as one topic in a list of AI bills. Deepfakes are a kind of synthetic media, so a broad reading could say 'both'. I read it as not discussing deepfakes."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Searched deepfake, deep fake, synthetic media, manipulated media, AI-generated, impersonat. The impersonation passage (FY2024 line 312, FY2025 line 281) is about attackers impersonating senior management, not explicitly deepfakes."
+  },
+  {
+   "id": "N-T-14",
+   "companies": [],
+   "choice": "both",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "WMT_FY2025_0000104169-25-000021.txt",
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "WMT_FY2025_0000104169-25-000021.txt",
+     "line": 261,
+     "quote": "A pandemic, epidemic or contagious disease outbreak that affects humans or the food supply, such as the avian flu impact on poultry and egg production could impact our business operations"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 254,
+     "quote": "A pandemic, epidemic or contagious disease outbreak that affects humans or the food supply, such as the avian flu impact on poultry and egg production could impact our business operations"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Same risk-factor sentence in both years."
+  },
+  {
+   "id": "N-L-03",
+   "companies": [],
+   "choice": "",
+   "value": -3674000000,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "AAPL_FY2025_0000320193-25-000079.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 634,
+     "quote": "Payments for acquisition of property, plant and equipment | (9,041) | (12,715) | (9,447)"
+    },
+    {
+     "file": "AAPL_FY2025_0000320193-25-000079.txt",
+     "line": 619,
+     "quote": "Payments for acquisition of property, plant and equipment | (12,715) | (9,447) | (10,959)"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Cash flow statement, in millions. Column order (In millions; years ended Sep 26 2026, Sep 27 2025, Sep 28 2024) checked. FY2026 9,041 minus FY2025 12,715 = -3,674 million = -3,674,000,000 USD. FY2025 figure matches in both filings."
+  },
+  {
+   "id": "N-L-08",
+   "companies": [],
+   "choice": "",
+   "value": 6435000000,
+   "text": "USD 6,435 million",
+   "filings_used": [
+    "COST_FY2026_0000909832-26-000093.txt"
+   ],
+   "evidence": [
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 450,
+     "quote": "In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027."
+    },
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 675,
+     "quote": "Additions to property and equipment | (6,435) | (5,498) | (4,710)"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "MD&A amounts are in millions (line 333). Cash flow 'Additions to property and equipment' is 6,435 for the 52 weeks ended Aug 30 2026, matching the MD&A text. Value given in US dollars: 6,435,000,000."
+  },
+  {
+   "id": "N-L-13",
+   "companies": [],
+   "choice": "yes",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 347,
+     "quote": "including that such products or packaging are made of plastic, do not meet required safety standards, contain PFAS or other chemicals, are not appropriately disposed"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Mention is in a risk factor about legal proceedings over products and packaging. FY2025 has a similar mention (line 354)."
+  },
+  {
+   "id": "N-M-01",
+   "companies": [
+    "CVX",
+    "F",
+    "JNJ",
+    "TSLA",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CVX_FY2024_0000093410-25-000009.txt",
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "F_FY2024_0000037996-25-000013.txt",
+    "F_FY2025_0000037996-26-000015.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "TSLA_FY2024_0001628280-25-003063.txt",
+    "TSLA_FY2025_0001628280-26-003952.txt",
+    "XOM_FY2024_0000034088-25-000010.txt",
+    "XOM_FY2025_0000034088-26-000045.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 318,
+     "quote": "acquired approximately 135,000 net acres in the Smackover Formation in Northeast Texas and Southwest Arkansas for the purpose of exploring lithium development."
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 355,
+     "quote": "we are dependent on the supply of batteries and the raw materials (e.g., lithium, cobalt, and nickel) used by our suppliers to produce those batteries."
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 94,
+     "quote": "Powerwall and Megapack are our lithium-ion battery energy storage products."
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 82,
+     "quote": "lower-emission fuels, ProxximaTM resin systems, carbon materials, low-carbon data centers, and lithium."
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 149,
+     "quote": "depressive episodes associated with bipolar I or bipolar II disorder (bipolar depression) alone or with lithium or valproate"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "JNJ",
+     "reason": "Only one hit, in FY2025: lithium as a drug taken together with a J&J product (bipolar depression), not as a battery metal. Lithium does literally appear, so it is counted. Drop it if the key reads the question as being about lithium the battery metal."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The question names no year, so all 40 filings were searched for 'lithium' (also 'Li-ion'/'lithium-ion'). Hits appear only in CVX, F, JNJ, TSLA and XOM. The answer depends on whether JNJ's drug-related mention counts. Without JNJ the set is CVX, F, TSLA, XOM."
+  },
+  {
+   "id": "N-M-06",
+   "companies": [
+    "AAPL",
+    "F",
+    "GOOGL",
+    "INTC",
+    "NVDA",
+    "WMT"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "F_FY2025_0000037996-26-000015.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "NVDA_FY2026_0001045810-26-000021.txt",
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 159,
+     "quote": "outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 472,
+     "quote": "Ford Vietnam Limited assembles and distributes a variety of Ford passenger and commercial vehicle models. The joint venture operates one plant in Vietnam."
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "Various countries, including Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI."
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 270,
+     "quote": "In 2025, our key assembly and test facilities were in China, New Mexico, Vietnam and Malaysia"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 188,
+     "quote": "Country Groups D:1, D:4, and D:5 (including but not limited to Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel)"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 460,
+     "quote": "with most of our imports coming from China, Mexico, Vietnam, India and Canada."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Searched 'viet' (which also catches 'Viet Nam' and 'Vietnamese') in every company's newest filing. The other 14 companies' newest filings have no hit: MSFT26, AMD25, AMZN25, TSLA25, COST26, PG26, JNJ25, PFE25, JPM25, XOM25, CVX25, BA25, LMT25, CAT25. Note that GOOGL's FY2024 filing has no hit, but its FY2025 filing does."
+  },
+  {
+   "id": "N-M-11",
+   "companies": [
+    "AMD",
+    "CVX",
+    "F",
+    "GOOGL",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "PFE"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AMD_FY2024_0000002488-25-000012.txt",
+    "CVX_FY2024_0000093410-25-000009.txt",
+    "F_FY2024_0000037996-25-000013.txt",
+    "GOOGL_FY2024_0001652044-25-000014.txt",
+    "INTC_FY2024_0000050863-25-000009.txt",
+    "JNJ_FY2024_0000200406-25-000038.txt",
+    "JPM_FY2024_0000019617-25-000270.txt",
+    "PFE_FY2024_0000078003-25-000054.txt",
+    "LMT_FY2024_0000936468-25-000009.txt",
+    "CAT_FY2024_0000018230-25-000008.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AMD_FY2024_0000002488-25-000012.txt",
+     "line": 410,
+     "quote": "susceptible to earthquakes and tsunamis, wildfires, extreme storms, extreme heat, drought"
+    },
+    {
+     "file": "CVX_FY2024_0000093410-25-000009.txt",
+     "line": 501,
+     "quote": "hurricanes, severe storms, floods, heat waves, and other forms of severe weather; wildfires; ambient temperature increases"
+    },
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 366,
+     "quote": "increase the frequency and severity of weather and other natural events, e.g., wildfires, extended droughts, and extreme temperatures."
+    },
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 279,
+     "quote": "heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 826,
+     "quote": "In recent years, the west coast of the US has experienced significant wildfires, including in Oregon, where we have major manufacturing facilities"
+    },
+    {
+     "file": "JNJ_FY2024_0000200406-25-000038.txt",
+     "line": 286,
+     "quote": "such as a hurricane, tornado, earthquake, wildfire or flooding, may pose physical risks to our facilities"
+    },
+    {
+     "file": "JPM_FY2024_0000019617-25-000270.txt",
+     "line": 779,
+     "quote": "increased frequency or severity of acute weather events, such as floods, wildfires and tropical cyclones"
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 622,
+     "quote": "Physical risks to our operations include water stress and drought; flooding and storm surge; wildfires; extreme temperatures and storms"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 297,
+     "quote": "certain natural hazards such as earthquakes, fires or extreme weather conditions, some of which may be exacerbated by climate change."
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "LMT",
+     "reason": "Lists 'fires' among natural hazards that climate change may make worse. This is close to wildfires in meaning, but the word wildfire is never used. Not counted."
+    },
+    {
+     "ticker": "CAT",
+     "reason": "Line 295 lists 'fires, tornadoes, tsunamis, hurricanes' as unexpected events. These are generic fires, not clearly wildfires. Not counted."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Only 14 companies have a fiscal_year 2024 filing: AMD, INTC, AMZN, GOOGL, TSLA, JNJ, PFE, JPM, XOM, CVX, BA, LMT, CAT and F. AAPL, MSFT, NVDA, WMT, COST and PG have no FY2024 file. I searched for 'wildfire', 'forest fire', 'bushfire', 'brush fire' and 'fires'. AMZN, TSLA, XOM and BA have no wildfire passage. Their only hits are 'Fire TV', a battery-cell fire and a security 'fire' role. If the key counts a generic 'fires' natural hazard, LMT (and maybe CAT) would be added."
+  },
+  {
+   "id": "N-M-16",
+   "companies": [
+    "AMD",
+    "CAT",
+    "COST",
+    "CVX",
+    "JNJ",
+    "JPM",
+    "WMT",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "WMT_FY2026_0000104169-26-000055.txt",
+    "COST_FY2026_0000909832-26-000093.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "XOM_FY2025_0000034088-26-000045.txt",
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "CAT_FY2025_0000018230-26-000008.txt",
+    "AMD_FY2025_0000002488-26-000018.txt",
+    "JPM_FY2025_0001628280-26-008131.txt"
+   ],
+   "evidence": [
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 257,
+     "quote": "Natural disasters and weather conditions, which may include hurricanes, tropical storms, typhoons, floods, wildfires"
+    },
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 228,
+     "quote": "such as extreme temperatures, hurricanes, typhoons, floods, earthquakes, wildfires, droughts"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 228,
+     "quote": "natural disasters such as hurricanes and other severe weather events"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 148,
+     "quote": "For example, hurricanes may damage our offshore production facilities or coastal refining and petroche[mical facilities]"
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 512,
+     "quote": "including risks from hurricanes, severe storms, floods, heat waves, and other forms of severe weather"
+    },
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 292,
+     "quote": "civil unrest, fires, tornadoes, tsunamis, hurricanes, earthquakes, floods and other forms of severe weather"
+    },
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 411,
+     "quote": "wildfires, extreme storms, flooding, extreme heat, drought, freezing, tropical cyclones and other natural disasters"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 3789,
+     "quote": "increased frequency or severity of climate and weather events, such as floods, wildfires and tropical cyclones"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "AMD",
+     "reason": "Says 'tropical cyclones', not 'hurricanes'. A hurricane is a type of tropical cyclone, so this is counted by meaning."
+    },
+    {
+     "ticker": "JPM",
+     "reason": "Says 'tropical cyclones', not 'hurricanes'. Counted by meaning. A strict word match would leave out both AMD and JPM."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Each of the 20 companies' newest filings was searched for 'hurricane', 'tropical cyclone', 'tropical storm' and 'typhoon'. Six use the word hurricane: CAT, COST, CVX, JNJ, WMT and XOM. AMD and JPM say only 'tropical cyclones'. There are no hits in AAPL26, MSFT26, NVDA26, INTC25, AMZN25, GOOGL25, TSLA25, PG26, PFE25, BA25, LMT25 or F25. If the key uses the literal word, it should be CAT, COST, CVX, JNJ, WMT, XOM."
+  },
+  {
+   "id": "N-T-05",
+   "companies": [],
+   "choice": "neither",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "XOM_FY2024_0000034088-25-000010.txt",
+    "XOM_FY2025_0000034088-26-000045.txt"
+   ],
+   "evidence": [
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 147,
+     "quote": "Cybersecurity. ExxonMobil is regularly subject to attempted cybersecurity disruptions from a variety of sources including state-sponsored actors."
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 144,
+     "quote": "ExxonMobil is regularly subject to attempted cybersecurity disruptions from a variety of sources including state-sponsored actors."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Neither XOM filing contains 'ransom', 'malware', 'extortion' or 'cyberattack'. Both discuss cybersecurity disruptions only in general terms, without naming ransomware."
+  },
+  {
+   "id": "N-T-10",
+   "companies": [],
+   "choice": "only fiscal 2024",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "F_FY2024_0000037996-25-000013.txt",
+    "F_FY2025_0000037996-26-000015.txt"
+   ],
+   "evidence": [
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 441,
+     "quote": "(such as the EU\u2019s and the U.K.\u2019s General Data Protection Regulations, the EU\u2019s Data Act, the EU\u2019s Artificial Intelligence Act"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 445,
+     "quote": "We are subject to laws, rules, guidelines from privacy and other regulators, and regulations in the United States and other countries relating to the collection, use"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "FY2025 is Ford's latest filing. Its matching privacy paragraph (line 445) drops the named list of laws (GDPR, EU Data Act and others) and speaks only of generic privacy and data protection laws. Neither 'GDPR' nor 'General Data Protection' appears in FY2025."
+  },
+  {
+   "id": "N-T-15",
+   "companies": [],
+   "choice": "only fiscal 2025",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "INTC_FY2024_0000050863-25-000009.txt"
+   ],
+   "evidence": [
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 725,
+     "quote": "This has included direct military actions between Israel and Iran, military strikes by the U.S. against Iran and hostilities in Gaza and Lebanon."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "A word-boundary search for 'Iran' (case-insensitive) finds no hit in INTC FY2024 and one paragraph in FY2025."
+  },
+  {
+   "id": "N-L-04",
+   "companies": [],
+   "choice": "",
+   "value": 2.16,
+   "text": "",
+   "filings_used": [
+    "TSLA_FY2025_0001628280-26-003952.txt"
+   ],
+   "evidence": [
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 694,
+     "quote": "Total current assets | 68,642 | 58,360"
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 709,
+     "quote": "Total current liabilities | 31,714 | 28,821"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Figures come from the consolidated balance sheet. The column header (line 686) reads 'December 31, 2025 | December 31, 2024'. 68,642 / 31,714 = 2.1644, which rounds to 2.16. Lines 1626 and 1636 are from the parent-only schedule, not the consolidated balance sheet, so they were ignored."
+  },
+  {
+   "id": "N-L-09",
+   "companies": [],
+   "choice": "",
+   "value": 8557000000,
+   "text": "",
+   "filings_used": [
+    "LMT_FY2025_0001628280-26-004195.txt"
+   ],
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 892,
+     "quote": "Net cash provided by operating activities | 8,557 | 6,972 | 7,920"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 652,
+     "quote": "Net cash provided by operating activities increased $1.6 billion in 2025 compared to 2024."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "The answer is USD 8,557 million (about $8.6 billion), given in US dollars. The columns run 2025, 2024, 2023. The '$1.6 billion increase' text confirms this: 8,557 - 6,972 = 1,585."
+  },
+  {
+   "id": "N-L-14",
+   "companies": [
+    "CVX",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CVX_FY2024_0000093410-25-000009.txt",
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "XOM_FY2024_0000034088-25-000010.txt",
+    "XOM_FY2025_0000034088-26-000045.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CVX_FY2024_0000093410-25-000009.txt",
+     "line": 316,
+     "quote": "designed to produce hydrogen made from renewable energy, store that hydrogen in two salt caverns"
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 316,
+     "quote": "In 2025, hydrogen was produced and safely introduced into the salt cavern for storage at the ACES"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 82,
+     "quote": "including carbon capture and storage, hydrogen, lower-emission fuels, ProxximaTM systems, carbon materials, and lithium."
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 82,
+     "quote": "including carbon capture and storage, hydrogen and ammonia, lower-emission fuels, ProxximaTM resin systems"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "F",
+     "reason": "Both years mention China's credit mandates for 'fuel cell vehicles' (FY2024 line 298, FY2025 line 289) but never say hydrogen. Not counted."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Only the 14 companies that have both FY2024 and FY2025 filings were checked. AAPL, MSFT, NVDA, WMT, COST and PG have FY2025/FY2026 files, so they have no FY2024 file. 'hydrogen' appears only in the CVX files (9 and 4 lines) and the XOM files (15 and 13 lines). It does not appear in any other filing of the 40."
+  },
+  {
+   "id": "N-M-04",
+   "companies": [
+    "CAT",
+    "INTC",
+    "JPM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CAT_FY2025_0000018230-26-000008.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "JPM_FY2025_0001628280-26-008131.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 2818,
+     "quote": "Caterpillar maintains a portfolio of trademarks in Iran, which it registers with the Intellectual Property Center of the Islamic Republic of Iran (IPC)"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 725,
+     "quote": "This has included direct military actions between Israel and Iran, military strikes by the U.S. against Iran and hostilities in Gaza and Lebanon."
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 968,
+     "quote": "Iran threat reduction disclosure"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 970,
+     "quote": "where the Iranian Embassy in London, U.K. was the beneficiary"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Searched all 20 FY2025 files case-insensitively for Iran, Iranian, Tehran, Persian Gulf, Strait of Hormuz. Only CAT (Section 13(r) disclosure), INTC (Middle East conflict risk factor) and JPM (Section 13(r) Iran threat reduction disclosure) hit. All 20 companies hold a fiscal_year 2025 file."
+  },
+  {
+   "id": "N-M-09",
+   "companies": [
+    "INTC",
+    "LMT"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "LMT_FY2024_0000936468-25-000009.txt",
+    "LMT_FY2025_0001628280-26-004195.txt",
+    "INTC_FY2024_0000050863-25-000009.txt",
+    "INTC_FY2025_0000050863-26-000011.txt"
+   ],
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 1681,
+     "quote": "a class of chemicals known generally as per- and polyfluoroalkyl substances (PFAS)"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 835,
+     "quote": "may also limit or prohibit the use of a class of chemicals known as per- and polyfluoroalkyl substances (PFAS)"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 1660,
+     "quote": "per- and polyfluoroalkyl substances (PFAS). PFAS are common and appear in products such as fire-fighting"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 829,
+     "quote": "per- and polyfluoroalkyl substances (PFAS), which are found in parts, components, process chemicals"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Both years of BA, LMT, CAT, INTC searched for PFAS, perfluoro*, polyfluoro*, PFOA, PFOS, forever chemicals, fluoro. BA and CAT: no hits in either year. LMT and INTC mention PFAS in both years, so the answer is the same whichever year is meant."
+  },
+  {
+   "id": "N-M-14",
+   "companies": [
+    "AAPL",
+    "JPM",
+    "PFE"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2025_0000320193-25-000079.txt",
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "PFE_FY2024_0000078003-25-000054.txt",
+    "PFE_FY2025_0000078003-26-000026.txt",
+    "JPM_FY2024_0000019617-25-000270.txt",
+    "JPM_FY2025_0001628280-26-008131.txt",
+    "WMT_FY2025_0000104169-25-000021.txt",
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 117,
+     "quote": "Greater China includes China mainland, Hong Kong and Taiwan."
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 359,
+     "quote": "(excluding mainland China, Hong Kong, Macau and Taiwan, where we do not have rights)"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 3753,
+     "quote": "Special Administrative Regions (\"SAR\") such as Hong Kong SAR, separately from the independent sovereign states"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 8445,
+     "quote": "SAR as it pertains to Hong Kong: Special Administrative Region"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "AAPL",
+     "reason": "Only a segment-definition mention (Greater China includes Hong Kong), not a substantive discussion. Counted because the question asks who brings up Hong Kong."
+    },
+    {
+     "ticker": "PFE",
+     "reason": "Mentions are territory carve-outs in collaboration agreements (Comirnaty, Zai Lab), still a direct mention."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Both years of each company searched for Hong Kong, HKSAR, HKD. WMT has zero occurrences of 'hong' in either year. AAPL, PFE, JPM mention Hong Kong in both of their years."
+  },
+  {
+   "id": "N-T-03",
+   "companies": [],
+   "choice": "only fiscal 2025",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "MSFT_FY2025_0000950170-25-100235.txt",
+    "MSFT_FY2026_0001193125-26-323660.txt"
+   ],
+   "evidence": [
+    {
+     "file": "MSFT_FY2025_0000950170-25-100235.txt",
+     "line": 489,
+     "quote": "The occurrence of regional epidemics or a global pandemic, such as COVID-19, could adversely affect our business"
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 482,
+     "quote": "The occurrence of regional epidemics or a global pandemic could adversely affect our business, operations, financial condition, and results of operations."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Case-insensitive search for COVID, coronavirus. FY2026 keeps the pandemic risk factor but drops 'such as COVID-19'. No other COVID hit in FY2026."
+  },
+  {
+   "id": "N-T-08",
+   "companies": [],
+   "choice": "only fiscal 2025",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "GOOGL_FY2025_0001652044-26-000018.txt",
+    "GOOGL_FY2024_0001652044-25-000014.txt"
+   ],
+   "evidence": [
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 302,
+     "quote": "Various countries, including Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Searched both Alphabet files (FY2025 and FY2024, its two most recent) for Vietnam, Viet Nam, Vietnamese. Only the FY2025 AI-regulation sentence hits; FY2024 has none."
+  },
+  {
+   "id": "N-T-13",
+   "companies": [],
+   "choice": "neither",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AMZN_FY2024_0001018724-25-000004.txt",
+    "AMZN_FY2025_0001018724-26-000004.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AMZN_FY2025_0001018724-26-000004.txt",
+     "line": 1215,
+     "quote": "claiming that certain of our marketplace and logistics practices in Italy infringe EU competition rules"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Searched both Amazon files for Digital Markets Act, DMA, Digital Services Act, gatekeeper, digital market(s), European Commission, ex ante, online platform: no hits. EU mentions are only about minimum tax, GDPR (CNPD fine), Italian competition authority and patent courts. Evidence quote shows the nearest EU-competition passage, which is not the DMA."
+  },
+  {
+   "id": "N-L-02",
+   "companies": [],
+   "choice": "",
+   "value": 108900,
+   "text": "",
+   "filings_used": [
+    "INTC_FY2024_0000050863-25-000009.txt"
+   ],
+   "evidence": [
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 248,
+     "quote": "We invest in our highly skilled workforce, which was comprised of 108,900 people as of December 28, 2024"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Read directly from the Human Capital section of Intel's FY2024 10-K. Unit: people. (FY2025 10-K reports 85,100 at end of 2025, including Mobileye and other subsidiaries.)"
+  },
+  {
+   "id": "N-L-07",
+   "companies": [],
+   "choice": "",
+   "value": -5000,
+   "text": "",
+   "filings_used": [
+    "PG_FY2025_0000080424-25-000076.txt",
+    "PG_FY2026_0000080424-26-000103.txt"
+   ],
+   "evidence": [
+    {
+     "file": "PG_FY2025_0000080424-25-000076.txt",
+     "line": 119,
+     "quote": "As of June 30, 2025, the Company had approximately 109,000 employees, an increase of 2% versus the prior year"
+    },
+    {
+     "file": "PG_FY2026_0000080424-26-000103.txt",
+     "line": 122,
+     "quote": "As of June 30, 2026, the Company had approximately 104,000 employees, a decrease of 4% versus the prior year due to the ongoing restructuring program."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "104,000 - 109,000 = -5,000 employees (both figures are 'approximately')."
+  },
+  {
+   "id": "N-L-12",
+   "companies": [
+    "GOOGL"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "GOOGL_FY2024_0001652044-25-000014.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt",
+    "AMD_FY2024_0000002488-25-000012.txt",
+    "AMD_FY2025_0000002488-26-000018.txt",
+    "INTC_FY2024_0000050863-25-000009.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "CVX_FY2024_0000093410-25-000009.txt",
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "F_FY2024_0000037996-25-000013.txt",
+    "F_FY2025_0000037996-26-000015.txt",
+    "JNJ_FY2024_0000200406-25-000038.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "JPM_FY2024_0000019617-25-000270.txt",
+    "JPM_FY2025_0001628280-26-008131.txt",
+    "PFE_FY2024_0000078003-25-000054.txt",
+    "PFE_FY2025_0000078003-26-000026.txt"
+   ],
+   "evidence": [
+    {
+     "file": "GOOGL_FY2024_0001652044-25-000014.txt",
+     "line": 279,
+     "quote": "heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention"
+    },
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 411,
+     "quote": "susceptible to earthquakes and tsunamis, wildfires, extreme storms"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 816,
+     "quote": "such as drought, wildfires, storms, sea-level rise and flooding"
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 512,
+     "quote": "other forms of severe weather; wildfires; ambient temperature increases"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 362,
+     "quote": "e.g., wildfires, extended droughts, flooding, and extreme temperatures"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 301,
+     "quote": "such as a hurricane, tornado, earthquake, wildfire or flooding"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 3107,
+     "quote": "forbearances granted to certain borrowers impacted by the wildfires in Los Angeles County, California in January 2025"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "flooding and storm surge; wildfires; extreme temperatures and storms"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "GOOGL",
+     "reason": "FY2025 file has no 'fire' string at all, so the drop is clear."
+    },
+    {
+     "ticker": "WMT",
+     "reason": "Holds FY2025 and FY2026, no FY2024; mentions wildfires in both its files, so it would not qualify under any reading."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Searched all 40 files for wildfire(s), wild fire, wildland/forest/bush/brush fire. Companies holding both FY2024 and FY2025: AMD, INTC, AMZN, GOOGL, TSLA, JNJ, PFE, JPM, XOM, CVX, BA, LMT, CAT, F. Of these, FY2024 wildfire mentions: AMD, INTC, GOOGL, CVX, F, JNJ, JPM, PFE. All except GOOGL also mention wildfires in FY2025. AMZN, TSLA, XOM, BA, LMT, CAT never mention wildfires (CAT says only 'fire'/'fires' generically in both years). AAPL, MSFT, NVDA, WMT, COST, PG hold no FY2024 file; NVDA, WMT, COST mention wildfires in both their years anyway."
+  },
+  {
+   "id": "N-M-03",
+   "companies": [
+    "CAT",
+    "CVX",
+    "JNJ",
+    "LMT",
+    "PFE",
+    "WMT",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "CAT_FY2025_0000018230-26-000008.txt",
+    "CVX_FY2025_0000093410-26-000078.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "LMT_FY2025_0001628280-26-004195.txt",
+    "PFE_FY2025_0000078003-26-000026.txt",
+    "WMT_FY2026_0000104169-26-000055.txt",
+    "XOM_FY2025_0000034088-26-000045.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 2120,
+     "quote": "The above table also includes Medicare Part D subsidy amounts expected to be received by the company which will offset other postretirement benefit payments."
+    },
+    {
+     "file": "CVX_FY2025_0000093410-26-000078.txt",
+     "line": 2443,
+     "quote": "For the company's main U.S. medical plan, the increase to the pre-Medicare company contribution for retiree medical coverage is limited to no more than 4 percent each year."
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 181,
+     "quote": "certain high-spend single-source drugs and biologics reimbursed by the Medicare program, starting in 2026 for Medicare Part D drugs and 2028 for Medicare Part B drugs"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 1473,
+     "quote": "Medicare Part D subsidy | \u2014 | \u2014 | 4 | 2"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 287,
+     "quote": "any significant spending reduction or cost control efforts affecting Medicare, Medicaid, the 340B Program or other publicly funded or subsidized health programs"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 334,
+     "quote": "governmental (including Medicare and Medicaid) and commercial reimbursement"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 2018,
+     "quote": "(3) For 2024, other postretirement benefits paid are net of $10 million of Medicare subsidy receipts."
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "CVX",
+     "reason": "Only mention is 'pre-Medicare' retiree medical contribution in the OPEB note; still a literal mention of Medicare."
+    },
+    {
+     "ticker": "LMT",
+     "reason": "Only a 'Medicare Part D subsidy' line in a benefit-payments table; literal mention but minimal."
+    },
+    {
+     "ticker": "CAT",
+     "reason": "Only Medicare Part D subsidy in the postretirement benefit note; not a business topic."
+    },
+    {
+     "ticker": "XOM",
+     "reason": "Only Medicare subsidy receipts in pension/OPEB notes."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Question names no year; the same 7 companies mention Medicare in both of their filings. Case-insensitive grep for 'Medicare' over all 40 filings hit only these 7 companies. If the key requires a substantive discussion (healthcare reimbursement), only JNJ, PFE, WMT would qualify; the other 4 mention it only in retiree benefit notes."
+  },
+  {
+   "id": "N-M-08",
+   "companies": [
+    "COST",
+    "JNJ",
+    "WMT"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "COST_FY2026_0000909832-26-000093.txt",
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "COST_FY2026_0000909832-26-000093.txt",
+     "line": 1114,
+     "quote": "the United States Judicial Panel on Multidistrict Litigation consolidated numerous cases concerning the impacts of opioid abuses filed against various defendants"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 2157,
+     "quote": "Matters concerning opioids"
+    },
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 676,
+     "quote": "approximately $1.1 billion to settle opioid litigation"
+    },
+    {
+     "file": "WMT_FY2026_0000104169-26-000055.txt",
+     "line": 416,
+     "quote": "Opioid-Related Litigation: In re National Prescription Opiate Litigation (MDL No. 2804"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Latest filings: COST FY2026, JNJ FY2025, WMT FY2026. Searched opioid, opiate, oxycodone, fentanyl, controlled substance across all 40 files; only COST, JNJ and WMT files hit. No other company's latest 10-K mentions opioids."
+  },
+  {
+   "id": "N-M-13",
+   "companies": [
+    "AAPL",
+    "GOOGL",
+    "MSFT"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt",
+    "MSFT_FY2026_0001193125-26-323660.txt",
+    "AMZN_FY2025_0001018724-26-000004.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 253,
+     "quote": "the Company has implemented changes to iOS, iPadOS, the App Store and Safari in the EU as it seeks to comply with the Digital Markets Act (\"DMA\")"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 331,
+     "quote": "The EU's Digital Markets Act, which requires in-scope companies to obtain user consent for combining data across certain product"
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 261,
+     "quote": "independent compliance functions required by the European Union (\"EU\") Digital Markets Act and the EU Digital Services Act"
+    },
+    {
+     "file": "AMZN_FY2025_0001018724-26-000004.txt",
+     "line": 304,
+     "quote": "companies they have characterized to be online \"gatekeepers\" through the application of existing regulations and laws and the adoption of new regulations and laws"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "AMZN",
+     "reason": "Neither Amazon filing names the Digital Markets Act or DMA; it only refers generally to regulators targeting online 'gatekeepers' (DMA terminology). Counted out because the question asks whether they refer to the DMA."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Same result in both years for each company (AAPL FY2025/2026, MSFT FY2025/2026, GOOGL FY2024/2025 all name the DMA; AMZN neither year)."
+  },
+  {
+   "id": "N-T-02",
+   "companies": [],
+   "choice": "both",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "LMT_FY2025_0001628280-26-004195.txt",
+    "LMT_FY2024_0000936468-25-000009.txt"
+   ],
+   "evidence": [
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 189,
+     "quote": "Budget uncertainty, extended or repeated U.S. Government shutdowns, the use of continuing resolutions, and the federal debt ceiling can adversely affect our industry"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 188,
+     "quote": "Budget uncertainty, the potential for U.S. Government shutdowns, the use of continuing resolutions, and the federal debt ceiling can adversely affect our industry"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 429,
+     "quote": "not address the debt ceiling, which is set to expire mid-January 2025"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "LMT holds FY2024 and FY2025 filings; both say 'debt ceiling'."
+  },
+  {
+   "id": "N-T-07",
+   "companies": [],
+   "choice": "only fiscal 2026",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "AAPL_FY2025_0000320193-25-000079.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 188,
+     "quote": "artificial intelligence technologies are used to produce highly targeted phishing campaigns, generate deepfake content designed to bypass authentication protocols"
+    },
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 219,
+     "quote": "generating deepfake content designed to bypass authentication protocols"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "FY2026 Item 1A runs lines 147-285; both deepfake hits are inside it. FY2025 has no deepfake, deep fake, synthetic media, impersonation or manipulated-media wording; its AI risk language is about safety, IP and privacy only."
+  },
+  {
+   "id": "N-T-12",
+   "companies": [],
+   "choice": "only fiscal 2024",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "TSLA_FY2024_0001628280-25-003063.txt",
+    "TSLA_FY2025_0001628280-26-003952.txt"
+   ],
+   "evidence": [
+    {
+     "file": "TSLA_FY2024_0001628280-25-003063.txt",
+     "line": 169,
+     "quote": "Our products use various raw materials including aluminum, steel, cobalt, lithium, nickel and copper."
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 169,
+     "quote": "Our products use various raw materials including aluminum, steel, lithium, nickel and copper."
+    },
+    {
+     "file": "TSLA_FY2025_0001628280-26-003952.txt",
+     "line": 260,
+     "quote": "prices and availability of raw materials such as lithium, nickel and/or other metals"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Cobalt appears twice in FY2024 (lines 169, 291) and zero times in FY2025; the same sentences in FY2025 drop the word."
+  },
+  {
+   "id": "N-L-01",
+   "companies": [
+    "BA",
+    "INTC",
+    "JPM",
+    "LMT",
+    "XOM"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "BA_FY2025_0001628280-26-004357.txt",
+    "BA_FY2024_0000012927-25-000015.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "INTC_FY2024_0000050863-25-000009.txt",
+    "JPM_FY2025_0001628280-26-008131.txt",
+    "JPM_FY2024_0000019617-25-000270.txt",
+    "LMT_FY2025_0001628280-26-004195.txt",
+    "LMT_FY2024_0000936468-25-000009.txt",
+    "XOM_FY2025_0000034088-26-000045.txt",
+    "XOM_FY2024_0000034088-25-000010.txt",
+    "PFE_FY2025_0000078003-26-000026.txt",
+    "WMT_FY2025_0000104169-25-000021.txt"
+   ],
+   "evidence": [
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 165,
+     "quote": "A lapse in appropriations for government departments or agencies would result in a full or partial government shutdown"
+    },
+    {
+     "file": "BA_FY2024_0000012927-25-000015.txt",
+     "line": 159,
+     "quote": "A lapse in appropriations for government departments or agencies would result in a full or partial government shutdown"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 1378,
+     "quote": "Due to the U.S. government shutdown, we were unable to conclude our consultation with the staff prior to our Q3 2025 Form 10-Q filing"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 800,
+     "quote": "can be adversely impacted by shutdowns of the US federal government"
+    },
+    {
+     "file": "JPM_FY2025_0001628280-26-008131.txt",
+     "line": 346,
+     "quote": "result in periodic shutdowns of the U.S. government"
+    },
+    {
+     "file": "JPM_FY2024_0000019617-25-000270.txt",
+     "line": 353,
+     "quote": "result in periodic shutdowns of the U.S. government"
+    },
+    {
+     "file": "LMT_FY2025_0001628280-26-004195.txt",
+     "line": 189,
+     "quote": "When appropriations are delayed or a government shutdown occurs and continues for an extended period"
+    },
+    {
+     "file": "LMT_FY2024_0000936468-25-000009.txt",
+     "line": 188,
+     "quote": "If appropriations are delayed or a government shutdown were to occur and continue for an extended period"
+    },
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 101,
+     "quote": "Sovereign debt downgrades, defaults, extended government shutdowns"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 102,
+     "quote": "Sovereign debt downgrades, defaults, extended government shutdowns"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 276,
+     "quote": "the impact of any potential U.S. Governmental shutdowns, including impacts on governmental agencies due to a shutdown"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "INTC",
+     "reason": "FY2025 mention is a passing note that the shutdown delayed an SEC consultation, not a risk discussion; FY2024 is a risk-factor mention. Counted in because both bring up a government shutdown."
+    },
+    {
+     "ticker": "XOM",
+     "reason": "Only a list item 'extended government shutdowns' in a macro risk sentence, not specifically U.S.; still a mention in both years."
+    },
+    {
+     "ticker": "PFE",
+     "reason": "Mentions U.S. governmental shutdowns only in FY2025 (forward-looking statements); no shutdown wording in FY2024. Counted out."
+    },
+    {
+     "ticker": "WMT",
+     "reason": "FY2025 'business and government shutdowns' refers to pandemic restrictions, not a funding shutdown, and FY2026 has nothing. Counted out."
+    },
+    {
+     "ticker": "JNJ",
+     "reason": "'shutdown of manufacturing facilities' after government investigations is not a government shutdown. Counted out."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Searched shutdown/shut down, lapse in appropriations, funding lapse, furlough, continuing resolution, government closure in all 40 files and read each hit. Two latest = the two filings each company holds."
+  },
+  {
+   "id": "N-L-06",
+   "companies": [],
+   "choice": "",
+   "value": 61087,
+   "text": "USD 61,087 million (about $61.1 billion)",
+   "filings_used": [
+    "GOOGL_FY2025_0001652044-26-000018.txt"
+   ],
+   "evidence": [
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 936,
+     "quote": "Research and development | 45,427 | 49,326 | 61,087"
+    },
+    {
+     "file": "GOOGL_FY2025_0001652044-26-000018.txt",
+     "line": 640,
+     "quote": "Research and development expenses increased $11.8 billion from 2024 to 2025"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Income statement columns are 2023, 2024, 2025; 2025 R&D expense = $61,087 million. Question gives no unit; value is in USD millions."
+  },
+  {
+   "id": "N-L-11",
+   "companies": [],
+   "choice": "",
+   "value": 19227,
+   "text": "19,227 shareholders of record",
+   "filings_used": [
+    "CAT_FY2025_0000018230-26-000008.txt"
+   ],
+   "evidence": [
+    {
+     "file": "CAT_FY2025_0000018230-26-000008.txt",
+     "line": 447,
+     "quote": "Shareholders of record at the end of 2025 totaled 19,227, compared with 20,191 at the end of 2024."
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Read directly from the filing."
+  },
+  {
+   "id": "N-L-16",
+   "companies": [],
+   "choice": "",
+   "value": 96.8,
+   "text": "96.8%",
+   "filings_used": [
+    "BA_FY2025_0001628280-26-004357.txt"
+   ],
+   "evidence": [
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 908,
+     "quote": "Total assets | $168,235 | $156,363"
+    },
+    {
+     "file": "BA_FY2025_0001628280-26-004357.txt",
+     "line": 920,
+     "quote": "Total liabilities | 162,778 | 160,277"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Balance sheet at 31 Dec 2025 (first column): total liabilities $162,778M / total assets $168,235M = 96.756% -> 96.8%. Check: 162,778 + total equity 5,457 = 168,235."
+  },
+  {
+   "id": "N-M-02",
+   "companies": [
+    "AMD",
+    "COST",
+    "F",
+    "INTC",
+    "PFE",
+    "WMT"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AMD_FY2025_0000002488-26-000018.txt",
+    "COST_FY2025_0000909832-25-000101.txt",
+    "F_FY2025_0000037996-26-000015.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "PFE_FY2025_0000078003-26-000026.txt",
+    "WMT_FY2025_0000104169-25-000021.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 411,
+     "quote": "susceptible to earthquakes and tsunamis, wildfires, extreme storms, flooding, extreme heat, drought, freezing, tropical cyclones and other natural disasters"
+    },
+    {
+     "file": "COST_FY2025_0000909832-25-000101.txt",
+     "line": 235,
+     "quote": "such as extreme temperatures, hurricanes, typhoons, floods, earthquakes, wildfires, droughts"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 362,
+     "quote": "increase the frequency and severity of weather and other natural events, e.g., wildfires, extended droughts, flooding, and extreme temperatures"
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 816,
+     "quote": "such as drought, wildfires, storms, sea-level rise and flooding, and could disrupt the availability of water"
+    },
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 634,
+     "quote": "Physical risks to our operations include water stress and drought; flooding and storm surge; wildfires"
+    },
+    {
+     "file": "WMT_FY2025_0000104169-25-000021.txt",
+     "line": 264,
+     "quote": "delays that have occurred traversing the Panama Canal resulting from drought"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "AMZN",
+     "reason": "FY2025 mentions 'water scarcity' (line 234) but not drought; counted out."
+    },
+    {
+     "ticker": "JNJ",
+     "reason": "FY2025 mentions 'water scarcity' from climate impacts (line 301) but not drought; counted out."
+    },
+    {
+     "ticker": "NVDA",
+     "reason": "FY2025 mentions 'water shortages' and 'dry conditions in Northern California' (lines 390-397) but not drought; counted out."
+    },
+    {
+     "ticker": "GOOGL",
+     "reason": "Drought appears only in the FY2024 filing, not FY2025."
+    }
+   ],
+   "confidence": "high",
+   "notes": "FY2025 means the file with fiscal_year 2025 for each company (WMT FY2025 ends Jan 2025, COST FY2025 ends Aug 2025). Searched 'drought' plus synonyms (water scarcity/shortage/stress, dry conditions). Six FY2025 files contain the word drought or droughts in a climate or natural-disaster context."
+  },
+  {
+   "id": "N-M-07",
+   "companies": [
+    "AMD",
+    "MSFT",
+    "NVDA"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AMD_FY2025_0000002488-26-000018.txt",
+    "MSFT_FY2025_0000950170-25-100235.txt",
+    "MSFT_FY2026_0001193125-26-323660.txt",
+    "NVDA_FY2026_0001045810-26-000021.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AMD_FY2025_0000002488-26-000018.txt",
+     "line": 88,
+     "quote": "In October 2025, we entered into a product purchase agreement with OpenAI OpCo, LLC, (OpenAI) to deploy 6 gigawatts of AMD GPUs"
+    },
+    {
+     "file": "MSFT_FY2025_0000950170-25-100235.txt",
+     "line": 597,
+     "quote": "Microsoft and OpenAI maintain a long-term strategic partnership originally established in 2019."
+    },
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 580,
+     "quote": "We have a long-term strategic partnership with OpenAI which was originally established in 2019."
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 388,
+     "quote": "We are finalizing an investment and partnership agreement with OpenAI."
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "AMD",
+     "reason": "AMD FY2025 line 80 'open AI software stack' is a false match, but the real OpenAI agreement (lines 88, 573, 1387) qualifies. AMD FY2024 has no OpenAI mention."
+    },
+    {
+     "ticker": "NVDA",
+     "reason": "NVDA FY2026 lines 101/148 'open AI models' are false matches; lines 388 and 752 name OpenAI. NVDA FY2025 has no mention."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Searched all 40 filings for 'OpenAI', 'Open AI' and 'ChatGPT'. Only AMD, MSFT and NVDA name OpenAI the company. Hits of 'open AI' meaning open-source AI models were excluded."
+  },
+  {
+   "id": "N-M-12",
+   "companies": [
+    "MSFT",
+    "NVDA"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "MSFT_FY2026_0001193125-26-323660.txt",
+    "NVDA_FY2026_0001045810-26-000021.txt",
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "WMT_FY2026_0000104169-26-000055.txt",
+    "COST_FY2026_0000909832-26-000093.txt",
+    "PG_FY2026_0000080424-26-000103.txt"
+   ],
+   "evidence": [
+    {
+     "file": "MSFT_FY2026_0001193125-26-323660.txt",
+     "line": 121,
+     "quote": "Providing training on generative AI and greater access to digital learning and resources through skilling programs"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 99,
+     "quote": "Examples include generative AI, which can create new content such as text, code, images, audio, video, molecule structures"
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 128,
+     "quote": "Blackwell excels at processing cutting edge generative AI and accelerated computing workloads"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "MSFT",
+     "reason": "Only one explicit 'generative AI' mention in the FY2026 filing (line 121), but it is a real mention; the filing also discusses OpenAI and AI at length."
+    },
+    {
+     "ticker": "AAPL",
+     "reason": "FY2026 discusses AI at length, including 'content generated by artificial intelligence' (line 231), deepfake content (line 188) and Apple Intelligence, but never says 'generative AI'. Counted out; a key that includes AAPL by meaning would be defensible."
+    },
+    {
+     "ticker": "PG",
+     "reason": "FY2026 mentions AI used to 'craft social engineering content' (line 175) but not generative AI; counted out."
+    },
+    {
+     "ticker": "WMT",
+     "reason": "FY2026 mentions AI-powered tools and agentic tools but not generative AI; counted out."
+    },
+    {
+     "ticker": "COST",
+     "reason": "FY2026 mentions AI tools and AI output accuracy but not generative AI; counted out."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Fiscal 2026 filings exist for only six companies: AAPL, MSFT, NVDA, WMT, COST, PG. Searched 'generative', 'GenAI', 'gen AI', 'large language', 'LLM'. Only MSFT and NVDA use the term generative AI. Medium confidence because AAPL's discussion of AI-generated content is close."
+  },
+  {
+   "id": "N-T-01",
+   "companies": [
+    "XOM"
+   ],
+   "choice": "both",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "XOM_FY2025_0000034088-26-000045.txt",
+    "XOM_FY2024_0000034088-25-000010.txt"
+   ],
+   "evidence": [
+    {
+     "file": "XOM_FY2025_0000034088-26-000045.txt",
+     "line": 82,
+     "quote": "pursuit of lower-emission and other new business opportunities, including carbon capture and storage, hydrogen and ammonia"
+    },
+    {
+     "file": "XOM_FY2024_0000034088-25-000010.txt",
+     "line": 132,
+     "quote": "as well as technologies such as carbon capture and storage (CCS)"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Many hits in each filing (about 15 in FY2025, 18 in FY2024 for carbon capture/CCS/sequestration)."
+  },
+  {
+   "id": "N-T-06",
+   "companies": [
+    "PFE"
+   ],
+   "choice": "only fiscal 2025",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "PFE_FY2025_0000078003-26-000026.txt",
+    "PFE_FY2024_0000078003-25-000054.txt"
+   ],
+   "evidence": [
+    {
+     "file": "PFE_FY2025_0000078003-26-000026.txt",
+     "line": 620,
+     "quote": "AI, including machine learning and generative AI, is increasingly being used in the biopharmaceutical and global healthcare industries."
+    },
+    {
+     "file": "PFE_FY2024_0000078003-25-000054.txt",
+     "line": 609,
+     "quote": "If the outputs that AI produces or assists in producing are deficient or inaccurate, we could be subjected to competitive harm"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "PFE",
+     "reason": "FY2024 line 609 discusses 'outputs that AI produces' and content used for training, which is close to generative AI, but never uses the term generative AI. Treated as not mentioning it."
+    }
+   ],
+   "confidence": "medium",
+   "notes": "FY2025 says 'generative AI' twice (line 620). FY2024 has no 'generative', 'GenAI' or 'large language' match; its AI passage is general."
+  },
+  {
+   "id": "N-T-11",
+   "companies": [
+    "JNJ"
+   ],
+   "choice": "both",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "JNJ_FY2025_0000200406-26-000016.txt",
+    "JNJ_FY2024_0000200406-25-000038.txt"
+   ],
+   "evidence": [
+    {
+     "file": "JNJ_FY2025_0000200406-26-000016.txt",
+     "line": 245,
+     "quote": "the Company is a defendant in numerous lawsuits arising out of the use of body powders containing talc, primarily JOHNSON'S Baby Powder"
+    },
+    {
+     "file": "JNJ_FY2024_0000200406-25-000038.txt",
+     "line": 238,
+     "quote": "the Company is a defendant in numerous lawsuits arising out of the use of body powders containing talc, primarily JOHNSON'S Baby Powder"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Talc lines: 31 in FY2025 and 33 in FY2024."
+  },
+  {
+   "id": "N-T-16",
+   "companies": [
+    "NVDA"
+   ],
+   "choice": "only fiscal 2026",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "NVDA_FY2026_0001045810-26-000021.txt",
+    "NVDA_FY2025_0001045810-25-000023.txt"
+   ],
+   "evidence": [
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 388,
+     "quote": "We are finalizing an investment and partnership agreement with OpenAI."
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 752,
+     "quote": "We are finalizing an investment and partnership agreement with OpenAI."
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "NVDA",
+     "reason": "FY2026 lines 101 and 148 say 'open AI models' (open-source models), which is not OpenAI the company. FY2025 has no OpenAI, Open AI or ChatGPT match at all."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Newest NVDA filing is fiscal 2026, previous is fiscal 2025."
+  },
+  {
+   "id": "N-L-05",
+   "companies": [
+    "BA"
+   ],
+   "choice": "no",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "BA_FY2025_0001628280-26-004357.txt"
+   ],
+   "evidence": [],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "No match for 'lithium', 'Li-ion', 'batter', 'critical mineral' or 'rare earth' in the Boeing FY2025 filing (and no 'lithium' in FY2024 either)."
+  },
+  {
+   "id": "N-L-10",
+   "companies": [
+    "F"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "PricewaterhouseCoopers LLP (Detroit, Michigan; Ford's auditor since 1946)",
+   "filings_used": [
+    "F_FY2025_0000037996-26-000015.txt"
+   ],
+   "evidence": [
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 1680,
+     "quote": "has been audited by PricewaterhouseCoopers LLP (PCAOB ID 238), an independent registered public accounting firm"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 1919,
+     "quote": "/s/ PricewaterhouseCoopers LLP"
+    }
+   ],
+   "borderline": [],
+   "confidence": "high",
+   "notes": "Line 1922 adds 'We have served as the Company's auditor since 1946.'"
+  },
+  {
+   "id": "N-L-15",
+   "companies": [
+    "AAPL",
+    "F",
+    "INTC",
+    "NVDA"
+   ],
+   "choice": "",
+   "value": null,
+   "text": "",
+   "filings_used": [
+    "AAPL_FY2026_0000320193-26-000026.txt",
+    "AAPL_FY2025_0000320193-25-000079.txt",
+    "F_FY2025_0000037996-26-000015.txt",
+    "F_FY2024_0000037996-25-000013.txt",
+    "INTC_FY2025_0000050863-26-000011.txt",
+    "INTC_FY2024_0000050863-25-000009.txt",
+    "NVDA_FY2026_0001045810-26-000021.txt",
+    "NVDA_FY2025_0001045810-25-000023.txt",
+    "GOOGL_FY2025_0001652044-26-000018.txt",
+    "WMT_FY2026_0000104169-26-000055.txt"
+   ],
+   "evidence": [
+    {
+     "file": "AAPL_FY2026_0000320193-26-000026.txt",
+     "line": 1046,
+     "quote": "manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam"
+    },
+    {
+     "file": "AAPL_FY2025_0000320193-25-000079.txt",
+     "line": 975,
+     "quote": "manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam"
+    },
+    {
+     "file": "F_FY2025_0000037996-26-000015.txt",
+     "line": 472,
+     "quote": "Ford Vietnam Limited assembles and distributes a variety of Ford passenger and commercial vehicle models. The joint venture operates one plant in Vietnam."
+    },
+    {
+     "file": "F_FY2024_0000037996-25-000013.txt",
+     "line": 470,
+     "quote": "Ford Vietnam Limited assembles and distributes a variety of Ford passenger and commercial vehicle models."
+    },
+    {
+     "file": "INTC_FY2025_0000050863-26-000011.txt",
+     "line": 270,
+     "quote": "In 2025, our key assembly and test facilities were in China, New Mexico, Vietnam and Malaysia"
+    },
+    {
+     "file": "INTC_FY2024_0000050863-25-000009.txt",
+     "line": 236,
+     "quote": "We have assembly and test facilities in Costa Rica, China, Malaysia, New Mexico, and Vietnam."
+    },
+    {
+     "file": "NVDA_FY2026_0001045810-26-000021.txt",
+     "line": 188,
+     "quote": "Country Groups D:1, D:4, and D:5 (including but not limited to Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel)"
+    },
+    {
+     "file": "NVDA_FY2025_0001045810-25-000023.txt",
+     "line": 188,
+     "quote": "Country Groups D1, D4, and D5 (including but not limited to Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel)"
+    }
+   ],
+   "borderline": [
+    {
+     "ticker": "NVDA",
+     "reason": "Vietnam appears only inside a list of export-control country groups in both years. It is a real mention, so counted in."
+    },
+    {
+     "ticker": "GOOGL",
+     "reason": "Vietnam only in FY2025 (AI regulation, line 302), not in FY2024; counted out."
+    },
+    {
+     "ticker": "WMT",
+     "reason": "Vietnam only in FY2026 (import sources, line 460), not in FY2025; counted out."
+    }
+   ],
+   "confidence": "high",
+   "notes": "Searched 'Vietnam' and 'Viet Nam' across all 40 filings. 'Last two 10-Ks' means each company's two filings in the index."
+  }
+ ]
+}
