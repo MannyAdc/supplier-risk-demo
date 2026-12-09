@@ -43,10 +43,9 @@ Parameters:
     Type: String
     Default: amazon.titan-embed-text-v2:0
     Description: EMBED_MODEL, the same value as in .env.example.
-  LatestAmiId:
-    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
-    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-arm64
-    Description: The latest Amazon Linux 2023 image for arm64, from the AWS public parameter.
+  CurrentAmiId:
+    Type: AWS::EC2::Image::Id
+    Description: The chosen Amazon Linux 2023 arm64 AMI. Use the existing instance's exact AMI for a routine update.
 
 Conditions:
   CreateOidcProvider: !Equals [!Ref ExistingOidcProviderArn, ""]
@@ -100,16 +99,27 @@ Resources:
                   - ecr:BatchGetImage
                 Resource: !GetAtt ImageRepository.Arn
 
-  # Tags are commit SHAs, so a tag never moves. Only the newest 5 images are kept.
+  # Tags are commit SHAs and never move. The two exact tag matches shield the
+  # release and rollback from the lower-priority cleanup rule (D137).
   ImageRepository:
     Type: AWS::ECR::Repository
     Properties:
       ImageTagMutability: IMMUTABLE
       LifecyclePolicy:
         LifecyclePolicyText: >-
-          {"rules":[{"rulePriority":1,"description":"Keep only the newest 5 images",
-          "selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":5},
-          "action":{"type":"expire"}}]}
+          {"rules":[
+            {"rulePriority":1,
+             "selection":{"tagStatus":"tagged","tagPatternList":["52ebe3898bff3166cf3807b3a73d9d7537cf8e12"],
+                          "countType":"imageCountMoreThan","countNumber":1},
+             "action":{"type":"expire"}},
+            {"rulePriority":2,
+             "selection":{"tagStatus":"tagged","tagPatternList":["285d407194ce8b67d81d1638cb7544acf73f24d1"],
+                          "countType":"imageCountMoreThan","countNumber":1},
+             "action":{"type":"expire"}},
+            {"rulePriority":3,
+             "selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":5},
+             "action":{"type":"expire"}}
+          ]}
 
   # The database dump, uploaded once by the owner and restored by restore_db.sh (T013).
   DumpBucket:
@@ -212,7 +222,7 @@ Resources:
       # instead (security review 2, finding 4).
       CreditSpecification:
         CPUCredits: standard
-      ImageId: !Ref LatestAmiId
+      ImageId: !Ref CurrentAmiId
       IamInstanceProfile: !Ref InstanceProfile
       SecurityGroupIds:
         - !GetAtt SecurityGroup.GroupId

@@ -37,5 +37,5 @@ This list holds everything that earlier checks left for that day. The owner does
 
 ## Afterwards
 
-16. The deployed AWS role trusts only the original private repository until the owner applies the change. The owner chose to move image builds to supplier-risk-demo ("Move to new repo", 9 Dec 2026, D136). Follow "Move the image builds to supplier-risk-demo" in `deploy/OWNER_STEPS.md`.
+16. The owner completed the move of image builds to supplier-risk-demo (D136, D137). The new repository uploads from main. For later changes, keep the pinned AMI and both protected ECR tags as described in `deploy/OWNER_STEPS.md`.
 17. Keep a second copy of the database file `filings.dump` somewhere safe. The known copies are on the laptop and in AWS, and the AWS account ends on 15 Apr 2027.
