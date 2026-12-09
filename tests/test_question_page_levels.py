@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGE = (ROOT / "src" / "procrisk" / "static" / "ask.html").read_text(encoding="utf-8")
-README = (ROOT / "README.md").read_text(encoding="utf-8")
+README = (ROOT / "README.md").read_text(encoding="utf-8").replace("<ins>", "").replace("</ins>", "")
 HOW = (ROOT / "docs" / "HOW_IT_WORKS.md").read_text(encoding="utf-8")
 # The short name of each level, as the README lists them ("In one minute", "The question tool").
 NAMES = {"0": "no search", "1": "search by meaning", "2": "hybrid search", "3": "picks a search path"}

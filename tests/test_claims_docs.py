@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-README = (ROOT / "README.md").read_text(encoding="utf-8")
+README = (ROOT / "README.md").read_text(encoding="utf-8").replace("<ins>", "").replace("</ins>", "")
 EVAL = (ROOT / "docs" / "EVALUATION.md").read_text(encoding="utf-8")
 EVALUATION_OLDER = (lambda e: e[e.index("## Older tests of the harder questions"):e.index("\n## ", e.index("## Older tests of the harder questions") + 5)])(
     (ROOT / "docs" / "EVALUATION.md").read_text(encoding="utf-8"))   # the older rows moved from the README (D132)

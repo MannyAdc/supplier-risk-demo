@@ -3,21 +3,21 @@
 > [!WARNING]
 > **A demonstration of AI tool development only.** This demo shows how an AI tool that reads company filings is built. It is not an investment analysis and not a real service. Its content was written by AI models and can be wrong. It has had no outside professional review. It is not investment advice, not a credit rating and not a recommendation to buy, sell or hold any security. Do not use it for an investment, credit or procurement decision. Read the companies' own filings, and ask a qualified adviser.
 
-**An AI tool that reads companies' SEC 10-K filings. Each quote it shows is checked against the filing, or marked "not checked" or "too short to check".**
+**<ins>An AI tool that reads companies' SEC 10-K filings. Each quote it shows is checked against the filing, or marked "not checked" or "too short to check".</ins>**
 
 It shows how a company's purchasing team could check a supplier's finances and risks. It reads the supplier's 10-K, its yearly report to the US market regulator. The code's own name, procrisk, is short for procurement risk assessment. It covers 20 large US companies. It is a project by its author, made to show how an AI tool is built and checked. It never recommends trades, and it has no regular users. Words like 10-K, XBRL and "retrieval level" are explained in the [Glossary](#glossary).
 
-![A 16-second clip of the demo: a table that compares 20 companies, Chevron's page with one risk and its checked quote, and a question with its answer and the quote from the report.](docs/images/demo.gif)
+![A 22-second clip of the demo: a table that compares 20 companies, Chevron's page with one risk and its checked quote, and a question with its answer and the quote from the report.](docs/images/demo.gif)
 
-*The demo in 16 seconds. It replays a saved real answer.*
+*The demo in 22 seconds. It replays a saved real answer.*
 
 ## In one minute
 
-- **Company pages.** One page for each of 20 companies. It shows five financial ratios and the main risks, with quotes and their quote-check results. It also shows the risks added or removed, found by comparing the risk headings with the year before.
-- **The question tool.** It answers questions in five ways, called levels: no search, a search by meaning, hybrid search, and two kinds of agentic RAG, where an AI model picks a search path. Levels 1 to 4 use RAG (retrieval-augmented generation, see the [Glossary](#glossary)).
-- **The main results.** With a search, the AI answered 29 to 34 of 35 hidden questions right. Without one, it answered 5. The search of Levels 2 to 4 was set on these questions. On 23 harder hidden questions, mostly "which companies" questions, Levels 3 and 4 scored 11.5 and 20.1 of 23, and Level 2 6.5, with part credit for nearly right lists. Older tests, some from before the search was tuned, are in docs/EVALUATION.md. [All findings in one table](docs/EVALUATION.md#the-findings-in-short).
-- **How sure.** The test sets are small, with one run each. AI wrote the questions and the answer keys. Other AI agents checked the keys. The author checked 8 keys in each of two older sets (1 Dec and 3 Dec), 6 keys of the 7 Dec set, and none of the 5 Dec test.
-- **What it costs.** About USD 7.75 to 8.15 a month with about 20 hours on and 100 questions (an estimate from the price list and early test runs). Most of it pays for the fixed IP address and the disk, even while the server is off. Questions at Levels 3 and 4 now cost more than the estimate assumed: 100 of them add about USD 1 a month at Level 3, and about USD 2 at Level 4. An answer about one report costs USD 0.003 to 0.005 at Levels 1 to 4. [More on cost](docs/LIVE_DEMO.md).
+- **<ins>Company pages.</ins>** 🏢 One page for each of 20 companies. It shows five financial ratios and the main risks, with quotes and their quote-check results. It also shows the risks added or removed, found by comparing the risk headings with the year before.
+- **<ins>The question tool.</ins>** 💬 It answers questions in five ways, called levels: no search, a search by meaning, hybrid search, and two kinds of agentic RAG, where an AI model picks a search path. Levels 1 to 4 use RAG (retrieval-augmented generation, see the [Glossary](#glossary)).
+- **<ins>The main results.</ins>** 📊 With a search, the AI answered 29 to 34 of 35 hidden questions right. Without one, it answered 5. The search of Levels 2 to 4 was set on these questions. On 23 harder hidden questions, mostly "which companies" questions, Levels 3 and 4 scored 11.5 and 20.1 of 23, and Level 2 6.5, with part credit for nearly right lists. Older tests, some from before the search was tuned, are in docs/EVALUATION.md. [All findings in one table](docs/EVALUATION.md#the-findings-in-short).
+- **<ins>How sure.</ins>** 🔍 The test sets are small, with one run each. AI wrote the questions and the answer keys. Other AI agents checked the keys. The author checked 8 keys in each of two older sets (1 Dec and 3 Dec), 6 keys of the 7 Dec set, and none of the 5 Dec test.
+- **<ins>What it costs.</ins>** 💵 About USD 7.75 to 8.15 a month with about 20 hours on and 100 questions (an estimate from the price list and early test runs). Most of it pays for the fixed IP address and the disk, even while the server is off. Questions at Levels 3 and 4 now cost more than the estimate assumed: 100 of them add about USD 1 a month at Level 3, and about USD 2 at Level 4. An answer about one report costs USD 0.003 to 0.005 at Levels 1 to 4. [More on cost](docs/LIVE_DEMO.md).
 
 ## Disclaimer
 
@@ -64,19 +64,21 @@ The question tool answers from 40 long reports (the 10-K filings). It can answer
 
 | Level | In plain words | Why it was added |
 |---|---|---|
-| 0 | The tool answers from the AI model's memory, without opening any report. It answered 5 of 35 hidden questions right, against 29 to 34 with a search (Levels 1 to 4). Mostly it refuses to answer, and sometimes it gives a wrong answer. An earlier test on 50 questions does not count, because its instructions contradicted each other. | As a starting point without the reports. |
-| 1 | The tool finds the few passages closest in meaning to the question. The AI model then answers from them. | The simplest way to answer from the reports themselves. |
-| 2 | The same, but it also looks for passages with the keywords of the question. If the question names a company or a fiscal year, it looks only there. This is called hybrid search. The keyword part leaves out common English words, words common in 10-K filings such as "fiscal" and "company", and endings of company names such as "inc". So the topic words count for more. Claude chose these words. In two tests, an earlier, longer version of this list found the right passage as often as Postgres's standard word list alone, or more often. The current list found about the same as that version (details in `docs/LIMITS.md`). | Planned from the start: searching by meaning alone can miss specific names and terms. |
-| 3 | First, an AI model reads the question to decide what kind of question it is. It picks one of three paths: many companies, one company over two years, or the Level 2 way. Code checks every company and year it names against the filings. On the first two paths, the tool searches each report on its own, an AI model judges the passages found in each one, and code puts the answer together. There is no path for many companies across two years. Such a question goes the Level 2 way. But if the model picks the many-companies path and names at most one year the reports hold, it searches one year of each company. | Level 2 failed on "which companies" and two-year questions. It brings back only the top few passages, so it saw only a few companies, or only one of the two years. At first, fixed rules picked the path. They matched only a few wordings, so an AI model replaced them. |
-| 4 | Like Level 3, but the AI model also chooses words to look for in each report. It adds a path for questions about many companies over two years. Since 7 Dec 2026, the AI model that judges each report is told that it sees one report only. So it judges only whether that report mentions the topic, and code checks the years and companies. It reaches the live demo at its next update. | Level 3 often missed a mention that a report holds. On 48 hidden questions of four kinds, before the search was tuned, Level 4 got 28 right and Level 3 got 25, a difference that can be luck. The judge was changed because it often refused a report for a condition about another year or another company. On 20 new hidden questions about many companies, Level 4 then got 13 right against 9 before, which can still be luck. On the 54 older questions where both versions judged each report, it won 7 and lost 4. So no harm was seen, which does not prove there is none. |
+| 0 | The tool answers from the AI model's memory. It got 5 of 35 right. The earlier Level 0 result on 50 questions is excluded because its instructions contradicted each other. | A baseline without opening any reports. |
+| 1 | The tool finds the passages closest in meaning to the question. The AI model answers from them. | The simplest search of the reports. |
+| 2 | It combines meaning and keywords in a hybrid search. A named company or fiscal year narrows the search. | Planned from the start because meaning alone can miss names and terms. |
+| 3 | First, an AI model reads the question to decide what kind of question it is. Code checks companies and years. For many companies in one year or one company over two years, it searches each report on its own. The model judges the passages found, and code puts the answer together. It can also use the Level 2 way. There is no dedicated path for many companies across two years. | Level 2 failed on multi-company and two-year questions. It could find only a few companies or only one of the two years. The AI router replaced fixed rules. |
+| 4 | Like Level 3, with model-chosen search words and a path for many companies across two years. On per-report paths, the judge checks one report at a time. Code checks companies and years. | Level 3 missed mentions that the reports contained. |
 
-Levels 0 to 2 were planned from the start. Level 3 was added only after Level 2 failed on two kinds of question in a measured test. Levels 0 to 3 answered the same 50 test questions, and the results for these 50 questions below show how many each level got right.
+See [how the levels work](docs/HOW_IT_WORKS.md), [search limits](docs/LIMITS.md), and [the Level 4 judge comparison](docs/EVALUATION.md#level-4s-new-judge-7-dec-2026) for the fallback paths, keyword choices, and benchmark results.
+
+Levels 0 to 2 were planned from the start. Level 3 was added only after Level 2 failed on two kinds of question in a measured test. Levels 0 to 3 answered the same 50 test questions. The [older results](docs/EVALUATION.md#older-tests-of-the-harder-questions) show how many each level got right.
 
 ## Results
 
 Every test here used hidden questions, with one run each. [All results and limits](docs/EVALUATION.md).
 
-**Questions about one report (5 Dec 2026).** All five levels answered the same 40 questions, each about one company and one of its reports. The right answers count the 35 that could be marked for every level. The cost and the time count all 40. The amount of text that Levels 2 to 4 send was chosen on these questions, so their rows are not a fresh test of it. All five levels are on the live demo since 5 Dec 2026. The row with 8 passages is the search before that day.
+**<ins>Questions about one report (5 Dec 2026).</ins>** All five levels answered the same 40 questions, each about one company and one of its reports. The right answers count the 35 that could be marked for every level. The cost and the time count all 40. The amount of text that Levels 2 to 4 send was chosen on these questions, so their rows are not a fresh test of it. All five levels are on the live demo since 5 Dec 2026. The row with 8 passages is the search before that day.
 
 | Level | Right answers | Cost of one answer | Typical time |
 |---|---|---|---|
@@ -89,28 +91,17 @@ Every test here used hidden questions, with one run each. [All results and limit
 
 Without a search, the AI got only 5 right. Its time comes from a later run. There is no clear difference between Levels 1 to 4 here. Levels 3 and 4 cost a little more than Level 2, and take about a second longer. They were built for other questions, below. [This test in full](docs/EVALUATION.md#all-five-levels-on-the-same-questions-5-dec-2026).
 
-**Harder questions.** Levels 3 and 4 were built for questions over many reports, such as "which companies mention a term?" and questions about two years. On 6 and 7 Dec 2026, every level answered the same 23 hidden questions, with the same answer keys, scoring and AI model. 20 ask for a list of companies, and 3 for a number. The score gives part credit for a list that is nearly right (from 0 to 1 for each list, by F1) and 1 or 0 for each number, so the most is 23. The levels are explained in the table above.
+**<ins>Harder questions.</ins>** Levels 3 and 4 were built for questions over many reports, such as "which companies mention a term?" and questions about two years. On 6 and 7 Dec 2026, every level answered the same 23 hidden questions, with the same answer keys, scoring and AI model. 20 ask for a list of companies, and 3 for a number. The score gives part credit for a list that is nearly right (from 0 to 1 for each list, by F1) and 1 or 0 for each number, so the most is 23. The levels are explained in the table above.
 
-```mermaid
----
-config:
-  xyChart:
-    showDataLabel: true
----
-xychart-beta
-  title "Score out of 23 on 23 hidden questions"
-  x-axis ["Level 0", "Level 1", "Level 2", "Level 3", "Level 4"]
-  y-axis "Score" 0 --> 23
-  bar [1.73, 7.03, 6.48, 11.46, 20.12]
-```
+![Bar chart of scores and shares of available points on 23 hidden questions. Level 4 scored highest at 20.12 out of 23, or 87.5%.](docs/images/retrieval-scores.png)
 
-| Level | Score out of 23 |
-|---|---|
-| Level 0 (no search) | 1.7 |
-| Level 1 | 7.0 |
-| Level 2 (hybrid search: meaning and keywords) | 6.5 |
-| Level 3 | 11.5 |
-| Level 4 | 20.1 |
+| Level | Score out of 23 | Share of available points |
+|---|---:|---:|
+| Level 0 (no search) | 1.73 | 7.5% |
+| Level 1 | 7.03 | 30.6% |
+| Level 2 (hybrid search: meaning and keywords) | 6.48 | 28.2% |
+| Level 3 | 11.46 | 49.8% |
+| Level 4 | 20.12 | 87.5% |
 
 23 questions are few, and each level answered once. Level 4 did far better than Levels 0 to 2. Against Level 3, the gap can still be luck: by the statistical rule set before the test, it was not clear on either kind of list, companies that mention a topic, or companies that mention it over two years. The score is higher than a count of exactly right answers, because it gives part credit. Exact counts: [this test in full](docs/EVALUATION.md#a-stricter-judge-8-dec-2026). Older tests, some from before the search was tuned: [older tests](docs/EVALUATION.md#older-tests-of-the-harder-questions). The judges tried for Level 4: [appendix](docs/EVALUATION.md#appendix-the-judges-of-level-4).
 

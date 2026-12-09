@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "eval" / "results" / "m8_levels_2026-12-05"
 TABLE = ROOT / "eval" / "results" / "m8_level0_2026-12-05" / "table.txt"      # the same run, with the fair Level 0
-README = (ROOT / "README.md").read_text(encoding="utf-8")
+README = (ROOT / "README.md").read_text(encoding="utf-8").replace("<ins>", "").replace("</ins>", "")
 EVAL = (ROOT / "docs" / "EVALUATION.md").read_text(encoding="utf-8")
 
 
